@@ -41,7 +41,7 @@ SEARCHES = [
     },
 ]
 
-NTFY_TOPIC = os.getenv("NTFY_TOPIC", "Dre-alt-alerts-88215")
+NTFY_TOPIC = "Dre-alt-alerts-88215"
 MAX_SCROLLS = 10
 
 
@@ -87,7 +87,7 @@ def send_ntfy_alert(card: dict, search_name: str):
 
     try:
         resp = requests.post(
-            f"https://ntfy.sh{NTFY_TOPIC.lstrip('/')}",
+           "https://ntfy.sh/Dre-alt-alerts-88215",
             data=body.encode("utf-8"),
             headers=headers,
             timeout=15,
