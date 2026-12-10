@@ -13,33 +13,33 @@ from playwright.async_api import async_playwright
 # ==========================================
 BASE_URL = "https://alt.xyz"
 
-YEARS_2006_AND_EARLIER = [
-    "1999", "2000", "2001", "2002", 
+YEARS_1999_TO_2006 = [
+    "1999", "2000", "2001", "2002",
     "2003", "2004", "2005", "2006"
 ]
 
 SEARCHES = [
     {
-        "name": "Holo 2006 & Earlier",
+        "name": "Holo 1999-2006",
         "filters": {
             "category": "POKEMON_CARDS",
             "gradeKey": ["PSA-8"],
             "query": "holo",
             "sortBy": "newest_first",
-            "year": YEARS_2006_AND_EARLIER,
+            "year": YEARS_1999_TO_2006,
         },
         "csv_output": "alt_holo_results.csv",
         "raw_json_output": "alt_holo_raw_api.json",
         "seen_file": "seen_holo_listings.json",
     },
     {
-        "name": "Double Swirl 2006 & Earlier",
+        "name": "Double Swirl 1999-2006",
         "filters": {
             "category": "POKEMON_CARDS",
             "gradeKey": ["PSA-8"],
             "query": "double swirl",
             "sortBy": "newest_first",
-            "year": YEARS_2006_AND_EARLIER,
+            "year": YEARS_1999_TO_2006,
         },
         "csv_output": "alt_double_swirl_results.csv",
         "raw_json_output": "alt_double_swirl_raw_api.json",
@@ -69,12 +69,12 @@ def normalize_alt_url(raw_url: str) -> str | None:
     return f"https://alt.xyz{clean_path}"
 
 
-def is_2006_or_earlier(card_text: str) -> bool:
-    """Returns False if the card text contains a 4-digit year greater than 2006."""
+def is_1999_to_2006(card_text: str) -> bool:
+    """Returns False if the card text contains a 4-digit year outside 1999–2006."""
     years = [int(y) for y in re.findall(r"\b(19\d{2}|20\d{2})\b", card_text)]
     if not years:
         return True
-    return all(y <= 2006 for y in years)
+    return all(1999 <= y <= 2006 for y in years)
 
 
 def load_seen_urls(seen_file: str) -> set:
@@ -211,8 +211,8 @@ async def run_search(context, search_cfg: dict):
         if "pokemon" not in raw_text.lower() and "pokémon" not in raw_text.lower():
             continue
 
-        # Strict 2006 & earlier year check
-        if not is_2006_or_earlier(raw_text):
+        # Strict 1999–2006 year check
+        if not is_1999_to_2006(raw_text):
             continue
 
         img_el = await card.query_selector("img")
@@ -246,7 +246,7 @@ async def run_search(context, search_cfg: dict):
     unique_cards = {c["url"]: c for c in dom_cards}.values()
     new_cards = [c for c in unique_cards if c["url"] not in seen_urls]
 
-    print(f"[{search_name}] Found {len(unique_cards)} Pokémon cards (<=2006, PSA 8); {len(new_cards)} are brand new.")
+    print(f"[{search_name}] Found {len(unique_cards)} Pokémon cards (1999–2006, PSA 8); {len(new_cards)} are brand new.")
 
     for card in new_cards[:15]:
         send_ntfy_alert(card, search_name)
