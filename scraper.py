@@ -11,7 +11,7 @@ from playwright.async_api import async_playwright
 # ==========================================
 # 1. CONFIGURE YOUR SEARCHES & NTFY TOPIC
 # ==========================================
-BASE_URL = "https://alt.xyz"
+BASE_URL = "https://alt.xyz/browse"
 
 YEARS_1999_TO_2006 = [
     "1999", "2000", "2001", "2002",
@@ -110,7 +110,7 @@ def send_ntfy_alert(card: dict, search_name: str):
 
     try:
         resp = requests.post(
-            "https://ntfy.sh",
+            "https://ntfy.sh/",
             data=body.encode("utf-8"),
             headers=headers,
             timeout=15,
@@ -205,10 +205,6 @@ async def run_search(context, search_cfg: dict):
         raw_text = await card.inner_text()
         lines = [line.strip() for line in raw_text.split("\n") if line.strip()]
         if not lines:
-            continue
-
-        # Strict Pokémon-only check (skips sports cards and other TCGs)
-        if "pokemon" not in raw_text.lower() and "pokémon" not in raw_text.lower():
             continue
 
         # Strict 1999–2006 year check
