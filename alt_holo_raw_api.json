@@ -4,21 +4,99 @@
     "data": {}
   },
   {
-    "endpoint": "https://us.i.posthog.com/flags/?v=2&_=1796932053016&ver=1.393.5&compression=base64",
+    "endpoint": "https://api.stytch.com/sdk/v1/projects/bootstrap/public-token-live-b46d695e-c943-4d41-809f-fe40b713fdc8",
+    "data": {
+      "data": {
+        "captcha_settings": {
+          "enabled": false,
+          "providerType": null
+        },
+        "cname_domain": "login.alt.xyz",
+        "create_organization_enabled": false,
+        "dfp_protected_auth_enabled": true,
+        "dfp_protected_auth_mode": "DECISIONING",
+        "disable_sdk_watermark": true,
+        "email_domains": [
+          "news.alt.xyz",
+          "auth.alt.xyz"
+        ],
+        "fre_protected_auth_enabled": false,
+        "opaque_errors": true,
+        "password_config": null,
+        "pkce_required_for_email_magic_links": false,
+        "pkce_required_for_oauth": false,
+        "pkce_required_for_password_resets": false,
+        "pkce_required_for_sso": false,
+        "project_name": "Alt",
+        "rbac_policy": {
+          "resources": [],
+          "roles": [
+            {
+              "description": "Granted to all Users upon creation; grants permissions already implicitly granted to logged in Users via the SDK. Cannot be deleted.",
+              "permissions": [],
+              "role_id": "stytch_user"
+            }
+          ],
+          "scopes": []
+        },
+        "request_id": "request-id-live-8a85a815-3e05-4f98-9e67-5f15feaa0dbc",
+        "siwe_required_for_crypto_wallets": false,
+        "slug_pattern": null,
+        "status_code": 200,
+        "vertical": "CONSUMER"
+      }
+    }
+  },
+  {
+    "endpoint": "https://us.i.posthog.com/flags/?v=2&_=1796933346348&ver=1.393.5&compression=base64",
     "data": {
       "errorsWhileComputingFlags": false,
       "flags": {
-        "enableNewShippingFlow": {
-          "key": "enableNewShippingFlow",
+        "enableAltValueReport": {
+          "key": "enableAltValueReport",
           "enabled": true,
           "variant": null,
           "reason": {
             "code": "condition_match",
-            "condition_index": 1,
-            "description": "Matched condition set 2"
+            "condition_index": 0,
+            "description": "Matched condition set 1"
           },
           "metadata": {
-            "id": 1171045,
+            "id": 1196423,
+            "version": 2,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "hideAltValueExperiment": {
+          "key": "hideAltValueExperiment",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1107379,
+            "version": 2,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableFlagSmokeTest": {
+          "key": "enableFlagSmokeTest",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1097768,
             "version": 3,
             "description": null,
             "payload": null,
@@ -36,6 +114,142 @@
           },
           "metadata": {
             "id": 1099961,
+            "version": 1,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableNewMobileAxn": {
+          "key": "enableNewMobileAxn",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 1,
+            "description": "Matched condition set 2"
+          },
+          "metadata": {
+            "id": 1147903,
+            "version": 4,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableMultiCardSnapToSell": {
+          "key": "enableMultiCardSnapToSell",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1111276,
+            "version": 11,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableCommerceSearch": {
+          "key": "enableCommerceSearch",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1105874,
+            "version": 39,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "maxAmountPayableWithCreditCard": {
+          "key": "maxAmountPayableWithCreditCard",
+          "enabled": true,
+          "variant": "default",
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 2,
+            "description": "Matched condition set 3"
+          },
+          "metadata": {
+            "id": 1076078,
+            "version": 7,
+            "description": null,
+            "payload": "20000",
+            "has_experiment": false
+          }
+        },
+        "enableAblyAuctionCountdownWeb": {
+          "key": "enableAblyAuctionCountdownWeb",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1088433,
+            "version": 6,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "posthogFlagSmokeTest": {
+          "key": "posthogFlagSmokeTest",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1056842,
+            "version": 4,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "defaultAtShowQuoteToAccount": {
+          "key": "defaultAtShowQuoteToAccount",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1099959,
+            "version": 2,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableCommerceSearchWeb": {
+          "key": "enableCommerceSearchWeb",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1209630,
             "version": 1,
             "description": null,
             "payload": null,
@@ -76,25 +290,8 @@
             "has_experiment": false
           }
         },
-        "maxAmountPayableWithCreditCard": {
-          "key": "maxAmountPayableWithCreditCard",
-          "enabled": true,
-          "variant": "default",
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 2,
-            "description": "Matched condition set 3"
-          },
-          "metadata": {
-            "id": 1076078,
-            "version": 7,
-            "description": null,
-            "payload": "20000",
-            "has_experiment": false
-          }
-        },
-        "auctionReferralUrls": {
-          "key": "auctionReferralUrls",
+        "enableAblyAuctionCountdownMobile": {
+          "key": "enableAblyAuctionCountdownMobile",
           "enabled": true,
           "variant": null,
           "reason": {
@@ -103,75 +300,7 @@
             "description": "Matched condition set 1"
           },
           "metadata": {
-            "id": 1106700,
-            "version": 1,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableVaasIntakeTool": {
-          "key": "enableVaasIntakeTool",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1105834,
-            "version": 10,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableFlagSmokeTest": {
-          "key": "enableFlagSmokeTest",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1097768,
-            "version": 3,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "hideAltValueExperiment": {
-          "key": "hideAltValueExperiment",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1107379,
-            "version": 2,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "defaultAtShowQuoteToAccount": {
-          "key": "defaultAtShowQuoteToAccount",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1099959,
+            "id": 1088432,
             "version": 2,
             "description": null,
             "payload": null,
@@ -195,108 +324,6 @@
             "has_experiment": false
           }
         },
-        "enableNewMobileAxn": {
-          "key": "enableNewMobileAxn",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 1,
-            "description": "Matched condition set 2"
-          },
-          "metadata": {
-            "id": 1147903,
-            "version": 4,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableCommerceSearch": {
-          "key": "enableCommerceSearch",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1105874,
-            "version": 39,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableAltValueReport": {
-          "key": "enableAltValueReport",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1196423,
-            "version": 2,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableCommerceSearchWeb": {
-          "key": "enableCommerceSearchWeb",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1209630,
-            "version": 1,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableCommerceGallery": {
-          "key": "enableCommerceGallery",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1105864,
-            "version": 2,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableLegacyBulkTools": {
-          "key": "enableLegacyBulkTools",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 2,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1106771,
-            "version": 6,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
         "commerceSearchExperiment": {
           "key": "commerceSearchExperiment",
           "enabled": true,
@@ -314,17 +341,17 @@
             "has_experiment": true
           }
         },
-        "enableAblyAuctionCountdownMobile": {
-          "key": "enableAblyAuctionCountdownMobile",
-          "enabled": true,
+        "enableCommerceGallery": {
+          "key": "enableCommerceGallery",
+          "enabled": false,
           "variant": null,
           "reason": {
-            "code": "condition_match",
+            "code": "no_condition_match",
             "condition_index": 0,
-            "description": "Matched condition set 1"
+            "description": "No matching condition set"
           },
           "metadata": {
-            "id": 1088432,
+            "id": 1105864,
             "version": 2,
             "description": null,
             "payload": null,
@@ -348,8 +375,8 @@
             "has_experiment": false
           }
         },
-        "enableAblyAuctionCountdownWeb": {
-          "key": "enableAblyAuctionCountdownWeb",
+        "auctionReferralUrls": {
+          "key": "auctionReferralUrls",
           "enabled": true,
           "variant": null,
           "reason": {
@@ -358,25 +385,25 @@
             "description": "Matched condition set 1"
           },
           "metadata": {
-            "id": 1088433,
-            "version": 6,
+            "id": 1106700,
+            "version": 1,
             "description": null,
             "payload": null,
             "has_experiment": false
           }
         },
-        "enableMultiCardSnapToSell": {
-          "key": "enableMultiCardSnapToSell",
+        "enableNewShippingFlow": {
+          "key": "enableNewShippingFlow",
           "enabled": true,
           "variant": null,
           "reason": {
             "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
+            "condition_index": 1,
+            "description": "Matched condition set 2"
           },
           "metadata": {
-            "id": 1111276,
-            "version": 11,
+            "id": 1171045,
+            "version": 3,
             "description": null,
             "payload": null,
             "has_experiment": false
@@ -399,6 +426,23 @@
             "has_experiment": false
           }
         },
+        "enableVaasIntakeTool": {
+          "key": "enableVaasIntakeTool",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1105834,
+            "version": 10,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
         "pauseAllCashAdvanceDisbursement": {
           "key": "pauseAllCashAdvanceDisbursement",
           "enabled": false,
@@ -416,34 +460,26 @@
             "has_experiment": false
           }
         },
-        "posthogFlagSmokeTest": {
-          "key": "posthogFlagSmokeTest",
+        "enableLegacyBulkTools": {
+          "key": "enableLegacyBulkTools",
           "enabled": false,
           "variant": null,
           "reason": {
             "code": "no_condition_match",
-            "condition_index": 0,
+            "condition_index": 2,
             "description": "No matching condition set"
           },
           "metadata": {
-            "id": 1056842,
-            "version": 4,
+            "id": 1106771,
+            "version": 6,
             "description": null,
             "payload": null,
             "has_experiment": false
           }
         }
       },
-      "requestId": "94515baf-2bdd-45cd-80d2-16604fdc2521",
-      "evaluatedAt": 1796932053045
-    }
-  },
-  {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/Me",
-    "data": {
-      "data": {
-        "me": null
-      }
+      "requestId": "d5606e5f-ced0-4426-b639-3aec493c975c",
+      "evaluatedAt": 1796933346538
     }
   },
   {
@@ -462,11 +498,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "ZCttNW1RbWN0N1hweUZmN1JCSUVQdWtUWkZ4aVRWUzZYKytvNmNVKytUQT03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzMjY1MywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0=",
+                "apiKey": "QjdlSno0WnFVYTVjOFR6K2ZVdnc2dTZmeG55eFJUeForYysxbk02bjk0RT03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0=",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "production_universal_search",
-              "expiresAt": 1796932653,
+              "expiresAt": 1796933946,
               "__typename": "SearchServiceConfig"
             },
             "assetSearch": {
@@ -479,11 +515,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "SWwzNVhsQWdJbDFadE1lL05LWUhzV0ZGWktXZGJOdVlHMzlBWnk1UDh0OD1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzMjY1MywgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
+                "apiKey": "UkFVclU1VFNUVXhTS3BxNk1pZmFINjdwT25IdUYrRDY5YnZTc1JHcGxFaz1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "prod_asset",
-              "expiresAt": 1796932653,
+              "expiresAt": 1796933946,
               "__typename": "SearchServiceConfig"
             },
             "auctionSearch": {
@@ -496,11 +532,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "NlNVWkRuQ3o0Smk3dit1L2RCT3UxRDJvUmtzZS9kTVNZVXgwTWJyU3FJND03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzMjY1MywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZSwgImZpbHRlcl9ieSI6ICJhdWN0aW9uSG91c2U6W0FsdF0mJmxpc3RpbmdUeXBlOltBVUNUSU9OXSJ9",
+                "apiKey": "WXZZQ2phdGFFcEdPdVB3N1BKTW52c1BaeDRyblZ2dW1kZDlKZWlORjh5VT03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZSwgImZpbHRlcl9ieSI6ICJhdWN0aW9uSG91c2U6W0FsdF0mJmxpc3RpbmdUeXBlOltBVUNUSU9OXSJ9",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "production_universal_search",
-              "expiresAt": 1796932653,
+              "expiresAt": 1796933946,
               "__typename": "SearchServiceConfig"
             },
             "soldListingSearch": {
@@ -513,11 +549,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "ZFJNclRDQ1JKbDZIdWpMUmN6eXpLUEFWY0xUUHBOemMxaDJwRFgwVDQ5az1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzMjY1MywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogInRpbWVTdGFtcEZvclNvcnRpbmc6PjE3ODkxNTYwNTMifQ==",
+                "apiKey": "Nlc4TmdHWjRuQ3FrK21GZENEWVpmMlNBMkZqbUpMY3VUZWJtRjdhWERGZz1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogInRpbWVTdGFtcEZvclNvcnRpbmc6PjE3ODkxNTczNDYifQ==",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "production_sold_listing_v2",
-              "expiresAt": 1796932653,
+              "expiresAt": 1796933946,
               "__typename": "SearchServiceConfig"
             },
             "pastAuctionSearch": {
@@ -530,11 +566,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "TGZ3U0pXVzJibWl4cGtsbXM2YXJzMC9kcyt6aWhEbmRZZjlQeFBzYUpxVT1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzMjY1MywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogImF1Y3Rpb25Ib3VzZTpbQWx0XSYmbGlzdGluZ1R5cGU6W0FVQ1RJT05dIn0=",
+                "apiKey": "MFZ1SFJaa3R1aUl5aU5Cek02VDNSSHhIZEIycUdQMWVVNkRGYy9PMmhyRT1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogImF1Y3Rpb25Ib3VzZTpbQWx0XSYmbGlzdGluZ1R5cGU6W0FVQ1RJT05dIn0=",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "production_sold_listing_v2",
-              "expiresAt": 1796932653,
+              "expiresAt": 1796933946,
               "__typename": "SearchServiceConfig"
             },
             "__typename": "SearchServiceConfigs"
@@ -576,59 +612,10 @@
     }
   },
   {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/SavedSearches",
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/Me",
     "data": {
       "data": {
-        "account": null
-      }
-    }
-  },
-  {
-    "endpoint": "https://main.realtime.ably.net/time?rnd=6694197674381426",
-    "data": [
-      1796932053202
-    ]
-  },
-  {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/RecentlyUpdatedAuctionItem",
-    "data": {
-      "data": {
-        "recentlyUpdatedAuctionItem": []
-      }
-    }
-  },
-  {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/WebConfig",
-    "data": {
-      "data": {
-        "config": {
-          "values": {
-            "mobileRelease": {
-              "enableAutoOta": true,
-              "enableManualOta": true,
-              "latestUrgentOtaVersion": "3.197.37",
-              "minimumSupportedAppVersion": "3.197.37"
-            },
-            "mobileTelemetry": {
-              "bootNetworkSampleRate": 1
-            },
-            "payment": {
-              "disablePaymentFlows": false
-            },
-            "shipping": {
-              "enableSaturdayDelivery": true
-            }
-          },
-          "__typename": "Config"
-        }
-      }
-    }
-  },
-  {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AccountPendingPaymentInitialization",
-    "data": {
-      "data": {
-        "account": null
+        "me": null
       }
     }
   },
@@ -654,47 +641,9 @@
     }
   },
   {
-    "endpoint": "https://api.stytch.com/sdk/v1/projects/bootstrap/public-token-live-b46d695e-c943-4d41-809f-fe40b713fdc8",
+    "endpoint": "https://oirt.aggle.net/echo/66537ae1-bb59-46d0-b040-e11cd953fd27",
     "data": {
-      "data": {
-        "captcha_settings": {
-          "enabled": false,
-          "providerType": null
-        },
-        "cname_domain": "login.alt.xyz",
-        "create_organization_enabled": false,
-        "dfp_protected_auth_enabled": true,
-        "dfp_protected_auth_mode": "DECISIONING",
-        "disable_sdk_watermark": true,
-        "email_domains": [
-          "news.alt.xyz",
-          "auth.alt.xyz"
-        ],
-        "fre_protected_auth_enabled": false,
-        "opaque_errors": true,
-        "password_config": null,
-        "pkce_required_for_email_magic_links": false,
-        "pkce_required_for_oauth": false,
-        "pkce_required_for_password_resets": false,
-        "pkce_required_for_sso": false,
-        "project_name": "Alt",
-        "rbac_policy": {
-          "resources": [],
-          "roles": [
-            {
-              "description": "Granted to all Users upon creation; grants permissions already implicitly granted to logged in Users via the SDK. Cannot be deleted.",
-              "permissions": [],
-              "role_id": "stytch_user"
-            }
-          ],
-          "scopes": []
-        },
-        "request_id": "request-id-live-2fd24d9a-664a-47b6-866c-0a10776b6426",
-        "siwe_required_for_crypto_wallets": false,
-        "slug_pattern": null,
-        "status_code": 200,
-        "vertical": "CONSUMER"
-      }
+      "echo": "66537ae1-bb59-46d0-b040-e11cd953fd27"
     }
   },
   {
@@ -730,11 +679,11 @@
         "use_cache_for": []
       },
       "user": {
-        "id": "6b1b01d58802600c79a981fe",
+        "id": "6b1b06e275db1532f3450552",
         "role": "visitor_role",
         "locale": "en",
         "has_conversations": false,
-        "anonymous_id": "e8b4d9a4-701d-4d74-8fbb-d21335630d80",
+        "anonymous_id": "5505dccd-c0a2-46b5-a94e-cf8f1ed2f09c",
         "country_code": "us",
         "new_session": true,
         "help_center_require_search": false,
@@ -744,7 +693,7 @@
       },
       "client_matches": [
         {
-          "user_id": "6b1b01d58802600c79a981fe",
+          "user_id": "6b1b06e275db1532f3450552",
           "company_id": "-1",
           "predicates": [
             {
@@ -817,7 +766,7 @@
         },
         "rtm": {
           "endpoints": [
-            "https://nexus-websocket-a.intercom.io/pubsub/5-mDMv8G3c4XwSn_wR_8eGWX7r5hUuIoWoig6KzH0Rs-z7K7pH_DNoina7mO4-aRJqHZ2uZeBuIzq-mtdfGmyxipRFgsdiIMsPrVHG"
+            "https://nexus-websocket-a.intercom.io/pubsub/5-PvB1bEalg6ZiWazgfwxv9f2LkUPnDe29bow-cN833AaijOSpfrxpYhPc90_HSd-unqbsSiklLbC1_Pynd3rFnrPZZD00b0plnGhS"
           ],
           "options": {
             "PING_TIMEOUT": 45000,
@@ -1020,12 +969,81 @@
     }
   },
   {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/SavedSearches",
+    "data": {
+      "data": {
+        "account": null
+      }
+    }
+  },
+  {
+    "endpoint": "https://main.realtime.ably.net/time?rnd=958195882780978",
+    "data": [
+      1796933346955
+    ]
+  },
+  {
     "endpoint": "https://api.stytch.com/v1/public/oauth/google/onetap/start?public_token=public-token-live-b46d695e-c943-4d41-809f-fe40b713fdc8",
     "data": {
       "google_client_id": "597491778317-6fi4mea9g639buc3in1mjovv3lbgqcmm.apps.googleusercontent.com",
       "oauth_callback_id": "oauth-callback-live-ea06a02a-ca9c-4ef5-a94e-e5234ad41046",
-      "request_id": "request-id-live-16fd47be-47ef-4250-82de-4d0025216edb",
+      "request_id": "request-id-live-4e007080-c32a-42fc-8209-6c082a0cd735",
       "status_code": 200
+    }
+  },
+  {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AccountPendingPaymentInitialization",
+    "data": {
+      "data": {
+        "account": null
+      }
+    }
+  },
+  {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/WebConfig",
+    "data": {
+      "data": {
+        "config": {
+          "values": {
+            "mobileRelease": {
+              "enableAutoOta": true,
+              "enableManualOta": true,
+              "latestUrgentOtaVersion": "3.197.37",
+              "minimumSupportedAppVersion": "3.197.37"
+            },
+            "mobileTelemetry": {
+              "bootNetworkSampleRate": 1
+            },
+            "payment": {
+              "disablePaymentFlows": false
+            },
+            "shipping": {
+              "enableSaturdayDelivery": true
+            }
+          },
+          "__typename": "Config"
+        }
+      }
+    }
+  },
+  {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/RecentlyUpdatedAuctionItem",
+    "data": {
+      "data": {
+        "recentlyUpdatedAuctionItem": []
+      }
+    }
+  },
+  {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AblyToken",
+    "data": {
+      "data": {
+        "ablyToken": {
+          "jwt": "eyJhbGciOiJIUzI1NiIsImtpZCI6IjRlOGdidy5mdHQ3S0EiLCJ0eXAiOiJKV1QifQ.eyJpYXQiOjE3OTY5MzMzNDcsImV4cCI6MTc5NjkzNjk0NywieC1hYmx5LWNhcGFiaWxpdHkiOiJ7XCJhdWN0aW9uQ3ljbGVzOjM3NDZcIjogW1wic3Vic2NyaWJlXCJdLCBcImF1Y3Rpb25DeWNsZXM6Mzc0N1wiOiBbXCJzdWJzY3JpYmVcIl0sIFwiYXBwQ29udHJvbDpmbGFnc1wiOiBbXCJzdWJzY3JpYmVcIl19IiwieC1hYmx5LWNsaWVudElkIjoiYW5vbjphN2Q3M2EyOC0yZmE0LTQ3YmEtYmU2OC0yZDdlNzEwZTU5MmEifQ.yWc2Vk6cHvigxfOPgYG1qSJz76DuSklyEoaix4DeR9c",
+          "expiresAt": "2026-12-10T21:09:07.496452+00:00",
+          "__typename": "AblyTokenPayload"
+        }
+      }
     }
   },
   {
@@ -1037,13 +1055,7 @@
     }
   },
   {
-    "endpoint": "https://oirt.aggle.net/echo/493762f9-2d4d-4bf7-99a6-673ecea17288",
-    "data": {
-      "echo": "493762f9-2d4d-4bf7-99a6-673ecea17288"
-    }
-  },
-  {
-    "endpoint": "https://slhgwnurt6v1e84fp.a1.typesense.net/multi_search?collection=prod_asset&use_cache=true&x-typesense-api-key=SWwzNVhsQWdJbDFadE1lL05LWUhzV0ZGWktXZGJOdVlHMzlBWnk1UDh0OD1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzMjY1MywgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
+    "endpoint": "https://slhgwnurt6v1e84fp.a1.typesense.net/multi_search?collection=prod_asset&use_cache=true&x-typesense-api-key=UkFVclU1VFNUVXhTS3BxNk1pZmFINjdwT25IdUYrRDY5YnZTc1JHcGxFaz1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
     "data": {
       "results": [
         {
@@ -1698,25 +1710,13 @@
             "q": "holo"
           },
           "search_cutoff": false,
-          "search_time_ms": 181
+          "search_time_ms": 175
         }
       ]
     }
   },
   {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AblyToken",
-    "data": {
-      "data": {
-        "ablyToken": {
-          "jwt": "eyJhbGciOiJIUzI1NiIsImtpZCI6IjRlOGdidy5mdHQ3S0EiLCJ0eXAiOiJKV1QifQ.eyJpYXQiOjE3OTY5MzIwNTMsImV4cCI6MTc5NjkzNTY1MywieC1hYmx5LWNhcGFiaWxpdHkiOiJ7XCJhdWN0aW9uQ3ljbGVzOjM3NDZcIjogW1wic3Vic2NyaWJlXCJdLCBcImF1Y3Rpb25DeWNsZXM6Mzc0N1wiOiBbXCJzdWJzY3JpYmVcIl0sIFwiYXBwQ29udHJvbDpmbGFnc1wiOiBbXCJzdWJzY3JpYmVcIl19IiwieC1hYmx5LWNsaWVudElkIjoiYW5vbjowZmFhYzczNC1lMWIxLTQ5NjUtOGVlMy0zMjFkNDJmZWI3MjYifQ.a8wFtblIAqZRL1gLgm2PBvIx7zUKx048mAUbWEnHSDM",
-          "expiresAt": "2026-12-10T20:47:33.933900+00:00",
-          "__typename": "AblyTokenPayload"
-        }
-      }
-    }
-  },
-  {
-    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&per_page=0&q=holo&use_cache=true&x-typesense-api-key=ZCttNW1RbWN0N1hweUZmN1JCSUVQdWtUWkZ4aVRWUzZYKytvNmNVKytUQT03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzMjY1MywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
+    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&per_page=0&q=holo&use_cache=true&x-typesense-api-key=QjdlSno0WnFVYTVjOFR6K2ZVdnc2dTZmeG55eFJUeForYysxbk02bjk0RT03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
     "data": {
       "results": [
         {
@@ -1724,7 +1724,7 @@
             {
               "counts": [
                 {
-                  "count": 11563,
+                  "count": 11560,
                   "highlighted": "eBay",
                   "value": "eBay"
                 },
@@ -1756,9 +1756,9 @@
               }
             }
           ],
-          "found": 12611,
+          "found": 12608,
           "hits": [],
-          "out_of": 4130287,
+          "out_of": 4128384,
           "page": 1,
           "request_params": {
             "collection_name": "production_universal_search",
@@ -1767,19 +1767,109 @@
             "q": "holo"
           },
           "search_cutoff": false,
-          "search_time_ms": 742
+          "search_time_ms": 655
         }
       ]
     }
   },
   {
-    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&use_cache=true&x-typesense-api-key=ZCttNW1RbWN0N1hweUZmN1JCSUVQdWtUWkZ4aVRWUzZYKytvNmNVKytUQT03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzMjY1MywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
+    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&use_cache=true&x-typesense-api-key=QjdlSno0WnFVYTVjOFR6K2ZVdnc2dTZmeG55eFJUeForYysxbk02bjk0RT03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
     "data": {
       "results": [
         {
           "facet_counts": [],
-          "found": 12611,
+          "found": 12608,
           "hits": [
+            {
+              "document": {
+                "altValue": 1866.34,
+                "altValueCents": 186634,
+                "altValueConfidenceMetric": 50.0,
+                "altValueLowerBound": 1444.55,
+                "altValueUpperBound": 2411.28,
+                "assetId": "228311c0-76d5-4c58-8896-d0dc63e92b75",
+                "auctionCycleId": -1,
+                "auctionHouse": "Alt",
+                "brand": "Pokemon Pop Series 2",
+                "cardNumber": "17",
+                "category": "POKEMON_CARDS",
+                "createdAt": 1794960926,
+                "disallowOffers": false,
+                "expiresAtEpoch": 999999999999,
+                "grade": "8",
+                "gradeKey": "PSA-8",
+                "gradingCompany": "PSA",
+                "greatPrice": true,
+                "greatValue": "Great Value",
+                "hasBestPrices": true,
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "20fbfa01-e899-49df-ab6a-7bda9b068149",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://onlyalt-images.s3.us-east-2.amazonaws.com/image/public/85e49457-113d-434f-8a9e-bf997f80c802_1771618976216_front.png"
+                  },
+                  {
+                    "position": "BACK",
+                    "url": "https://onlyalt-images.s3.us-east-2.amazonaws.com/image/public/85e49457-113d-434f-8a9e-bf997f80c802_1771618976216_back.png"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "itemId": "2105aeb7-f8d6-4629-92f2-2b40c4ca6799",
+                "itemName": "2005 Pokemon Pop Series 2 Holo Celebi Ex #17 PSA 8",
+                "latestExternalTransaction": {
+                  "platform": "eBay",
+                  "price": 795.0
+                },
+                "listingCount": 1,
+                "listingId": "20fbfa01-e899-49df-ab6a-7bda9b068149",
+                "listingType": "FIXED_PRICE",
+                "name": "2005 Pokemon Pop Series 2 Holo Celebi Ex #17",
+                "objectID": "20fbfa01-e899-49df-ab6a-7bda9b068149",
+                "orderForListingTypeAndState": 2,
+                "pop": 472,
+                "price": 1800.0,
+                "priceAltValueDifference": -66.34,
+                "priceCents": 180000,
+                "showResult": true,
+                "subject": "Celebi Ex",
+                "timeStampForSorting": 1796931979,
+                "updatedAt": 1796931979,
+                "valueScore": 9.573707287720959,
+                "variety": "Holo",
+                "watchCount": 15,
+                "year": 2005,
+                "yearStr": "2005"
+              },
+              "highlight": {
+                "variety": {
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "<mark>Holo</mark>"
+                }
+              },
+              "highlights": [
+                {
+                  "field": "variety",
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "<mark>Holo</mark>"
+                }
+              ],
+              "text_match": 578730123373578329,
+              "text_match_info": {
+                "best_field_score": "1108091342849",
+                "best_field_weight": 11,
+                "fields_matched": 1,
+                "num_tokens_dropped": 0,
+                "score": "578730123373578329",
+                "tokens_matched": 1,
+                "typo_prefix_score": 0
+              }
+            },
             {
               "document": {
                 "altValue": 209.98,
@@ -6310,92 +6400,9 @@
                 "tokens_matched": 1,
                 "typo_prefix_score": 0
               }
-            },
-            {
-              "document": {
-                "altValue": 120.19,
-                "altValueCents": 12019,
-                "altValueConfidenceMetric": 80.0,
-                "altValueLowerBound": 100.86,
-                "altValueUpperBound": 143.22,
-                "assetId": "1b292a76-20f2-43ed-bf44-640d95579499",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "brand": "Pokemon Gym 2 Challenge From the Darkness Japanese",
-                "cardNumber": "003",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796928825,
-                "expiresAt": null,
-                "expiresAtEpoch": 999999999999,
-                "grade": "8",
-                "gradeKey": "PSA-8",
-                "gradingCompany": "PSA",
-                "greatPrice": false,
-                "greatValue": null,
-                "hasBestPrices": false,
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_1978ad98-face-4b70-bf22-69c648909025",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/257892368178_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "1978ad98-face-4b70-bf22-69c648909025",
-                "listingType": "EXTERNAL_FIXED_PRICE",
-                "lotId": "257892368178",
-                "name": "1999 Pokemon Gym 2 Challenge From the Darkness Japanese Holo Erika's Venusaur #003",
-                "objectID": "live_1978ad98-face-4b70-bf22-69c648909025",
-                "orderForListingTypeAndState": 3,
-                "pop": 1794,
-                "price": 175.0,
-                "priceAltValueDifference": 54.81,
-                "priceCents": 17500,
-                "rawName": "ERIKA'S VENUSAUR PSA 8 - 1999 POKEMON JAPANESE GYM 2 #3",
-                "showResult": true,
-                "subject": "Erika's Venusaur",
-                "timeStampForSorting": 1796928825,
-                "updatedAt": 1796928748,
-                "url": "https://www.ebay.com/itm/257892368178",
-                "valueScore": -1.2163448288382983,
-                "variety": "Holo",
-                "watchCount": 0,
-                "year": 1999,
-                "yearStr": "1999"
-              },
-              "highlight": {
-                "variety": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "<mark>Holo</mark>"
-                }
-              },
-              "highlights": [
-                {
-                  "field": "variety",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "<mark>Holo</mark>"
-                }
-              ],
-              "text_match": 578730123373578329,
-              "text_match_info": {
-                "best_field_score": "1108091342849",
-                "best_field_weight": 11,
-                "fields_matched": 1,
-                "num_tokens_dropped": 0,
-                "score": "578730123373578329",
-                "tokens_matched": 1,
-                "typo_prefix_score": 0
-              }
             }
           ],
-          "out_of": 4130287,
+          "out_of": 4128384,
           "page": 1,
           "request_params": {
             "collection_name": "production_universal_search",
@@ -6404,7 +6411,7 @@
             "q": "holo"
           },
           "search_cutoff": false,
-          "search_time_ms": 744
+          "search_time_ms": 656
         }
       ]
     }
@@ -6414,6 +6421,13 @@
     "data": {
       "data": {
         "universalWatcherCounts": [
+          {
+            "watchCount": 15,
+            "sourceId": "20fbfa01-e899-49df-ab6a-7bda9b068149",
+            "listingType": "FIXED_PRICE",
+            "watching": false,
+            "__typename": "UniversalWatcherCountPayload"
+          },
           {
             "watchCount": 0,
             "sourceId": "90627e5a-eb57-43c1-8446-39d61aefe0bd",
@@ -6756,27 +6770,168 @@
             "listingType": "EXTERNAL_FIXED_PRICE",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
-          },
-          {
-            "watchCount": 0,
-            "sourceId": "1978ad98-face-4b70-bf22-69c648909025",
-            "listingType": "EXTERNAL_FIXED_PRICE",
-            "watching": false,
-            "__typename": "UniversalWatcherCountPayload"
           }
         ]
       }
     }
   },
   {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AccountPermissions",
+    "data": {
+      "data": {
+        "accountPermissions": {
+          "permissions": [
+            {
+              "operation": "BID",
+              "allowed": true,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "MARKETPLACE_BUY",
+              "allowed": true,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "SELL",
+              "allowed": true,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "REQUEST_VAULT_OUTTAKE",
+              "allowed": true,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "ALT_BALANCE_WITHDRAW",
+              "allowed": true,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_BID_PAYMENT_METHOD_REQUIREMENT",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_BID_BANK_ACCOUNT_REQUIREMENT",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_STANDARD_BID_COLLATERAL",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_HIGH_TIER_BID_COLLATERAL",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_PAST_DUE_BID_RESTRICTION",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "BID_ABOVE_STANDARD_CEILING",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_SAME_BILLING_ADDRESS_BID_CHECK",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_SAME_PAYMENT_METHOD_BID_CHECK",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_SUSPENDED_PAYMENT_METHOD_BID_CHECK",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "OUTTAKE_VIA_USPS_GROUND_ADVANTAGE",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_OUTTAKE_PAST_DUE_RESTRICTION",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_ACH_PAYMENT_LIMIT_FOR_USER",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_AUTOMATIC_PAYMENTS_FOR_USER",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_BANK_LOGIN_REQUIREMENT_FOR_LOW_BALANCE_ACCOUNTS",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_SAME_BANK_ACCOUNT_FIXED_PRICE_CHECK_FOR_USER",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "VIEW_LIVE_AUCTION_BIDS",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "HOLD_CASH_ADVANCE_DISBURSEMENT",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "SKIP_AUTOMATIC_CASH_ADVANCE_QUOTES",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "VIEW_FULL_SOLD_HISTORY",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "BULK_BID",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "REFRESH_LISTING",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "MANAGE_SEARCH_RULES",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            }
+          ],
+          "error": null,
+          "__typename": "AccountPermissionsPayload"
+        }
+      }
+    }
+  },
+  {
     "endpoint": "https://api2.branch.io/v1/open",
     "data": {
-      "browser_fingerprint_id": "1659660211671948266",
+      "browser_fingerprint_id": "1659665636067575772",
       "data": "{\"+clicked_branch_link\":false,\"+is_first_session\":false}",
       "has_app": false,
-      "identity_id": "1659660212447170698",
-      "link": "https://alt.app.link?%24identity_id=1659660212447170698",
-      "session_id": "1659660212451434841"
+      "identity_id": "1659665636474916258",
+      "link": "https://alt.app.link?%24identity_id=1659665636474916258",
+      "session_id": "1659665636475035958"
     }
   },
   {
