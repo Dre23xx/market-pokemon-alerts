@@ -167,7 +167,9 @@ async def run_search(context, search_cfg: dict):
             break
         previous_height = new_height
 
-    card_links = await page.query_selector_all("a[href*='/listing/'], a[href*='/asset/'], a[href*='/item/']")
+    card_links = await page.query_selector_all(
+        "a[href*='/itm/'], a[href*='/listing/'], a[href*='/asset/'], a[href*='/item/']"
+    )
     scraped_at = datetime.now(timezone.utc).isoformat()
 
     for card in card_links:
