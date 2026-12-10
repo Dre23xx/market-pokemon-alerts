@@ -178,57 +178,50 @@ async def run_search(context, search_cfg: dict):
 
     print(f"\n--- Running Search: {search_name} ---")
     print(f"Loading filtered page: {target_url}")
-    await page.goto(target_url, wait_until="networkidle", timeout=60000)
+        await page.goto(target_url, wait_until="networkidle", timeout=60000)
     await asyncio.sleep(3)
 
     scraped_at = datetime.now(timezone.utc).isoformat()
     seen_in_loop = set()
-    card_links = []
 
     for i in range(MAX_SCROLLS):
         batch = await page.query_selector_all("a[href*='/itm/']")
-        for el in batch:
-            h = await el.get_attribute("href")
-            if h and h not in seen_in_loop:
-                seen_in_loop.add(h)
-                card_links.append(el)
+        for card in batch:
+            href = await card.get_attribute("href")
+            if not href:
+                continue
+            raw_full_url = f"https://alt.xyz{href}" if href.startswith("/") else href
+            clean_url = normalize_alt_url(raw_full_url)
+            if not clean_url or clean_url in seen_in_loop:
+                continue
+
+            raw_text = await card.inner_text()
+            lines = [line.strip() for line in raw_text.split("\n") if line.strip()]
+            if not lines:
+                continue
+
+            if not is_1999_to_2006(raw_text):
+                continue
+
+            seen_in_loop.add(clean_url)
+            img_el = await card.query_selector("img")
+            img_src = await img_el.get_attribute("src") if img_el else None
+
+            row = {
+                "scraped_at_utc": scraped_at,
+                "search_name": search_name,
+                "url": clean_url,
+                "image_url": img_src,
+                "full_card_text": " | ".join(lines),
+                "lines": lines,
+            }
+            for idx, line in enumerate(lines, start=1):
+                row[f"field_{idx}"] = line
+
+            dom_cards.append(row)
+
         await page.evaluate("window.scrollBy(0, 1200)")
         await asyncio.sleep(2.0)
-
-    for card in card_links:
-
-        href = await card.get_attribute("href")
-        if not href:
-            continue
-        raw_full_url = f"https://alt.xyz{href}" if href.startswith("/") else href
-        clean_url = normalize_alt_url(raw_full_url)
-        if not clean_url:
-            continue
-
-        raw_text = await card.inner_text()
-        lines = [line.strip() for line in raw_text.split("\n") if line.strip()]
-        if not lines:
-            continue
-
-        # Strict 1999–2006 year check
-        if not is_1999_to_2006(raw_text):
-            continue
-
-        img_el = await card.query_selector("img")
-        img_src = await img_el.get_attribute("src") if img_el else None
-
-        row = {
-            "scraped_at_utc": scraped_at,
-            "search_name": search_name,
-            "url": clean_url,
-            "image_url": img_src,
-            "full_card_text": " | ".join(lines),
-            "lines": lines,
-        }
-        for idx, line in enumerate(lines, start=1):
-            row[f"field_{idx}"] = line
-
-        dom_cards.append(row)
 
     await page.close()
 
