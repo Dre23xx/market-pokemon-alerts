@@ -178,7 +178,7 @@ async def run_search(context, search_cfg: dict):
 
     print(f"\n--- Running Search: {search_name} ---")
     print(f"Loading filtered page: {target_url}")
-        await page.goto(target_url, wait_until="networkidle", timeout=60000)
+    await page.goto(target_url, wait_until="networkidle", timeout=60000)
     await asyncio.sleep(3)
 
     scraped_at = datetime.now(timezone.utc).isoformat()
