@@ -14,7 +14,7 @@
                     "protocol": "https"
                   }
                 ],
-                "apiKey": "eStGWUsraVU2WThwRW9aK1p0eW0vWHpkRlREQ0NXTmpmRmhYT2dIWkdwbz03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkyNzkwMywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0="
+                "apiKey": "SXZYaGI3djR6OFdTQVA0UUdUa211a3hGVmtQckR4U2ZWb0tORy83MWM2MD03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkyODczNCwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0="
               },
               "collectionName": "production_universal_search"
             }
@@ -33,6 +33,90 @@
           },
           {
             "id": 3747
+          }
+        ]
+      }
+    }
+  },
+  {
+    "endpoint": "https://api.stytch.com/sdk/v1/projects/bootstrap/public-token-live-b46d695e-c943-4d41-809f-fe40b713fdc8",
+    "data": {
+      "data": {
+        "captcha_settings": {
+          "enabled": true,
+          "providerType": "GoogleRecaptchaEnterpriseSilentIOS",
+          "siteKey": "6LfL3REsAAAAAFvpkuuBwXmM_SuM2WKWqDdZtQvk"
+        },
+        "cname_domain": "login.alt.xyz",
+        "create_organization_enabled": false,
+        "dfp_protected_auth_enabled": true,
+        "dfp_protected_auth_mode": "DECISIONING",
+        "disable_sdk_watermark": true,
+        "email_domains": [
+          "news.alt.xyz",
+          "auth.alt.xyz"
+        ],
+        "fre_protected_auth_enabled": false,
+        "opaque_errors": true,
+        "password_config": null,
+        "pkce_required_for_email_magic_links": false,
+        "pkce_required_for_oauth": false,
+        "pkce_required_for_password_resets": false,
+        "pkce_required_for_sso": false,
+        "project_name": "Alt",
+        "rbac_policy": {
+          "resources": [],
+          "roles": [
+            {
+              "description": "Granted to all Users upon creation; grants permissions already implicitly granted to logged in Users via the SDK. Cannot be deleted.",
+              "permissions": [],
+              "role_id": "stytch_user"
+            }
+          ],
+          "scopes": []
+        },
+        "request_id": "request-id-live-a070a4b2-6cc6-4f5c-b760-6b3f23a5180b",
+        "siwe_required_for_crypto_wallets": false,
+        "slug_pattern": null,
+        "status_code": 200,
+        "vertical": "CONSUMER"
+      }
+    }
+  },
+  {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/SavedSearches",
+    "data": {
+      "data": {
+        "account": null
+      }
+    }
+  },
+  {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AuctionCycles",
+    "data": {
+      "data": {
+        "auctionCycles": [
+          {
+            "description": "",
+            "expiresAt": "2026-12-11T01:00:00+00:00",
+            "extendedBiddingWindowSeconds": 0,
+            "id": 3746,
+            "name": "Nov 27 - Dec 10, 2026",
+            "state": "ENDING_TODAY",
+            "enteredHalfBidding": false,
+            "version": 1,
+            "__typename": "AuctionCyclePayload"
+          },
+          {
+            "description": "",
+            "expiresAt": "2026-12-18T01:00:00+00:00",
+            "extendedBiddingWindowSeconds": 0,
+            "id": 3747,
+            "name": "Dec 04 - Dec 17, 2026",
+            "state": "LIVE",
+            "enteredHalfBidding": false,
+            "version": 1,
+            "__typename": "AuctionCyclePayload"
           }
         ]
       }
@@ -2620,7 +2704,7 @@
               }
             }
           ],
-          "out_of": 4109909,
+          "out_of": 4110236,
           "page": 1,
           "request_params": {
             "collection_name": "production_universal_search",
@@ -2629,47 +2713,16 @@
             "q": ""
           },
           "search_cutoff": false,
-          "search_time_ms": 701
+          "search_time_ms": 709
         }
       ]
     }
   },
   {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AuctionCycles",
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/Me",
     "data": {
       "data": {
-        "auctionCycles": [
-          {
-            "description": "",
-            "expiresAt": "2026-12-11T01:00:00+00:00",
-            "extendedBiddingWindowSeconds": 0,
-            "id": 3746,
-            "name": "Nov 27 - Dec 10, 2026",
-            "state": "ENDING_TODAY",
-            "enteredHalfBidding": false,
-            "version": 1,
-            "__typename": "AuctionCyclePayload"
-          },
-          {
-            "description": "",
-            "expiresAt": "2026-12-18T01:00:00+00:00",
-            "extendedBiddingWindowSeconds": 0,
-            "id": 3747,
-            "name": "Dec 04 - Dec 17, 2026",
-            "state": "LIVE",
-            "enteredHalfBidding": false,
-            "version": 1,
-            "__typename": "AuctionCyclePayload"
-          }
-        ]
-      }
-    }
-  },
-  {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/SavedSearches",
-    "data": {
-      "data": {
-        "account": null
+        "me": null
       }
     }
   },
@@ -2689,11 +2742,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "eStGWUsraVU2WThwRW9aK1p0eW0vWHpkRlREQ0NXTmpmRmhYT2dIWkdwbz03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkyNzkwMywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0=",
+                "apiKey": "SXZYaGI3djR6OFdTQVA0UUdUa211a3hGVmtQckR4U2ZWb0tORy83MWM2MD03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkyODczNCwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0=",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "production_universal_search",
-              "expiresAt": 1796927903,
+              "expiresAt": 1796928734,
               "__typename": "SearchServiceConfig"
             },
             "assetSearch": {
@@ -2706,11 +2759,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "RTN6dDI4VWc4ejRoWTBPeWpBaVJUb1NXa1hvSFNFeTh3ZUlsdFh5WUowUT1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkyNzkwMywgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
+                "apiKey": "VzRvNWl1YTgvNG43cjVxeFpWZzBBVmk1d2h5dnpGNHY1eWo2OXJGdTJqZz1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkyODczNCwgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "prod_asset",
-              "expiresAt": 1796927903,
+              "expiresAt": 1796928734,
               "__typename": "SearchServiceConfig"
             },
             "auctionSearch": {
@@ -2723,11 +2776,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "QlMweXZ1WHN4Q084UkpEL0VkQmtIeTlqT29HSHcvcElvczJ1STAzMFl3OD03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkyNzkwMywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZSwgImZpbHRlcl9ieSI6ICJhdWN0aW9uSG91c2U6W0FsdF0mJmxpc3RpbmdUeXBlOltBVUNUSU9OXSJ9",
+                "apiKey": "OGYrdjZUbjdZT2N4dTMrdFM1RDhwWDJuUWpUNUFsT0prWEdndlllNzlQMD03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkyODczNCwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZSwgImZpbHRlcl9ieSI6ICJhdWN0aW9uSG91c2U6W0FsdF0mJmxpc3RpbmdUeXBlOltBVUNUSU9OXSJ9",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "production_universal_search",
-              "expiresAt": 1796927903,
+              "expiresAt": 1796928734,
               "__typename": "SearchServiceConfig"
             },
             "soldListingSearch": {
@@ -2740,11 +2793,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "ak1pQkVpcEN2UFdrUG9UakZFeitESHJ1S3FlNzd0RnlSWlVEYzM5NnlRST1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkyNzkwMywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogInRpbWVTdGFtcEZvclNvcnRpbmc6PjE3ODkxNTEzMDMifQ==",
+                "apiKey": "bHBNZExPSmR3Um1rQUcza3FDQ0wxZkJINUJKSUJ0a0FUNjVwSUN6WGg3OD1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkyODczNCwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogInRpbWVTdGFtcEZvclNvcnRpbmc6PjE3ODkxNTIxMzQifQ==",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "production_sold_listing_v2",
-              "expiresAt": 1796927903,
+              "expiresAt": 1796928734,
               "__typename": "SearchServiceConfig"
             },
             "pastAuctionSearch": {
@@ -2757,11 +2810,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "YXFmcTd5Zm1jV0ZoYWt5RTlVaUV1c2JVMXJFdUcxT0tUZUVFOTI5MGpaOD1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkyNzkwMywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogImF1Y3Rpb25Ib3VzZTpbQWx0XSYmbGlzdGluZ1R5cGU6W0FVQ1RJT05dIn0=",
+                "apiKey": "czRZclFhNmZzdDNRdjltV3BhREdXQU1xeFBuNU9JYXdSZWt4ZGNKbVlBTT1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkyODczNCwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogImF1Y3Rpb25Ib3VzZTpbQWx0XSYmbGlzdGluZ1R5cGU6W0FVQ1RJT05dIn0=",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "production_sold_listing_v2",
-              "expiresAt": 1796927903,
+              "expiresAt": 1796928734,
               "__typename": "SearchServiceConfig"
             },
             "__typename": "SearchServiceConfigs"
@@ -2772,218 +2825,43 @@
     }
   },
   {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/Me",
-    "data": {
-      "data": {
-        "me": null
-      }
-    }
-  },
-  {
     "endpoint": "https://o448085.ingest.sentry.io/api/5428899/envelope/?sentry_key=813af7e92ec548319aca5af3d406eeed&sentry_version=7&sentry_client=sentry.javascript.react%2F7.27.0",
     "data": {}
   },
   {
-    "endpoint": "https://api.stytch.com/sdk/v1/projects/bootstrap/public-token-live-b46d695e-c943-4d41-809f-fe40b713fdc8",
-    "data": {
-      "data": {
-        "captcha_settings": {
-          "enabled": false,
-          "providerType": null
-        },
-        "cname_domain": "login.alt.xyz",
-        "create_organization_enabled": false,
-        "dfp_protected_auth_enabled": true,
-        "dfp_protected_auth_mode": "DECISIONING",
-        "disable_sdk_watermark": true,
-        "email_domains": [
-          "news.alt.xyz",
-          "auth.alt.xyz"
-        ],
-        "fre_protected_auth_enabled": false,
-        "opaque_errors": true,
-        "password_config": null,
-        "pkce_required_for_email_magic_links": false,
-        "pkce_required_for_oauth": false,
-        "pkce_required_for_password_resets": false,
-        "pkce_required_for_sso": false,
-        "project_name": "Alt",
-        "rbac_policy": {
-          "resources": [],
-          "roles": [
-            {
-              "description": "Granted to all Users upon creation; grants permissions already implicitly granted to logged in Users via the SDK. Cannot be deleted.",
-              "permissions": [],
-              "role_id": "stytch_user"
-            }
-          ],
-          "scopes": []
-        },
-        "request_id": "request-id-live-909294f7-3ae9-4db6-a14e-48cc638052bc",
-        "siwe_required_for_crypto_wallets": false,
-        "slug_pattern": null,
-        "status_code": 200,
-        "vertical": "CONSUMER"
-      }
-    }
-  },
-  {
-    "endpoint": "https://main.realtime.ably.net/time?rnd=2081178048396748",
+    "endpoint": "https://main.realtime.ably.net/time?rnd=9119074681336821",
     "data": [
-      1796927303498
+      1796928135383
     ]
   },
   {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/RecentlyUpdatedAuctionItem",
+    "endpoint": "https://api-iam.intercom.io/messenger/web/launcher_settings",
     "data": {
-      "data": {
-        "recentlyUpdatedAuctionItem": []
-      }
+      "alignment": "right",
+      "color": "#7c50fd",
+      "color_dark": "#ffffff",
+      "has_required_features": true,
+      "horizontal_padding": 25,
+      "instant_boot_enabled": false,
+      "launcher_logo_url": null,
+      "launcher_logo_dark_url": null,
+      "messenger_layout": "widget",
+      "messenger_mode_switcher_enabled": false,
+      "secondary_color": "#7c50fd",
+      "secondary_color_dark": "#ffffff",
+      "show_launcher": true,
+      "theme_mode": "light",
+      "updated_at": 1796908268,
+      "vertical_padding": 25
     }
   },
   {
-    "endpoint": "https://us.i.posthog.com/flags/?v=2&_=1796927303554&ver=1.393.5&compression=base64",
+    "endpoint": "https://us.i.posthog.com/flags/?v=2&_=1796928135311&ver=1.393.5&compression=base64",
     "data": {
       "errorsWhileComputingFlags": false,
       "flags": {
-        "enableCommerceSearchWeb": {
-          "key": "enableCommerceSearchWeb",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1209630,
-            "version": 1,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "posthogFlagSmokeTest": {
-          "key": "posthogFlagSmokeTest",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1056842,
-            "version": 4,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "maxAmountPayableWithCreditCard": {
-          "key": "maxAmountPayableWithCreditCard",
-          "enabled": true,
-          "variant": "default",
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 2,
-            "description": "Matched condition set 3"
-          },
-          "metadata": {
-            "id": 1076078,
-            "version": 6,
-            "description": null,
-            "payload": "20000",
-            "has_experiment": false
-          }
-        },
-        "enableNewMobileAxn": {
-          "key": "enableNewMobileAxn",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 1,
-            "description": "Matched condition set 2"
-          },
-          "metadata": {
-            "id": 1147903,
-            "version": 4,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableAltValueReport": {
-          "key": "enableAltValueReport",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1196423,
-            "version": 2,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "maxWithdrawableAmount": {
-          "key": "maxWithdrawableAmount",
-          "enabled": true,
-          "variant": "default",
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 2,
-            "description": "Matched condition set 3"
-          },
-          "metadata": {
-            "id": 1076079,
-            "version": 3,
-            "description": null,
-            "payload": "100000",
-            "has_experiment": false
-          }
-        },
-        "enableNfcTapVerification": {
-          "key": "enableNfcTapVerification",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1184981,
-            "version": 3,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "auctionReferralUrls": {
-          "key": "auctionReferralUrls",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1106700,
-            "version": 1,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableInternationalIntake": {
-          "key": "enableInternationalIntake",
+        "pauseAllCashAdvanceDisbursement": {
+          "key": "pauseAllCashAdvanceDisbursement",
           "enabled": false,
           "variant": null,
           "reason": {
@@ -2992,49 +2870,15 @@
             "description": "Out of rollout bound"
           },
           "metadata": {
-            "id": 1196069,
+            "id": 1099952,
             "version": 1,
             "description": null,
             "payload": null,
             "has_experiment": false
           }
         },
-        "enableLegacyBulkTools": {
-          "key": "enableLegacyBulkTools",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 2,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1106771,
-            "version": 6,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableFlagSmokeTest": {
-          "key": "enableFlagSmokeTest",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1097768,
-            "version": 3,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableAblyAuctionCountdownMobile": {
-          "key": "enableAblyAuctionCountdownMobile",
+        "enableMultiCardSnapToSell": {
+          "key": "enableMultiCardSnapToSell",
           "enabled": true,
           "variant": null,
           "reason": {
@@ -3043,79 +2887,11 @@
             "description": "Matched condition set 1"
           },
           "metadata": {
-            "id": 1088432,
-            "version": 2,
+            "id": 1111276,
+            "version": 11,
             "description": null,
             "payload": null,
             "has_experiment": false
-          }
-        },
-        "enableAblyAuctionCountdownWeb": {
-          "key": "enableAblyAuctionCountdownWeb",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1088433,
-            "version": 6,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "hideAltValueExperiment": {
-          "key": "hideAltValueExperiment",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1107379,
-            "version": 2,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableCommerceSearch": {
-          "key": "enableCommerceSearch",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1105874,
-            "version": 39,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "commerceSearchExperiment": {
-          "key": "commerceSearchExperiment",
-          "enabled": true,
-          "variant": "test",
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1127586,
-            "version": 14,
-            "description": null,
-            "payload": null,
-            "has_experiment": true
           }
         },
         "hideAtShowCashAdvance": {
@@ -3169,69 +2945,52 @@
             "has_experiment": false
           }
         },
-        "enableMultiCardSnapToSell": {
-          "key": "enableMultiCardSnapToSell",
-          "enabled": true,
+        "enableFlagSmokeTest": {
+          "key": "enableFlagSmokeTest",
+          "enabled": false,
           "variant": null,
           "reason": {
-            "code": "condition_match",
+            "code": "no_condition_match",
             "condition_index": 0,
-            "description": "Matched condition set 1"
+            "description": "No matching condition set"
           },
           "metadata": {
-            "id": 1111276,
-            "version": 11,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "defaultAtShowQuoteToAccount": {
-          "key": "defaultAtShowQuoteToAccount",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1099959,
-            "version": 2,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableNewShippingFlow": {
-          "key": "enableNewShippingFlow",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 1,
-            "description": "Matched condition set 2"
-          },
-          "metadata": {
-            "id": 1171045,
+            "id": 1097768,
             "version": 3,
             "description": null,
             "payload": null,
             "has_experiment": false
           }
         },
-        "pauseAllCashAdvanceDisbursement": {
-          "key": "pauseAllCashAdvanceDisbursement",
+        "enableLegacyBulkTools": {
+          "key": "enableLegacyBulkTools",
           "enabled": false,
           "variant": null,
           "reason": {
-            "code": "out_of_rollout_bound",
-            "condition_index": 0,
-            "description": "Out of rollout bound"
+            "code": "no_condition_match",
+            "condition_index": 2,
+            "description": "No matching condition set"
           },
           "metadata": {
-            "id": 1099952,
-            "version": 1,
+            "id": 1106771,
+            "version": 6,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "hideAltValueExperiment": {
+          "key": "hideAltValueExperiment",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1107379,
+            "version": 2,
             "description": null,
             "payload": null,
             "has_experiment": false
@@ -3254,6 +3013,40 @@
             "has_experiment": false
           }
         },
+        "auctionReferralUrls": {
+          "key": "auctionReferralUrls",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1106700,
+            "version": 1,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "maxWithdrawableAmount": {
+          "key": "maxWithdrawableAmount",
+          "enabled": true,
+          "variant": "default",
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 2,
+            "description": "Matched condition set 3"
+          },
+          "metadata": {
+            "id": 1076079,
+            "version": 3,
+            "description": null,
+            "payload": "100000",
+            "has_experiment": false
+          }
+        },
         "acceptIntlRerateDrift": {
           "key": "acceptIntlRerateDrift",
           "enabled": true,
@@ -3270,49 +3063,561 @@
             "payload": "[]",
             "has_experiment": false
           }
+        },
+        "enableCommerceSearchWeb": {
+          "key": "enableCommerceSearchWeb",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1209630,
+            "version": 1,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableNfcTapVerification": {
+          "key": "enableNfcTapVerification",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1184981,
+            "version": 3,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "posthogFlagSmokeTest": {
+          "key": "posthogFlagSmokeTest",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1056842,
+            "version": 4,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableNewMobileAxn": {
+          "key": "enableNewMobileAxn",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 1,
+            "description": "Matched condition set 2"
+          },
+          "metadata": {
+            "id": 1147903,
+            "version": 4,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableNewShippingFlow": {
+          "key": "enableNewShippingFlow",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 1,
+            "description": "Matched condition set 2"
+          },
+          "metadata": {
+            "id": 1171045,
+            "version": 3,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "maxAmountPayableWithCreditCard": {
+          "key": "maxAmountPayableWithCreditCard",
+          "enabled": true,
+          "variant": "default",
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 2,
+            "description": "Matched condition set 3"
+          },
+          "metadata": {
+            "id": 1076078,
+            "version": 7,
+            "description": null,
+            "payload": "20000",
+            "has_experiment": false
+          }
+        },
+        "enableAblyAuctionCountdownMobile": {
+          "key": "enableAblyAuctionCountdownMobile",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1088432,
+            "version": 2,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableInternationalIntake": {
+          "key": "enableInternationalIntake",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "out_of_rollout_bound",
+            "condition_index": 0,
+            "description": "Out of rollout bound"
+          },
+          "metadata": {
+            "id": 1196069,
+            "version": 1,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableCommerceSearch": {
+          "key": "enableCommerceSearch",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1105874,
+            "version": 39,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "commerceSearchExperiment": {
+          "key": "commerceSearchExperiment",
+          "enabled": true,
+          "variant": "test",
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1127586,
+            "version": 14,
+            "description": null,
+            "payload": null,
+            "has_experiment": true
+          }
+        },
+        "defaultAtShowQuoteToAccount": {
+          "key": "defaultAtShowQuoteToAccount",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1099959,
+            "version": 2,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableAltValueReport": {
+          "key": "enableAltValueReport",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1196423,
+            "version": 2,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableAblyAuctionCountdownWeb": {
+          "key": "enableAblyAuctionCountdownWeb",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1088433,
+            "version": 6,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
         }
       },
-      "requestId": "31966278-13e7-42e0-946d-4d2a83ddf662",
-      "evaluatedAt": 1796927303564
+      "requestId": "3744d210-9841-4580-8407-3a168e111a28",
+      "evaluatedAt": 1796928135357
     }
   },
   {
-    "endpoint": "https://api-iam.intercom.io/messenger/web/launcher_settings",
-    "data": {
-      "alignment": "right",
-      "color": "#7c50fd",
-      "color_dark": "#ffffff",
-      "has_required_features": true,
-      "horizontal_padding": 25,
-      "instant_boot_enabled": false,
-      "launcher_logo_url": null,
-      "launcher_logo_dark_url": null,
-      "messenger_layout": "widget",
-      "messenger_mode_switcher_enabled": false,
-      "secondary_color": "#7c50fd",
-      "secondary_color_dark": "#ffffff",
-      "show_launcher": true,
-      "theme_mode": "light",
-      "updated_at": 1796908268,
-      "vertical_padding": 25
-    }
-  },
-  {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AccountPendingPaymentInitialization",
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/RecentlyUpdatedAuctionItem",
     "data": {
       "data": {
-        "account": null
+        "recentlyUpdatedAuctionItem": []
       }
     }
   },
   {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/ListingsWithActiveWirePayment",
+    "endpoint": "https://api-iam.intercom.io/messenger/web/ping",
     "data": {
-      "data": {
-        "listingsWithActiveWirePayment": [
-          "f9dce3e1-d47d-4551-826e-a1432a379704"
-        ]
-      }
+      "app": {
+        "name": "alt.xyz",
+        "audio_enabled": true,
+        "show_powered_by": false,
+        "team_intro": "How can we help?",
+        "team_greeting": "Hi there \ud83d\udc4b",
+        "expected_response_delay_translation_key": "expected_response_delay_7200",
+        "launcher_expected_response_delay_translation_key": "the_team_typically_replies_in_7200",
+        "sms_notifications_enabled": false,
+        "email_follow_ups_enabled": true,
+        "inbound_conversations_disabled": false,
+        "office_hours_response": null,
+        "help_center_site_url": "https://support.alt.xyz",
+        "messenger_logo_url": "https://downloads.intercomcdn.com/i/o/ve1g9jld/832464/96e692e651c779e07995a541e7fa/1bb87d41d15fe27b500a4bfcde01bb0e.png",
+        "user_conversation_gifs_enabled": true,
+        "user_conversation_emojis_enabled": true,
+        "user_conversation_voice_notes_enabled": true,
+        "developer_workspace": false,
+        "upfront_email_collection_setting": "always",
+        "temporary_expectations_message": null,
+        "localized_expected_response_delay_short_text": "Within 2 hours",
+        "localized_expected_response_delay_long_text": "We typically reply within 2 hours",
+        "help_center_id": null,
+        "article_auto_reaction_enabled": false,
+        "conversation_history_ttl_days": null,
+        "ticket_terminology": "ticket",
+        "hide_read_receipts": false,
+        "use_cache_for": []
+      },
+      "user": {
+        "id": "6b1af27294fe162e9a8fb61d",
+        "role": "visitor_role",
+        "locale": "en",
+        "has_conversations": false,
+        "anonymous_id": "e3e05321-0f21-41e0-ab4f-b18832a7cd17",
+        "country_code": "us",
+        "new_session": false,
+        "help_center_require_search": false,
+        "requires_cookie_consent": false,
+        "prevent_multiple_inbound_conversation": true,
+        "user_assignments": {}
+      },
+      "client_matches": [
+        {
+          "user_id": "6b1af27294fe162e9a8fb61d",
+          "company_id": "-1",
+          "predicates": [
+            {
+              "type": "and",
+              "predicates": [
+                {
+                  "type": "or",
+                  "predicates": [
+                    {
+                      "attribute": "client_attributes.last_visited_url",
+                      "type": "string",
+                      "comparison": "eq",
+                      "value": "https://alt.xyz/outtake"
+                    },
+                    {
+                      "attribute": "client_attributes.last_visited_url",
+                      "type": "string",
+                      "comparison": "eq",
+                      "value": "https://alt.xyz/intake"
+                    },
+                    {
+                      "attribute": "client_attributes.last_visited_url",
+                      "type": "string",
+                      "comparison": "eq",
+                      "value": "https://alt.xyz/account/shipments"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ruleset_id": 68509569,
+          "ruleset_match_behavior": "multi_match",
+          "ruleset_link_id": 68806250,
+          "ruleset_link_object_type": "banner",
+          "serialized_object": null,
+          "checkpoint_id": null,
+          "notification_record_id": null,
+          "matching_locations": [
+            0,
+            25,
+            12,
+            36
+          ],
+          "extra_context": {},
+          "contains_lca_predicate": false
+        }
+      ],
+      "launcher_settings": {
+        "alignment": "right",
+        "color": "#7c50fd",
+        "color_dark": "#ffffff",
+        "has_required_features": true,
+        "horizontal_padding": 25,
+        "instant_boot_enabled": false,
+        "launcher_logo_url": null,
+        "launcher_logo_dark_url": null,
+        "messenger_layout": "widget",
+        "messenger_mode_switcher_enabled": false,
+        "secondary_color": "#7c50fd",
+        "secondary_color_dark": "#ffffff",
+        "show_launcher": true,
+        "theme_mode": "light",
+        "updated_at": 1796908268,
+        "vertical_padding": 25
+      },
+      "modules": {
+        "messages": {
+          "google_analytics_tracking_id": null
+        },
+        "rtm": {
+          "endpoints": [
+            "https://nexus-websocket-a.intercom.io/pubsub/5-oU_VGMkmQ98WE0CBYim92Mcjx7zM0dxsMfRHKL8WP4dquSULLzVVOQSXrYUKk7_tMX3c54ikIue8czxquu_OYN5C2pLytyLijEMB"
+          ],
+          "options": {
+            "PING_TIMEOUT": 45000,
+            "PONG_TIMEOUT": 10000
+          }
+        },
+        "metrics": {
+          "enabled": false
+        },
+        "error_reporting": {
+          "disabled": false
+        },
+        "customization": {
+          "brand_name": "alt.xyz",
+          "messenger_logo_url": "https://downloads.intercomcdn.com/i/o/ve1g9jld/832464/96e692e651c779e07995a541e7fa/1bb87d41d15fe27b500a4bfcde01bb0e.png",
+          "messenger_wallpaper": null,
+          "action": {
+            "background_color": "#7c50fd",
+            "foreground_color": "#ffffff",
+            "foreground_color_low_contrast": "#ffffff",
+            "background_color_dark": "#ffffff",
+            "foreground_color_dark": "#14161a",
+            "foreground_color_low_contrast_dark": "#14161a"
+          },
+          "action_contrast_white": null,
+          "action_contrast_dark": null,
+          "header": {
+            "background_color": "#ffffff",
+            "foreground_color": "#222222",
+            "background_color_dark": "#14161a",
+            "foreground_color_dark": "#f7f7f7"
+          },
+          "theme_mode": "light",
+          "launcher_logo_dark_url": null,
+          "messenger_logo_dark_url": null,
+          "custom_font": "default"
+        },
+        "home": {
+          "header": {
+            "background": {
+              "enabled": false,
+              "animated": false,
+              "type": "colors",
+              "type_dark": "colors",
+              "color": "#7c50fd",
+              "color_dark": "#ffffff",
+              "fade_to_white": true,
+              "fade_to_dark": true,
+              "gradient": [
+                "#cc9dfa",
+                "#000000"
+              ],
+              "gradient_dark": [
+                "#ffffff",
+                "#ffffff",
+                "#ffffff"
+              ],
+              "image_url": null,
+              "image_dark_url": null
+            },
+            "content": {
+              "greeting": {
+                "content": "Hi there \ud83d\udc4b",
+                "text_color": "#ffffff",
+                "text_color_dark": "#ffffff",
+                "opacity": 0.7
+              },
+              "introduction": {
+                "content": "How can we help?",
+                "text_color": "#ffffff",
+                "text_color_dark": "#ffffff",
+                "opacity": 1.0
+              },
+              "close_button": {
+                "foreground_color": "#ffffff",
+                "background_color": "#000000",
+                "background_opacity": 0.2
+              },
+              "show_avatars": true,
+              "text_color_type": "light",
+              "text_color_type_dark": "light",
+              "logo_url": "https://downloads.intercomcdn.com/i/o/ve1g9jld/832464/96e692e651c779e07995a541e7fa/1bb87d41d15fe27b500a4bfcde01bb0e.png",
+              "logo_dark_url": null
+            },
+            "header_expanded": false,
+            "identity": "ai_agent"
+          },
+          "open_config": null
+        },
+        "features": {
+          "checklists": true,
+          "checklists_reminders": true,
+          "inbound_messages": true,
+          "inbound_lead_messaging": true,
+          "inbound_lead_messaging_docs_site": true,
+          "launcher_discovery_mode": true,
+          "marketo_enrichment_installed": false,
+          "hubspot_installed": false,
+          "google_analytics": false,
+          "single_page_app_rate_limiting": false,
+          "cross_site_cookies": false,
+          "cookie_secure_flag": false,
+          "ticket_creation": false,
+          "multiselect_ticket_attributes": false,
+          "multiselect_collect_data_card": false,
+          "google_analytics_4_integration": true,
+          "view_in_help_center_button": true,
+          "customer_privacy_policy": false,
+          "eprivacy_cookie_compliance_required": false,
+          "persist_client_id_for_conversation_parts": true,
+          "composer_is_not_hiding": true,
+          "unified_reply_expectations": true,
+          "disable_fin_image_reading": false,
+          "delay_tour_render": false,
+          "disable_tickets_after_conversation_end": false,
+          "new_mobile_notifications_enabled": false,
+          "nexus_ably": true,
+          "ably_missed_reply_recovery": true,
+          "ably_waiting_reply_poll": true,
+          "stale_visitor_reload_prompt": false,
+          "stale_visitor_reidentify": true,
+          "stale_session_teardown": false,
+          "disable_ticket_email_notification": false,
+          "url_based_client_matching": false,
+          "mercury_ui_changes": false,
+          "enable_custom_emojis": false,
+          "asana_limit_uploads_to_5mb": false,
+          "user_images_aspect_ratio": true,
+          "new_privacy_policy_layout": false,
+          "fin_launcher_discovery_mode": false,
+          "ai_titles": true,
+          "client_side_actions": false,
+          "fin_ecommerce_sync_cart": false,
+          "fin_ecommerce_sync_b2c_cart": false,
+          "fin_ecommerce_b2c_site_id": null,
+          "fin_ecommerce_cart_card": true,
+          "team_workflows_new_conversation_inbound_matching": true,
+          "messenger_rich_text_code": false,
+          "smart_suggestion_impressions_enabled": true,
+          "improve_code_block_rendering": true,
+          "improve_spotlight_code_block_rendering": true,
+          "full_page_conversations_card": false,
+          "full_page_hide_context_hub": false,
+          "full_page_show_ticket_pill": false,
+          "messenger_m7": false,
+          "messenger_m7_tinted": false,
+          "success_plan_rename": false,
+          "bubble_seen_indicator": true,
+          "messenger_user_not_found_retry": false,
+          "page_journey_matching": false,
+          "messenger_embedded_composer": false,
+          "fin_success_agent": false,
+          "messenger_error_callbacks": false,
+          "spotlight_right_align": false,
+          "keep_tour_next_disabled_until_field_appears": false,
+          "start_conversation_skips_inbound_suggestions": false,
+          "open_conversation_on_refused_trigger": false,
+          "server_logout": true,
+          "fin_gif_separation": false,
+          "fin_thinking_states": false,
+          "fin_skills_ui_parts": false,
+          "fin_file_attachments": false,
+          "salesforce_miaw_coalesce_paragraphs": false,
+          "salesforce_miaw_resubscribe_events": false,
+          "salesforce_miaw_shared_token_refresh": false,
+          "salesforce_miaw_event_stream_reconnect": false,
+          "carousel_product_view": false,
+          "fin_latency_messenger_header_revamp_enabled": false,
+          "fin_only_click_outside": false,
+          "fin_send_current_page_data": false,
+          "hide_page_url": false
+        },
+        "plugins": []
+      },
+      "unread_conversation_ids": [],
+      "unread_dismissed_conversation_ids": [],
+      "anonymous_session": "",
+      "identity_verified": false,
+      "origin_cookie_domain": "alt.xyz",
+      "cdas_breaching_limit": [],
+      "checklists": [],
+      "open_config": {
+        "form": "default",
+        "open_to": "conversation",
+        "spaces": [
+          {
+            "type": "messages",
+            "label": "Messages",
+            "navigation_label": "Messages",
+            "badge": null
+          }
+        ],
+        "user_has_tickets": false,
+        "user_has_received_checklists": false,
+        "user_has_live_newsfeed": false,
+        "unified_style": true
+      },
+      "jwt_expired": false,
+      "messenger_security_enabled": true
     }
   },
   {
@@ -3339,6 +3644,14 @@
           },
           "__typename": "Config"
         }
+      }
+    }
+  },
+  {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AccountPendingPaymentInitialization",
+    "data": {
+      "data": {
+        "account": null
       }
     }
   },
@@ -10747,336 +11060,12 @@
     }
   },
   {
-    "endpoint": "https://api-iam.intercom.io/messenger/web/ping",
-    "data": {
-      "app": {
-        "name": "alt.xyz",
-        "audio_enabled": true,
-        "show_powered_by": false,
-        "team_intro": "How can we help?",
-        "team_greeting": "Hi there \ud83d\udc4b",
-        "expected_response_delay_translation_key": "expected_response_delay_7200",
-        "launcher_expected_response_delay_translation_key": "the_team_typically_replies_in_7200",
-        "sms_notifications_enabled": false,
-        "email_follow_ups_enabled": true,
-        "inbound_conversations_disabled": false,
-        "office_hours_response": null,
-        "help_center_site_url": "https://support.alt.xyz",
-        "messenger_logo_url": "https://downloads.intercomcdn.com/i/o/ve1g9jld/832464/96e692e651c779e07995a541e7fa/1bb87d41d15fe27b500a4bfcde01bb0e.png",
-        "user_conversation_gifs_enabled": true,
-        "user_conversation_emojis_enabled": true,
-        "user_conversation_voice_notes_enabled": true,
-        "developer_workspace": false,
-        "upfront_email_collection_setting": "always",
-        "temporary_expectations_message": null,
-        "localized_expected_response_delay_short_text": "Within 2 hours",
-        "localized_expected_response_delay_long_text": "We typically reply within 2 hours",
-        "help_center_id": null,
-        "article_auto_reaction_enabled": false,
-        "conversation_history_ttl_days": null,
-        "ticket_terminology": "ticket",
-        "hide_read_receipts": false,
-        "use_cache_for": []
-      },
-      "user": {
-        "id": "6b1aef3a880260e820e9efab",
-        "role": "visitor_role",
-        "locale": "en",
-        "has_conversations": false,
-        "anonymous_id": "4f92523d-6ef2-49dd-b1f9-c94b01936b0e",
-        "country_code": "us",
-        "new_session": false,
-        "help_center_require_search": false,
-        "requires_cookie_consent": false,
-        "prevent_multiple_inbound_conversation": true,
-        "user_assignments": {}
-      },
-      "client_matches": [
-        {
-          "user_id": "6b1aef3a880260e820e9efab",
-          "company_id": "-1",
-          "predicates": [
-            {
-              "type": "and",
-              "predicates": [
-                {
-                  "type": "or",
-                  "predicates": [
-                    {
-                      "attribute": "client_attributes.last_visited_url",
-                      "type": "string",
-                      "comparison": "eq",
-                      "value": "https://alt.xyz/outtake"
-                    },
-                    {
-                      "attribute": "client_attributes.last_visited_url",
-                      "type": "string",
-                      "comparison": "eq",
-                      "value": "https://alt.xyz/intake"
-                    },
-                    {
-                      "attribute": "client_attributes.last_visited_url",
-                      "type": "string",
-                      "comparison": "eq",
-                      "value": "https://alt.xyz/account/shipments"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "ruleset_id": 68509569,
-          "ruleset_match_behavior": "multi_match",
-          "ruleset_link_id": 68806250,
-          "ruleset_link_object_type": "banner",
-          "serialized_object": null,
-          "checkpoint_id": null,
-          "notification_record_id": null,
-          "matching_locations": [
-            0,
-            25,
-            12,
-            36
-          ],
-          "extra_context": {},
-          "contains_lca_predicate": false
-        }
-      ],
-      "launcher_settings": {
-        "alignment": "right",
-        "color": "#7c50fd",
-        "color_dark": "#ffffff",
-        "has_required_features": true,
-        "horizontal_padding": 25,
-        "instant_boot_enabled": false,
-        "launcher_logo_url": null,
-        "launcher_logo_dark_url": null,
-        "messenger_layout": "widget",
-        "messenger_mode_switcher_enabled": false,
-        "secondary_color": "#7c50fd",
-        "secondary_color_dark": "#ffffff",
-        "show_launcher": true,
-        "theme_mode": "light",
-        "updated_at": 1796908268,
-        "vertical_padding": 25
-      },
-      "modules": {
-        "messages": {
-          "google_analytics_tracking_id": null
-        },
-        "rtm": {
-          "endpoints": [
-            "https://nexus-websocket-a.intercom.io/pubsub/5-TsQmR2KLa_vgs7mQeydeM8P5R19kSUCZT4VCXqXkx7C-nWqHgtxF6DNqtqcnO3NQ3A9M0yaiu_Im1-oa-86h1bdgj6M4Od0FSJkt"
-          ],
-          "options": {
-            "PING_TIMEOUT": 45000,
-            "PONG_TIMEOUT": 10000
-          }
-        },
-        "metrics": {
-          "enabled": false
-        },
-        "error_reporting": {
-          "disabled": false
-        },
-        "customization": {
-          "brand_name": "alt.xyz",
-          "messenger_logo_url": "https://downloads.intercomcdn.com/i/o/ve1g9jld/832464/96e692e651c779e07995a541e7fa/1bb87d41d15fe27b500a4bfcde01bb0e.png",
-          "messenger_wallpaper": null,
-          "action": {
-            "background_color": "#7c50fd",
-            "foreground_color": "#ffffff",
-            "foreground_color_low_contrast": "#ffffff",
-            "background_color_dark": "#ffffff",
-            "foreground_color_dark": "#14161a",
-            "foreground_color_low_contrast_dark": "#14161a"
-          },
-          "action_contrast_white": null,
-          "action_contrast_dark": null,
-          "header": {
-            "background_color": "#ffffff",
-            "foreground_color": "#222222",
-            "background_color_dark": "#14161a",
-            "foreground_color_dark": "#f7f7f7"
-          },
-          "theme_mode": "light",
-          "launcher_logo_dark_url": null,
-          "messenger_logo_dark_url": null,
-          "custom_font": "default"
-        },
-        "home": {
-          "header": {
-            "background": {
-              "enabled": false,
-              "animated": false,
-              "type": "colors",
-              "type_dark": "colors",
-              "color": "#7c50fd",
-              "color_dark": "#ffffff",
-              "fade_to_white": true,
-              "fade_to_dark": true,
-              "gradient": [
-                "#cc9dfa",
-                "#000000"
-              ],
-              "gradient_dark": [
-                "#ffffff",
-                "#ffffff",
-                "#ffffff"
-              ],
-              "image_url": null,
-              "image_dark_url": null
-            },
-            "content": {
-              "greeting": {
-                "content": "Hi there \ud83d\udc4b",
-                "text_color": "#ffffff",
-                "text_color_dark": "#ffffff",
-                "opacity": 0.7
-              },
-              "introduction": {
-                "content": "How can we help?",
-                "text_color": "#ffffff",
-                "text_color_dark": "#ffffff",
-                "opacity": 1.0
-              },
-              "close_button": {
-                "foreground_color": "#ffffff",
-                "background_color": "#000000",
-                "background_opacity": 0.2
-              },
-              "show_avatars": true,
-              "text_color_type": "light",
-              "text_color_type_dark": "light",
-              "logo_url": "https://downloads.intercomcdn.com/i/o/ve1g9jld/832464/96e692e651c779e07995a541e7fa/1bb87d41d15fe27b500a4bfcde01bb0e.png",
-              "logo_dark_url": null
-            },
-            "header_expanded": false,
-            "identity": "ai_agent"
-          },
-          "open_config": null
-        },
-        "features": {
-          "checklists": true,
-          "checklists_reminders": true,
-          "inbound_messages": true,
-          "inbound_lead_messaging": true,
-          "inbound_lead_messaging_docs_site": true,
-          "launcher_discovery_mode": true,
-          "marketo_enrichment_installed": false,
-          "hubspot_installed": false,
-          "google_analytics": false,
-          "single_page_app_rate_limiting": false,
-          "cross_site_cookies": false,
-          "cookie_secure_flag": false,
-          "ticket_creation": false,
-          "multiselect_ticket_attributes": false,
-          "multiselect_collect_data_card": false,
-          "google_analytics_4_integration": true,
-          "view_in_help_center_button": true,
-          "customer_privacy_policy": false,
-          "eprivacy_cookie_compliance_required": false,
-          "persist_client_id_for_conversation_parts": true,
-          "composer_is_not_hiding": true,
-          "unified_reply_expectations": true,
-          "disable_fin_image_reading": false,
-          "delay_tour_render": false,
-          "disable_tickets_after_conversation_end": false,
-          "new_mobile_notifications_enabled": false,
-          "nexus_ably": true,
-          "ably_missed_reply_recovery": true,
-          "ably_waiting_reply_poll": true,
-          "stale_visitor_reload_prompt": false,
-          "stale_visitor_reidentify": true,
-          "stale_session_teardown": false,
-          "disable_ticket_email_notification": false,
-          "url_based_client_matching": false,
-          "mercury_ui_changes": false,
-          "enable_custom_emojis": false,
-          "asana_limit_uploads_to_5mb": false,
-          "user_images_aspect_ratio": true,
-          "new_privacy_policy_layout": false,
-          "fin_launcher_discovery_mode": false,
-          "ai_titles": true,
-          "client_side_actions": false,
-          "fin_ecommerce_sync_cart": false,
-          "fin_ecommerce_sync_b2c_cart": false,
-          "fin_ecommerce_b2c_site_id": null,
-          "fin_ecommerce_cart_card": true,
-          "team_workflows_new_conversation_inbound_matching": true,
-          "messenger_rich_text_code": false,
-          "smart_suggestion_impressions_enabled": true,
-          "improve_code_block_rendering": true,
-          "improve_spotlight_code_block_rendering": true,
-          "full_page_conversations_card": false,
-          "full_page_hide_context_hub": false,
-          "full_page_show_ticket_pill": false,
-          "messenger_m7": false,
-          "messenger_m7_tinted": false,
-          "success_plan_rename": false,
-          "bubble_seen_indicator": true,
-          "messenger_user_not_found_retry": false,
-          "page_journey_matching": false,
-          "messenger_embedded_composer": false,
-          "fin_success_agent": false,
-          "messenger_error_callbacks": false,
-          "spotlight_right_align": false,
-          "keep_tour_next_disabled_until_field_appears": false,
-          "start_conversation_skips_inbound_suggestions": false,
-          "open_conversation_on_refused_trigger": false,
-          "server_logout": true,
-          "fin_gif_separation": false,
-          "fin_thinking_states": false,
-          "fin_skills_ui_parts": false,
-          "fin_file_attachments": false,
-          "salesforce_miaw_coalesce_paragraphs": false,
-          "salesforce_miaw_resubscribe_events": false,
-          "salesforce_miaw_shared_token_refresh": false,
-          "salesforce_miaw_event_stream_reconnect": false,
-          "carousel_product_view": false,
-          "fin_latency_messenger_header_revamp_enabled": false,
-          "fin_only_click_outside": false,
-          "fin_send_current_page_data": false,
-          "hide_page_url": false
-        },
-        "plugins": []
-      },
-      "unread_conversation_ids": [],
-      "unread_dismissed_conversation_ids": [],
-      "anonymous_session": "",
-      "identity_verified": false,
-      "origin_cookie_domain": "alt.xyz",
-      "cdas_breaching_limit": [],
-      "checklists": [],
-      "open_config": {
-        "form": "default",
-        "open_to": "conversation",
-        "spaces": [
-          {
-            "type": "messages",
-            "label": "Messages",
-            "navigation_label": "Messages",
-            "badge": null
-          }
-        ],
-        "user_has_tickets": false,
-        "user_has_received_checklists": false,
-        "user_has_live_newsfeed": false,
-        "unified_style": true
-      },
-      "jwt_expired": false,
-      "messenger_security_enabled": true
-    }
-  },
-  {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AblyToken",
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/ListingsWithActiveWirePayment",
     "data": {
       "data": {
-        "ablyToken": {
-          "jwt": "eyJhbGciOiJIUzI1NiIsImtpZCI6IjRlOGdidy5mdHQ3S0EiLCJ0eXAiOiJKV1QifQ.eyJpYXQiOjE3OTY5MjczMDQsImV4cCI6MTc5NjkzMDkwNCwieC1hYmx5LWNhcGFiaWxpdHkiOiJ7XCJhdWN0aW9uQ3ljbGVzOjM3NDZcIjogW1wic3Vic2NyaWJlXCJdLCBcImF1Y3Rpb25DeWNsZXM6Mzc0N1wiOiBbXCJzdWJzY3JpYmVcIl0sIFwiYXBwQ29udHJvbDpmbGFnc1wiOiBbXCJzdWJzY3JpYmVcIl19IiwieC1hYmx5LWNsaWVudElkIjoiYW5vbjplNzI3NzNiMS05Y2FmLTQxNTgtYjVlNS1iMDA3ZmVkMWM4ZTEifQ.qjCa0RX5aCvKSLQ7fnlmhwxLoPGOUg1tKy49JuZuI8E",
-          "expiresAt": "2026-12-10T19:28:24.406741+00:00",
-          "__typename": "AblyTokenPayload"
-        }
+        "listingsWithActiveWirePayment": [
+          "f9dce3e1-d47d-4551-826e-a1432a379704"
+        ]
       }
     }
   },
@@ -11085,17 +11074,29 @@
     "data": {
       "google_client_id": "597491778317-6fi4mea9g639buc3in1mjovv3lbgqcmm.apps.googleusercontent.com",
       "oauth_callback_id": "oauth-callback-live-ea06a02a-ca9c-4ef5-a94e-e5234ad41046",
-      "request_id": "request-id-live-3e00dfb2-acb6-42ce-a5e9-ee855c15f7cd",
+      "request_id": "request-id-live-86584d77-8412-47e2-b17d-58bb326d83db",
       "status_code": 200
     }
   },
   {
-    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&use_cache=true&x-typesense-api-key=eStGWUsraVU2WThwRW9aK1p0eW0vWHpkRlREQ0NXTmpmRmhYT2dIWkdwbz03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkyNzkwMywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AblyToken",
+    "data": {
+      "data": {
+        "ablyToken": {
+          "jwt": "eyJhbGciOiJIUzI1NiIsImtpZCI6IjRlOGdidy5mdHQ3S0EiLCJ0eXAiOiJKV1QifQ.eyJpYXQiOjE3OTY5MjgxMzYsImV4cCI6MTc5NjkzMTczNiwieC1hYmx5LWNhcGFiaWxpdHkiOiJ7XCJhdWN0aW9uQ3ljbGVzOjM3NDZcIjogW1wic3Vic2NyaWJlXCJdLCBcImF1Y3Rpb25DeWNsZXM6Mzc0N1wiOiBbXCJzdWJzY3JpYmVcIl0sIFwiYXBwQ29udHJvbDpmbGFnc1wiOiBbXCJzdWJzY3JpYmVcIl19IiwieC1hYmx5LWNsaWVudElkIjoiYW5vbjozNTYzYWVlZC1hZGM0LTRmNDktYjJhOC0wYzhlYTZiY2NhM2YifQ.M6usK52kmQgtPVN3w5ln7-twzM8-QXenfkskTOrhtMw",
+          "expiresAt": "2026-12-10T19:42:16.089338+00:00",
+          "__typename": "AblyTokenPayload"
+        }
+      }
+    }
+  },
+  {
+    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&use_cache=true&x-typesense-api-key=SXZYaGI3djR6OFdTQVA0UUdUa211a3hGVmtQckR4U2ZWb0tORy83MWM2MD03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkyODczNCwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
     "data": {
       "results": [
         {
           "facet_counts": [],
-          "found": 1818775,
+          "found": 1819098,
           "hits": [
             {
               "document": {
@@ -11108,7 +11109,6 @@
                 "auctionCycleId": 3747,
                 "auctionHouse": "Alt",
                 "auctionName": "Dec 04 - Dec 17, 2026",
-                "autograph": null,
                 "badges": [
                   "ghost",
                   "pop-2"
@@ -11142,7 +11142,6 @@
                 "isRookieYearCard": false,
                 "itemId": "ca55d210-7cab-493b-988d-cf6cfe0716d6",
                 "itemName": "2026 Pokemon World Championships Promo No. 2 Trainer PSA 10",
-                "latestExternalTransaction": null,
                 "listingCount": 1,
                 "listingId": "f2380ab9-f276-44f2-8efc-0f360ef1ed52",
                 "listingType": "AUCTION",
@@ -11163,7 +11162,7 @@
                 "timeStampForSorting": 1796927120,
                 "updatedAt": 1796927120,
                 "updatedUsername": true,
-                "valueScore": 195895.78190043432,
+                "valueScore": 195895.78190043397,
                 "variety": "",
                 "watchCount": 0,
                 "year": 2026,
@@ -11192,7 +11191,6 @@
                 "assetId": "d0d83a3e-9584-4896-b1bd-34102f210b52",
                 "auctionCycleId": -1,
                 "auctionHouse": "Alt",
-                "autograph": null,
                 "badges": [
                   "rookie",
                   "serial"
@@ -11202,13 +11200,11 @@
                 "category": "BASKETBALL_CARDS",
                 "createdAt": 1754547133,
                 "disallowOffers": false,
-                "expiresAt": null,
                 "expiresAtEpoch": 999999999999,
                 "grade": "9",
                 "gradeKey": "BGS-9",
                 "gradingCompany": "BGS",
                 "greatPrice": false,
-                "greatValue": null,
                 "hasBestPrices": false,
                 "hasPrintRun": true,
                 "hasSerial": true,
@@ -11277,7 +11273,6 @@
                 "assetId": "8197517a-edd0-431c-a119-7a7f5e722966",
                 "auctionCycleId": -1,
                 "auctionHouse": "Alt",
-                "autograph": null,
                 "badges": [
                   "rookie"
                 ],
@@ -11286,13 +11281,11 @@
                 "category": "BASKETBALL_CARDS",
                 "createdAt": 1796926481,
                 "disallowOffers": false,
-                "expiresAt": null,
                 "expiresAtEpoch": 999999999999,
                 "grade": "10",
                 "gradeKey": "PSA-10",
                 "gradingCompany": "PSA",
                 "greatPrice": false,
-                "greatValue": null,
                 "hasBestPrices": false,
                 "hasPrintRun": false,
                 "hasSerial": false,
@@ -11349,517 +11342,53 @@
             },
             {
               "document": {
-                "altValue": 56.48,
-                "altValueCents": 5648,
+                "altValue": 1070.8,
+                "altValueCents": 107080,
                 "altValueConfidenceMetric": 20.0,
-                "altValueLowerBound": 37.18,
-                "altValueUpperBound": 85.81,
-                "assetId": "3f920638-e318-41bb-acaf-7157ae4af8ce",
+                "altValueLowerBound": 698.65,
+                "altValueUpperBound": 1641.19,
+                "assetId": "224573ae-4c93-4e44-a726-55221756e7d3",
                 "auctionCycleId": -1,
                 "auctionHouse": "eBay",
                 "autograph": null,
                 "bidCount": 0,
-                "brand": "Select",
-                "cardNumber": "370",
-                "category": "FOOTBALL_CARDS",
-                "createdAt": 1796925138,
-                "expiresAt": "2026-12-17 16:37:43+00:00",
-                "expiresAtEpoch": 1797525463,
-                "grade": "10",
-                "gradeKey": "PSA-10",
-                "gradingCompany": "PSA",
-                "hasPrintRun": true,
-                "hasSerial": true,
-                "id": "live_419df252-4ea2-495a-8409-8cd0469e2a17",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/407424816672_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "419df252-4ea2-495a-8409-8cd0469e2a17",
-                "listingType": "EXTERNAL_AUCTION",
-                "lotId": "407424816672",
-                "name": "2024 Select Prizm Dragon Scale Rashid Shaheed #370 /81",
-                "objectID": "live_419df252-4ea2-495a-8409-8cd0469e2a17",
-                "orderForListingTypeAndState": 3,
-                "pop": 8,
-                "price": 110.0,
-                "priceAltValueDifference": 53.52,
-                "priceCents": 11000,
-                "printRun": 81,
-                "printRunStr": "81",
-                "rawName": "2024 Panini Select - Suite Level Rashid Shaheed #370 Dragon Scale Prizm /81",
-                "showResult": true,
-                "subject": "Rashid Shaheed",
-                "timeStampForSorting": 1796925138,
-                "updatedAt": 1796925138,
-                "url": "https://www.ebay.com/itm/407424816672",
-                "valueScore": 0.0,
-                "variety": "Prizm Dragon Scale",
-                "watchCount": 0,
-                "year": 2024,
-                "yearStr": "2024"
-              },
-              "highlight": {},
-              "highlights": [],
-              "text_match": 100,
-              "text_match_info": {
-                "best_field_score": "0",
-                "best_field_weight": 12,
-                "fields_matched": 4,
-                "num_tokens_dropped": 1,
-                "score": "100",
-                "tokens_matched": 0,
-                "typo_prefix_score": 255
-              }
-            },
-            {
-              "document": {
-                "altValue": 2469.47,
-                "altValueCents": 246947,
-                "altValueConfidenceMetric": 70.0,
-                "altValueLowerBound": 2035.5,
-                "altValueUpperBound": 2995.96,
-                "assetId": "91850805-f32d-4a29-93f3-1d5e4d0bebf1",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "bidCount": 0,
-                "brand": "Pokemon Call of Legends",
-                "cardNumber": "33",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796924943,
-                "expiresAt": "2026-12-17 16:54:42+00:00",
-                "expiresAtEpoch": 1797526482,
-                "grade": "9",
-                "gradeKey": "PSA-9",
-                "gradingCompany": "PSA",
+                "brand": "Upper Deck",
+                "cardNumber": "234",
+                "category": "BASKETBALL_CARDS",
+                "createdAt": 1796925214,
+                "expiresAt": "2026-12-17 16:17:53+00:00",
+                "expiresAtEpoch": 1797524273,
+                "grade": "Auth",
+                "gradeKey": "BGS-Auth",
+                "gradingCompany": "BGS",
                 "hasPrintRun": false,
                 "hasSerial": false,
-                "id": "live_81b0e9a5-cdbb-4bc2-9929-b8319139237f",
+                "id": "live_431fbff9-7be0-46a9-9ca3-fda4a8cb3af7",
                 "images": [
                   {
                     "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/920240549799_0.jpg?height=auto&width=auto&quality=50"
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/168918244818_0.jpg?height=auto&width=auto&quality=50"
                   }
                 ],
-                "isRookieYearCard": false,
-                "listingId": "81b0e9a5-cdbb-4bc2-9929-b8319139237f",
+                "isRookieYearCard": true,
+                "listingId": "431fbff9-7be0-46a9-9ca3-fda4a8cb3af7",
                 "listingType": "EXTERNAL_AUCTION",
-                "lotId": "920240549799",
-                "name": "2011 Pokemon Call of Legends Prerelease Holo Snorlax #33",
-                "objectID": "live_81b0e9a5-cdbb-4bc2-9929-b8319139237f",
+                "lotId": "168918244818",
+                "name": "2009 Upper Deck Star Rookies Stephen Curry #234",
+                "objectID": "live_431fbff9-7be0-46a9-9ca3-fda4a8cb3af7",
                 "orderForListingTypeAndState": 3,
-                "pop": 130,
-                "price": 4999.99,
-                "priceAltValueDifference": 2530.52,
-                "priceCents": 499999,
-                "rawName": "PSA 9 Snorlax Call of Legends Prerelease Holo Promo 33 Pokemon TCG 2011 EN",
+                "pop": null,
+                "price": 1300.0,
+                "priceAltValueDifference": 229.2,
+                "priceCents": 130000,
+                "rawName": "Upper Deck 2009-10 Stephen Curry Star Rookies #234 BGS Authentic Autograph grade",
                 "showResult": true,
-                "subject": "Snorlax",
-                "timeStampForSorting": 1796924943,
-                "updatedAt": 1796924943,
-                "url": "https://www.ebay.com/itm/920240549799",
+                "subject": "Stephen Curry",
+                "timeStampForSorting": 1796925214,
+                "updatedAt": 1796925214,
+                "url": "https://www.ebay.com/itm/168918244818",
                 "valueScore": 0.0,
-                "variety": "Prerelease Holo",
-                "watchCount": 0,
-                "year": 2011,
-                "yearStr": "2011"
-              },
-              "highlight": {},
-              "highlights": [],
-              "text_match": 100,
-              "text_match_info": {
-                "best_field_score": "0",
-                "best_field_weight": 12,
-                "fields_matched": 4,
-                "num_tokens_dropped": 1,
-                "score": "100",
-                "tokens_matched": 0,
-                "typo_prefix_score": 255
-              }
-            },
-            {
-              "document": {
-                "altValue": 842.63,
-                "altValueCents": 84263,
-                "altValueConfidenceMetric": 30.0,
-                "altValueLowerBound": 594.87,
-                "altValueUpperBound": 1193.56,
-                "assetId": "3ba0d0f6-539d-464f-9474-b58d176e4078",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "bidCount": 0,
-                "brand": "Fancy Graffiti - Part 1",
-                "cardNumber": "9",
-                "category": "POP-CULTURE_CARDS",
-                "createdAt": 1796924943,
-                "expiresAt": "2026-12-17 16:40:36+00:00",
-                "expiresAtEpoch": 1797525636,
-                "grade": "10",
-                "gradeKey": "PSA-10",
-                "gradingCompany": "PSA",
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_6afe00c7-b34e-44be-9486-b27a2cb3fbf1",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/327501876080_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "6afe00c7-b34e-44be-9486-b27a2cb3fbf1",
-                "listingType": "EXTERNAL_AUCTION",
-                "lotId": "327501876080",
-                "name": "1998 Fancy Graffiti - Part 1 Japanese Pikachu's Scrapbook Pikachu & Charmander #9",
-                "objectID": "live_6afe00c7-b34e-44be-9486-b27a2cb3fbf1",
-                "orderForListingTypeAndState": 3,
-                "pop": 57,
-                "price": 4999.99,
-                "priceAltValueDifference": 4157.36,
-                "priceCents": 499999,
-                "rawName": "1998 POCKET MONSTERS SEALDASS FANCY GRAFFITI #09 PIKACHU AND OTHERS PSA 10",
-                "showResult": true,
-                "subject": "Pikachu & Charmander",
-                "timeStampForSorting": 1796924943,
-                "updatedAt": 1796924943,
-                "url": "https://www.ebay.com/itm/327501876080",
-                "valueScore": 0.0,
-                "variety": "Japanese Pikachu's Scrapbook",
-                "watchCount": 0,
-                "year": 1998,
-                "yearStr": "1998"
-              },
-              "highlight": {},
-              "highlights": [],
-              "text_match": 100,
-              "text_match_info": {
-                "best_field_score": "0",
-                "best_field_weight": 12,
-                "fields_matched": 4,
-                "num_tokens_dropped": 1,
-                "score": "100",
-                "tokens_matched": 0,
-                "typo_prefix_score": 255
-              }
-            },
-            {
-              "document": {
-                "altValue": 1861.38,
-                "altValueCents": 186138,
-                "altValueConfidenceMetric": 70.0,
-                "altValueLowerBound": 1523.78,
-                "altValueUpperBound": 2273.78,
-                "assetId": "13948ca1-b8e8-44ff-82c6-133353b3d5ef",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "bidCount": 0,
-                "brand": "Pokemon Ex Deoxys",
-                "cardNumber": "17",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796924943,
-                "expiresAt": "2026-12-15 16:25:25+00:00",
-                "expiresAtEpoch": 1797351925,
-                "grade": "9",
-                "gradeKey": "PSA-9",
-                "gradingCompany": "PSA",
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_10403e58-0264-44ef-98e6-39215683c622",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/287791347661_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "10403e58-0264-44ef-98e6-39215683c622",
-                "listingType": "EXTERNAL_AUCTION",
-                "lotId": "287791347661",
-                "name": "2005 Pokemon Ex Deoxys Reverse Holo Deoxys #17",
-                "objectID": "live_10403e58-0264-44ef-98e6-39215683c622",
-                "orderForListingTypeAndState": 3,
-                "pop": 128,
-                "price": 3500.0,
-                "priceAltValueDifference": 1638.62,
-                "priceCents": 350000,
-                "rawName": "PSA 9 2005 Pokemon EX DEOXYS #17 17/107 Reverse Holo Foil Attack Form POP 121",
-                "showResult": true,
-                "subject": "Deoxys",
-                "timeStampForSorting": 1796924943,
-                "updatedAt": 1796924943,
-                "url": "https://www.ebay.com/itm/287791347661",
-                "valueScore": 0.0,
-                "variety": "Reverse Holo",
-                "watchCount": 0,
-                "year": 2005,
-                "yearStr": "2005"
-              },
-              "highlight": {},
-              "highlights": [],
-              "text_match": 100,
-              "text_match_info": {
-                "best_field_score": "0",
-                "best_field_weight": 12,
-                "fields_matched": 4,
-                "num_tokens_dropped": 1,
-                "score": "100",
-                "tokens_matched": 0,
-                "typo_prefix_score": 255
-              }
-            },
-            {
-              "document": {
-                "altValue": 776.31,
-                "altValueCents": 77631,
-                "altValueConfidenceMetric": 40.0,
-                "altValueLowerBound": 567.87,
-                "altValueUpperBound": 1061.25,
-                "assetId": "91dfb672-e7f6-4b49-8720-aed1d9344ccd",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "bidCount": 0,
-                "brand": "Pokemon Gym Heroes",
-                "cardNumber": "60",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796924942,
-                "expiresAt": "2026-12-17 16:34:10+00:00",
-                "expiresAtEpoch": 1797525250,
-                "grade": "10",
-                "gradeKey": "PSA-10",
-                "gradingCompany": "PSA",
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_7b9878d3-7481-4f63-b906-8eecc8abc1a0",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/900160816685_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "7b9878d3-7481-4f63-b906-8eecc8abc1a0",
-                "listingType": "EXTERNAL_AUCTION",
-                "lotId": "900160816685",
-                "name": "2000 Pokemon Gym Heroes 1st Edition Sabrina's Slowbro #60",
-                "objectID": "live_7b9878d3-7481-4f63-b906-8eecc8abc1a0",
-                "orderForListingTypeAndState": 3,
-                "pop": 61,
-                "price": 1500.0,
-                "priceAltValueDifference": 723.69,
-                "priceCents": 150000,
-                "rawName": "2000 Pokemon Gym Heroes Sabrina's Slowbro 60/132 1st Edition PSA 10 POP 61",
-                "showResult": true,
-                "subject": "Sabrina's Slowbro",
-                "timeStampForSorting": 1796924942,
-                "updatedAt": 1796924942,
-                "url": "https://www.ebay.com/itm/900160816685",
-                "valueScore": 0.0,
-                "variety": "1st Edition",
-                "watchCount": 0,
-                "year": 2000,
-                "yearStr": "2000"
-              },
-              "highlight": {},
-              "highlights": [],
-              "text_match": 100,
-              "text_match_info": {
-                "best_field_score": "0",
-                "best_field_weight": 12,
-                "fields_matched": 4,
-                "num_tokens_dropped": 1,
-                "score": "100",
-                "tokens_matched": 0,
-                "typo_prefix_score": 255
-              }
-            },
-            {
-              "document": {
-                "altValue": 638.62,
-                "altValueCents": 63862,
-                "altValueConfidenceMetric": 90.0,
-                "altValueLowerBound": 559.6,
-                "altValueUpperBound": 728.8,
-                "assetId": "8bb2d0f8-a088-4230-a9d1-4b0fb25de737",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "bidCount": 0,
-                "brand": "Pokemon Mega Evolution",
-                "cardNumber": "187",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796924942,
-                "expiresAt": "2026-12-17 15:52:37+00:00",
-                "expiresAtEpoch": 1797522757,
-                "grade": "10",
-                "gradeKey": "PSA-10",
-                "gradingCompany": "PSA",
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_74df9891-98e4-4109-b9bc-153f0e76b1ca",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/257893041572_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "74df9891-98e4-4109-b9bc-153f0e76b1ca",
-                "listingType": "EXTERNAL_AUCTION",
-                "lotId": "257893041572",
-                "name": "2025 Pokemon Mega Evolution Mega Hyper Rare Mega Gardevoir Ex #187",
-                "objectID": "live_74df9891-98e4-4109-b9bc-153f0e76b1ca",
-                "orderForListingTypeAndState": 3,
-                "pop": 2011,
-                "price": 1500.0,
-                "priceAltValueDifference": 861.38,
-                "priceCents": 150000,
-                "rawName": "Mega Gardevoir EX PSA 10 187/132- 2025 POKEMON- Hyper Rare",
-                "showResult": true,
-                "subject": "Mega Gardevoir Ex",
-                "timeStampForSorting": 1796924942,
-                "updatedAt": 1796924942,
-                "url": "https://www.ebay.com/itm/257893041572",
-                "valueScore": 0.0,
-                "variety": "Mega Hyper Rare",
-                "watchCount": 0,
-                "year": 2025,
-                "yearStr": "2025"
-              },
-              "highlight": {},
-              "highlights": [],
-              "text_match": 100,
-              "text_match_info": {
-                "best_field_score": "0",
-                "best_field_weight": 12,
-                "fields_matched": 4,
-                "num_tokens_dropped": 1,
-                "score": "100",
-                "tokens_matched": 0,
-                "typo_prefix_score": 255
-              }
-            },
-            {
-              "document": {
-                "altValue": 423.39,
-                "altValueCents": 42339,
-                "altValueConfidenceMetric": 40.0,
-                "altValueLowerBound": 310.39,
-                "altValueUpperBound": 577.53,
-                "assetId": "e3c05ebf-1afc-41e6-82d4-57e68380a477",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "bidCount": 0,
-                "brand": "Pocket Monsters",
-                "cardNumber": "23",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796924942,
-                "expiresAt": "2026-12-17 16:33:30+00:00",
-                "expiresAtEpoch": 1797525210,
-                "grade": "10",
-                "gradeKey": "PSA-10",
-                "gradingCompany": "PSA",
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_0fc93b5f-8f07-4047-b271-6f08ad744156",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/327501869566_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "0fc93b5f-8f07-4047-b271-6f08ad744156",
-                "listingType": "EXTERNAL_AUCTION",
-                "lotId": "327501869566",
-                "name": "1999 Pocket Monsters Sealdass Fancy Graffiti Pikachu and Rokon #23",
-                "objectID": "live_0fc93b5f-8f07-4047-b271-6f08ad744156",
-                "orderForListingTypeAndState": 3,
-                "pop": 87,
-                "price": 1999.99,
-                "priceAltValueDifference": 1576.6,
-                "priceCents": 199999,
-                "rawName": "1999 POCKET MONSTERS SEALDASS FANCY GRAFFITI #23 PIKACHU & ROKON PSA 10",
-                "showResult": true,
-                "subject": "Pikachu and Rokon",
-                "timeStampForSorting": 1796924942,
-                "updatedAt": 1796924942,
-                "url": "https://www.ebay.com/itm/327501869566",
-                "valueScore": 0.0,
-                "variety": "Sealdass Fancy Graffiti",
-                "watchCount": 0,
-                "year": 1999,
-                "yearStr": "1999"
-              },
-              "highlight": {},
-              "highlights": [],
-              "text_match": 100,
-              "text_match_info": {
-                "best_field_score": "0",
-                "best_field_weight": 12,
-                "fields_matched": 4,
-                "num_tokens_dropped": 1,
-                "score": "100",
-                "tokens_matched": 0,
-                "typo_prefix_score": 255
-              }
-            },
-            {
-              "document": {
-                "altValue": 1438.68,
-                "altValueCents": 143868,
-                "altValueConfidenceMetric": 60.0,
-                "altValueLowerBound": 1137.13,
-                "altValueUpperBound": 1820.2,
-                "assetId": "f7faf384-947e-4869-b6b0-14e92bddb128",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "bidCount": 0,
-                "brand": "Pokemon Platinum Rising Rivals",
-                "cardNumber": "105",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796924942,
-                "expiresAt": "2026-12-17 16:57:57+00:00",
-                "expiresAtEpoch": 1797526677,
-                "grade": "9",
-                "gradeKey": "PSA-9",
-                "gradingCompany": "PSA",
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_f6388cab-d9e3-43be-8fff-35eaa06fb140",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/366872994418_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "f6388cab-d9e3-43be-8fff-35eaa06fb140",
-                "listingType": "EXTERNAL_AUCTION",
-                "lotId": "366872994418",
-                "name": "2009 Pokemon Platinum Rising Rivals Holo Flygon Lv X #105",
-                "objectID": "live_f6388cab-d9e3-43be-8fff-35eaa06fb140",
-                "orderForListingTypeAndState": 3,
-                "pop": 89,
-                "price": 1650.0,
-                "priceAltValueDifference": 211.32,
-                "priceCents": 165000,
-                "rawName": "PSA 9 2009 Pokemon TCG Flygon LV.X Level Up Holo Rising Rivals 105/111 EN",
-                "showResult": true,
-                "subject": "Flygon Lv X",
-                "timeStampForSorting": 1796924942,
-                "updatedAt": 1796924942,
-                "url": "https://www.ebay.com/itm/366872994418",
-                "valueScore": 0.0,
-                "variety": "Holo",
+                "variety": "Star Rookies",
                 "watchCount": 0,
                 "year": 2009,
                 "yearStr": "2009"
@@ -11879,56 +11408,525 @@
             },
             {
               "document": {
-                "altValue": 426.97,
-                "altValueCents": 42697,
-                "altValueConfidenceMetric": 50.0,
-                "altValueLowerBound": 324.86,
-                "altValueUpperBound": 561.16,
-                "assetId": "77a2df7d-ec4e-4474-bed4-953311a3fbbe",
+                "altValue": 733.81,
+                "altValueCents": 73381,
+                "altValueConfidenceMetric": 80.0,
+                "altValueLowerBound": 620.76,
+                "altValueUpperBound": 867.45,
+                "assetId": "c7d6dee0-e7eb-11ea-93d6-02d4568f26ba",
                 "auctionCycleId": -1,
                 "auctionHouse": "eBay",
                 "autograph": null,
                 "bidCount": 0,
-                "brand": "Pocket Monsters Sealdass Fancy Graffiti",
-                "cardNumber": "14",
-                "category": "TCG_CARDS",
-                "createdAt": 1796924942,
-                "expiresAt": "2026-12-17 16:31:16+00:00",
-                "expiresAtEpoch": 1797525076,
+                "brand": "Panini Prizm",
+                "cardNumber": "250",
+                "category": "BASKETBALL_CARDS",
+                "createdAt": 1796925183,
+                "expiresAt": "2026-12-17 15:25:10+00:00",
+                "expiresAtEpoch": 1797521110,
+                "grade": "9",
+                "gradeKey": "PSA-9",
+                "gradingCompany": "PSA",
+                "hasPrintRun": true,
+                "hasSerial": true,
+                "id": "live_708b56f3-377f-4790-956c-4228ed5116f5",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/327501785659_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": true,
+                "listingId": "708b56f3-377f-4790-956c-4228ed5116f5",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "327501785659",
+                "name": "2018 Panini Prizm Blue Prizm Jalen Brunson #250 /199",
+                "objectID": "live_708b56f3-377f-4790-956c-4228ed5116f5",
+                "orderForListingTypeAndState": 3,
+                "pop": 69,
+                "price": 1900.0,
+                "priceAltValueDifference": 1166.19,
+                "priceCents": 190000,
+                "printRun": 199,
+                "printRunStr": "199",
+                "rawName": "JALEN BRUNSON PSA 9 2018 PANINI PRIZM #250 ROOKIE BLUE PRIZMS KNICKS RC 106/199",
+                "showResult": true,
+                "subject": "Jalen Brunson",
+                "timeStampForSorting": 1796925183,
+                "updatedAt": 1796925183,
+                "url": "https://www.ebay.com/itm/327501785659",
+                "valueScore": 0.0,
+                "variety": "Blue Prizm",
+                "watchCount": 0,
+                "year": 2018,
+                "yearStr": "2018"
+              },
+              "highlight": {},
+              "highlights": [],
+              "text_match": 100,
+              "text_match_info": {
+                "best_field_score": "0",
+                "best_field_weight": 12,
+                "fields_matched": 4,
+                "num_tokens_dropped": 1,
+                "score": "100",
+                "tokens_matched": 0,
+                "typo_prefix_score": 255
+              }
+            },
+            {
+              "document": {
+                "altValue": 11919.45,
+                "altValueCents": 1191945,
+                "altValueConfidenceMetric": 40.0,
+                "altValueLowerBound": 8898.19,
+                "altValueUpperBound": 15966.55,
+                "assetId": "66016524-9da7-4365-9643-94fa752b11a1",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Donruss Optic",
+                "cardNumber": "23",
+                "category": "FOOTBALL_CARDS",
+                "createdAt": 1796925183,
+                "expiresAt": "2026-12-17 16:51:21+00:00",
+                "expiresAtEpoch": 1797526281,
+                "grade": "10",
+                "gradeKey": "PSA-10",
+                "gradingCompany": "PSA",
+                "hasPrintRun": true,
+                "hasSerial": true,
+                "id": "live_8b432ee5-a241-4e5e-a572-c06691646707",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/227656040551_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "listingId": "8b432ee5-a241-4e5e-a572-c06691646707",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "227656040551",
+                "name": "2025 Donruss Optic Downtown Gold Sean Taylor #23 /10",
+                "objectID": "live_8b432ee5-a241-4e5e-a572-c06691646707",
+                "orderForListingTypeAndState": 3,
+                "pop": 4,
+                "price": 25000.0,
+                "priceAltValueDifference": 13080.55,
+                "priceCents": 2500000,
+                "printRun": 10,
+                "printRunStr": "10",
+                "rawName": "2025 Optic Sean Taylor Gold Prizm Downtown /10 PSA 10 SSP  #23",
+                "showResult": true,
+                "subject": "Sean Taylor",
+                "timeStampForSorting": 1796925183,
+                "updatedAt": 1796925183,
+                "url": "https://www.ebay.com/itm/227656040551",
+                "valueScore": 0.0,
+                "variety": "Downtown Gold",
+                "watchCount": 0,
+                "year": 2025,
+                "yearStr": "2025"
+              },
+              "highlight": {},
+              "highlights": [],
+              "text_match": 100,
+              "text_match_info": {
+                "best_field_score": "0",
+                "best_field_weight": 12,
+                "fields_matched": 4,
+                "num_tokens_dropped": 1,
+                "score": "100",
+                "tokens_matched": 0,
+                "typo_prefix_score": 255
+              }
+            },
+            {
+              "document": {
+                "altValue": 3002.36,
+                "altValueCents": 300236,
+                "altValueConfidenceMetric": 40.0,
+                "altValueLowerBound": 2210.26,
+                "altValueUpperBound": 4078.34,
+                "assetId": "ec7d6c35-050e-4750-bf0d-5aafdf20e66b",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Clearly Donruss",
+                "cardNumber": "16",
+                "category": "FOOTBALL_CARDS",
+                "createdAt": 1796925183,
+                "expiresAt": "2026-12-17 15:26:07+00:00",
+                "expiresAtEpoch": 1797521167,
                 "grade": "10",
                 "gradeKey": "PSA-10",
                 "gradingCompany": "PSA",
                 "hasPrintRun": false,
                 "hasSerial": false,
-                "id": "live_6df53a24-a8b8-4477-aff5-424427025378",
+                "id": "live_4683cd14-5c45-47c3-aaa5-856e2484a488",
                 "images": [
                   {
                     "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/327501867729_0.jpg?height=auto&width=auto&quality=50"
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/327501786486_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": true,
+                "listingId": "4683cd14-5c45-47c3-aaa5-856e2484a488",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "327501786486",
+                "name": "2024 Clearly Donruss Downtown Jayden Daniels #16",
+                "objectID": "live_4683cd14-5c45-47c3-aaa5-856e2484a488",
+                "orderForListingTypeAndState": 3,
+                "pop": 5,
+                "price": 8500.0,
+                "priceAltValueDifference": 5497.64,
+                "priceCents": 850000,
+                "rawName": "POP 5 GEM 10  2024 Panini Clearly Donruss - Downtown Jayden Daniels #16 (RC)",
+                "showResult": true,
+                "subject": "Jayden Daniels",
+                "timeStampForSorting": 1796925183,
+                "updatedAt": 1796925183,
+                "url": "https://www.ebay.com/itm/327501786486",
+                "valueScore": 0.0,
+                "variety": "Downtown",
+                "watchCount": 0,
+                "year": 2024,
+                "yearStr": "2024"
+              },
+              "highlight": {},
+              "highlights": [],
+              "text_match": 100,
+              "text_match_info": {
+                "best_field_score": "0",
+                "best_field_weight": 12,
+                "fields_matched": 4,
+                "num_tokens_dropped": 1,
+                "score": "100",
+                "tokens_matched": 0,
+                "typo_prefix_score": 255
+              }
+            },
+            {
+              "document": {
+                "altValueConfidenceMetric": 0.0,
+                "altValueLowerBound": null,
+                "altValueUpperBound": null,
+                "assetId": "384a41c0-a01f-4160-8f08-fbab416e6e15",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Topps Pristine Forever",
+                "cardNumber": "FE-1",
+                "category": "BASKETBALL_CARDS",
+                "createdAt": 1796925183,
+                "expiresAt": "2026-12-17 15:42:06+00:00",
+                "expiresAtEpoch": 1797522126,
+                "grade": "10",
+                "gradeKey": "PSA-10",
+                "gradingCompany": "PSA",
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "live_be031ec0-c3a0-4001-9b92-baf7cf224ae6",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/407424728717_0.jpg?height=auto&width=auto&quality=50"
                   }
                 ],
                 "isRookieYearCard": false,
-                "listingId": "6df53a24-a8b8-4477-aff5-424427025378",
+                "listingId": "be031ec0-c3a0-4001-9b92-baf7cf224ae6",
                 "listingType": "EXTERNAL_AUCTION",
-                "lotId": "327501867729",
-                "name": "1999 Pocket Monsters Sealdass Fancy Graffiti Sealdass Fancy Graffiti Laplace & Togepy #14",
-                "objectID": "live_6df53a24-a8b8-4477-aff5-424427025378",
+                "lotId": "407424728717",
+                "name": "2025 Topps Pristine Forever Red Refractor LeBron James #FE-1",
+                "objectID": "live_be031ec0-c3a0-4001-9b92-baf7cf224ae6",
                 "orderForListingTypeAndState": 3,
-                "pop": 94,
-                "price": 2499.99,
-                "priceAltValueDifference": 2073.02,
-                "priceCents": 249998,
-                "rawName": "1999 POCKET MONSTERS SEALDASS FANCY GRAFFITI #14 LAPRACE & TOGEPY Gem \ud83d\udc8e PSA 10",
+                "pop": null,
+                "price": 8500.0,
+                "priceAltValueDifference": 0.0,
+                "priceCents": 850000,
+                "rawName": "Topps Pristine 2025 LeBron James Forever Red Refractor #FE-1 4/5 PSA 10 POP 1",
                 "showResult": true,
-                "subject": "Laplace & Togepy",
-                "timeStampForSorting": 1796924942,
-                "updatedAt": 1796924942,
-                "url": "https://www.ebay.com/itm/327501867729",
-                "valueScore": 0.0,
-                "variety": "Sealdass Fancy Graffiti",
+                "subject": "LeBron James",
+                "timeStampForSorting": 1796925183,
+                "updatedAt": 1796925183,
+                "url": "https://www.ebay.com/itm/407424728717",
+                "variety": "Red Refractor",
                 "watchCount": 0,
-                "year": 1999,
-                "yearStr": "1999"
+                "year": 2025,
+                "yearStr": "2025"
+              },
+              "highlight": {},
+              "highlights": [],
+              "text_match": 100,
+              "text_match_info": {
+                "best_field_score": "0",
+                "best_field_weight": 12,
+                "fields_matched": 4,
+                "num_tokens_dropped": 1,
+                "score": "100",
+                "tokens_matched": 0,
+                "typo_prefix_score": 255
+              }
+            },
+            {
+              "document": {
+                "altValue": 3452.21,
+                "altValueCents": 345221,
+                "altValueConfidenceMetric": 10.0,
+                "altValueLowerBound": 1263.82,
+                "altValueUpperBound": 9429.93,
+                "assetId": "8a3104a0-9ea5-46d9-b67e-b475b356d239",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Finest",
+                "cardNumber": "NF14",
+                "category": "BASEBALL_CARDS",
+                "createdAt": 1796925183,
+                "expiresAt": "2026-12-17 16:03:06+00:00",
+                "expiresAtEpoch": 1797523386,
+                "grade": "7",
+                "gradeKey": "PSA-7",
+                "gradingCompany": "PSA",
+                "hasPrintRun": true,
+                "hasSerial": true,
+                "id": "live_550379e7-a905-444e-9a98-e6cc2d1b21bd",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/287791325347_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "listingId": "550379e7-a905-444e-9a98-e6cc2d1b21bd",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "287791325347",
+                "name": "2026 Finest Nightmare Fuel Superfractors Elly De La Cruz #NF14 /1",
+                "objectID": "live_550379e7-a905-444e-9a98-e6cc2d1b21bd",
+                "orderForListingTypeAndState": 3,
+                "pop": 1,
+                "price": 7500.0,
+                "priceAltValueDifference": 4047.79,
+                "priceCents": 750000,
+                "printRun": 1,
+                "printRunStr": "1",
+                "rawName": "2026 Topps Finest - Nightmare Fuel Elly De La Cruz #NF-14 Superfractor 1/1!!!",
+                "showResult": true,
+                "subject": "Elly De La Cruz",
+                "timeStampForSorting": 1796925183,
+                "updatedAt": 1796925183,
+                "url": "https://www.ebay.com/itm/287791325347",
+                "valueScore": 0.0,
+                "variety": "Nightmare Fuel Superfractors",
+                "watchCount": 0,
+                "year": 2026,
+                "yearStr": "2026"
+              },
+              "highlight": {},
+              "highlights": [],
+              "text_match": 100,
+              "text_match_info": {
+                "best_field_score": "0",
+                "best_field_weight": 12,
+                "fields_matched": 4,
+                "num_tokens_dropped": 1,
+                "score": "100",
+                "tokens_matched": 0,
+                "typo_prefix_score": 255
+              }
+            },
+            {
+              "document": {
+                "altValue": 8415.12,
+                "altValueCents": 841512,
+                "altValueConfidenceMetric": 20.0,
+                "altValueLowerBound": 5687.48,
+                "altValueUpperBound": 12450.91,
+                "assetId": "3a8c856d-17f8-4581-9709-09658fed7af1",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": "10.0",
+                "bidCount": 0,
+                "brand": "Topps Chrome UEFA Club Competitions",
+                "cardNumber": "CALM",
+                "category": "SOCCER_CARDS",
+                "createdAt": 1796925183,
+                "expiresAt": "2026-12-17 15:30:36+00:00",
+                "expiresAtEpoch": 1797521436,
+                "grade": "10",
+                "gradeKey": "PSA-10",
+                "gradingCompany": "PSA",
+                "hasPrintRun": true,
+                "hasSerial": true,
+                "id": "live_320ef479-e91f-4a8b-8ae4-d16327190acc",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/227655931278_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "listingId": "320ef479-e91f-4a8b-8ae4-d16327190acc",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "227655931278",
+                "name": "2022 Topps Chrome UEFA Club Competitions Autograph Gold Refractor Lionel Messi #CALM /50",
+                "objectID": "live_320ef479-e91f-4a8b-8ae4-d16327190acc",
+                "orderForListingTypeAndState": 3,
+                "pop": 11,
+                "price": 5400.0,
+                "priceAltValueDifference": -3015.12,
+                "priceCents": 540000,
+                "printRun": 50,
+                "printRunStr": "50",
+                "rawName": "2022-23 TOPPS CHROME UCC GOLD REFRACTOR #LM LIONEL MESSI /50 PSA 10 AUTO 10",
+                "showResult": true,
+                "subject": "Lionel Messi",
+                "timeStampForSorting": 1796925183,
+                "updatedAt": 1796925183,
+                "url": "https://www.ebay.com/itm/227655931278",
+                "valueScore": 0.0,
+                "variety": "Autograph Gold Refractor",
+                "watchCount": 0,
+                "year": 2022,
+                "yearStr": "2022"
+              },
+              "highlight": {},
+              "highlights": [],
+              "text_match": 100,
+              "text_match_info": {
+                "best_field_score": "0",
+                "best_field_weight": 12,
+                "fields_matched": 4,
+                "num_tokens_dropped": 1,
+                "score": "100",
+                "tokens_matched": 0,
+                "typo_prefix_score": 255
+              }
+            },
+            {
+              "document": {
+                "altValue": 124.82,
+                "altValueCents": 12482,
+                "altValueConfidenceMetric": 40.0,
+                "altValueLowerBound": 94.17,
+                "altValueUpperBound": 165.45,
+                "assetId": "94e6baaf-b716-4a40-839a-888a1009df82",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": "10.0",
+                "bidCount": 0,
+                "brand": "Panini Select",
+                "cardNumber": "JRS-TTA",
+                "category": "FOOTBALL_CARDS",
+                "createdAt": 1796925183,
+                "expiresAt": "2026-12-17 16:37:43+00:00",
+                "expiresAtEpoch": 1797525463,
+                "grade": "9",
+                "gradeKey": "PSA-9",
+                "gradingCompany": "PSA",
+                "hasPrintRun": true,
+                "hasSerial": true,
+                "id": "live_2eddc6cb-3c56-4805-a060-8207664ba119",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/407424816629_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": true,
+                "listingId": "2eddc6cb-3c56-4805-a060-8207664ba119",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "407424816629",
+                "name": "2020 Panini Select Jumbo Rookie Signature Swatch Gold Prizm Tua Tagovailoa #JRS-TTA /10",
+                "objectID": "live_2eddc6cb-3c56-4805-a060-8207664ba119",
+                "orderForListingTypeAndState": 3,
+                "pop": 4,
+                "price": 900.0,
+                "priceAltValueDifference": 775.18,
+                "priceCents": 90000,
+                "printRun": 10,
+                "printRunStr": "10",
+                "rawName": "2020 Select Tua Tagovailoa Jumbo Rookie Signature Swatch Gold Prizm /10",
+                "showResult": true,
+                "subject": "Tua Tagovailoa",
+                "timeStampForSorting": 1796925183,
+                "updatedAt": 1796925183,
+                "url": "https://www.ebay.com/itm/407424816629",
+                "valueScore": 0.0,
+                "variety": "Jumbo Rookie Signature Swatch Gold Prizm",
+                "watchCount": 0,
+                "year": 2020,
+                "yearStr": "2020"
+              },
+              "highlight": {},
+              "highlights": [],
+              "text_match": 100,
+              "text_match_info": {
+                "best_field_score": "0",
+                "best_field_weight": 12,
+                "fields_matched": 4,
+                "num_tokens_dropped": 1,
+                "score": "100",
+                "tokens_matched": 0,
+                "typo_prefix_score": 255
+              }
+            },
+            {
+              "document": {
+                "altValue": 746.91,
+                "altValueCents": 74691,
+                "altValueConfidenceMetric": 90.0,
+                "altValueLowerBound": 663.02,
+                "altValueUpperBound": 841.41,
+                "assetId": "f59c93cf-fc6e-42b5-b629-1788772af406",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Donruss",
+                "cardNumber": "14",
+                "category": "FOOTBALL_CARDS",
+                "createdAt": 1796925183,
+                "expiresAt": "2026-12-17 16:37:43+00:00",
+                "expiresAtEpoch": 1797525463,
+                "grade": "10",
+                "gradeKey": "PSA-10",
+                "gradingCompany": "PSA",
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "live_119a27b5-4285-4bb4-8321-27b24e2e475e",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/407424816628_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": true,
+                "listingId": "119a27b5-4285-4bb4-8321-27b24e2e475e",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "407424816628",
+                "name": "2025 Donruss Downtown Horizontal Ashton Jeanty #14",
+                "objectID": "live_119a27b5-4285-4bb4-8321-27b24e2e475e",
+                "orderForListingTypeAndState": 3,
+                "pop": 116,
+                "price": 900.0,
+                "priceAltValueDifference": 153.09,
+                "priceCents": 90000,
+                "rawName": "2025 Panini Donruss - Horizontal Downtown! Ashton Jeanty #14 (RC)",
+                "showResult": true,
+                "subject": "Ashton Jeanty",
+                "timeStampForSorting": 1796925183,
+                "updatedAt": 1796925183,
+                "url": "https://www.ebay.com/itm/407424816628",
+                "valueScore": 0.0,
+                "variety": "Downtown Horizontal",
+                "watchCount": 0,
+                "year": 2025,
+                "yearStr": "2025"
               },
               "highlight": {},
               "highlights": [],
@@ -11944,7 +11942,7 @@
               }
             }
           ],
-          "out_of": 4109914,
+          "out_of": 4110237,
           "page": 1,
           "request_params": {
             "collection_name": "production_universal_search",
@@ -11953,7 +11951,7 @@
             "q": ""
           },
           "search_cutoff": false,
-          "search_time_ms": 1087
+          "search_time_ms": 1109
         }
       ]
     }
@@ -11986,63 +11984,63 @@
           },
           {
             "watchCount": 0,
-            "sourceId": "419df252-4ea2-495a-8409-8cd0469e2a17",
+            "sourceId": "431fbff9-7be0-46a9-9ca3-fda4a8cb3af7",
             "listingType": "EXTERNAL_AUCTION",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
           },
           {
             "watchCount": 0,
-            "sourceId": "81b0e9a5-cdbb-4bc2-9929-b8319139237f",
+            "sourceId": "708b56f3-377f-4790-956c-4228ed5116f5",
             "listingType": "EXTERNAL_AUCTION",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
           },
           {
             "watchCount": 0,
-            "sourceId": "6afe00c7-b34e-44be-9486-b27a2cb3fbf1",
+            "sourceId": "8b432ee5-a241-4e5e-a572-c06691646707",
             "listingType": "EXTERNAL_AUCTION",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
           },
           {
             "watchCount": 0,
-            "sourceId": "10403e58-0264-44ef-98e6-39215683c622",
+            "sourceId": "4683cd14-5c45-47c3-aaa5-856e2484a488",
             "listingType": "EXTERNAL_AUCTION",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
           },
           {
             "watchCount": 0,
-            "sourceId": "7b9878d3-7481-4f63-b906-8eecc8abc1a0",
+            "sourceId": "be031ec0-c3a0-4001-9b92-baf7cf224ae6",
             "listingType": "EXTERNAL_AUCTION",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
           },
           {
             "watchCount": 0,
-            "sourceId": "74df9891-98e4-4109-b9bc-153f0e76b1ca",
+            "sourceId": "550379e7-a905-444e-9a98-e6cc2d1b21bd",
             "listingType": "EXTERNAL_AUCTION",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
           },
           {
             "watchCount": 0,
-            "sourceId": "0fc93b5f-8f07-4047-b271-6f08ad744156",
+            "sourceId": "320ef479-e91f-4a8b-8ae4-d16327190acc",
             "listingType": "EXTERNAL_AUCTION",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
           },
           {
             "watchCount": 0,
-            "sourceId": "f6388cab-d9e3-43be-8fff-35eaa06fb140",
+            "sourceId": "2eddc6cb-3c56-4805-a060-8207664ba119",
             "listingType": "EXTERNAL_AUCTION",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
           },
           {
             "watchCount": 0,
-            "sourceId": "6df53a24-a8b8-4477-aff5-424427025378",
+            "sourceId": "119a27b5-4285-4bb4-8321-27b24e2e475e",
             "listingType": "EXTERNAL_AUCTION",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
@@ -12202,12 +12200,12 @@
   {
     "endpoint": "https://api2.branch.io/v1/open",
     "data": {
-      "browser_fingerprint_id": "1659640234248523213",
+      "browser_fingerprint_id": "1659643690235979387",
       "data": "{\"+clicked_branch_link\":false,\"+is_first_session\":false}",
       "has_app": false,
-      "identity_id": "1659640234780145320",
-      "link": "https://alt.app.link?%24identity_id=1659640234780145320",
-      "session_id": "1659640290715617695"
+      "identity_id": "1659643690538525918",
+      "link": "https://alt.app.link?%24identity_id=1659643690538525918",
+      "session_id": "1659643782381391060"
     }
   },
   {
