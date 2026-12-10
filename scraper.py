@@ -87,7 +87,7 @@ def send_ntfy_alert(card: dict, search_name: str):
 
     try:
         resp = requests.post(
-            f"https://ntfy.sh{NTFY_TOPIC}",
+            f"https://ntfy.sh{NTFY_TOPIC.lstrip('/')}",
             data=body.encode("utf-8"),
             headers=headers,
             timeout=15,
