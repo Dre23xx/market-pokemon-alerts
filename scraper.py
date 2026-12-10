@@ -14,8 +14,8 @@ from playwright.async_api import async_playwright
 BASE_URL = "https://alt.xyz"
 
 YEARS_2006_AND_EARLIER = [
-    "1996", "1997", "1998", "1999", "2000",
-    "2001", "2002", "2003", "2004", "2005", "2006"
+    "1999", "2000", "2001", "2002", 
+    "2003", "2004", "2005", "2006"
 ]
 
 SEARCHES = [
