@@ -41,7 +41,7 @@ SEARCHES = [
     },
 ]
 
-NTFY_TOPIC = os.getenv("NTFY_TOPIC", "your-secret-alt-topic-name")
+NTFY_TOPIC = os.getenv("NTFY_TOPIC", "Dre-alt-alerts-88215")
 MAX_SCROLLS = 10
 
 
