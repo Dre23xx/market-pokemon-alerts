@@ -181,21 +181,22 @@ async def run_search(context, search_cfg: dict):
     await page.goto(target_url, wait_until="networkidle", timeout=60000)
     await asyncio.sleep(3)
 
-  scraped_at = datetime.now(timezone.utc).isoformat()
-  seen_in_loop = set()
-  card_links = []
+    scraped_at = datetime.now(timezone.utc).isoformat()
+    seen_in_loop = set()
+    card_links = []
 
-  for i in range(MAX_SCROLLS):
-      batch = await page.query_selector_all("a[href*='/itm/']")
-      for el in batch:
-          h = await el.get_attribute("href")
-          if h and h not in seen_in_loop:
-              seen_in_loop.add(h)
-              card_links.append(el)
-      await page.evaluate("window.scrollBy(0, 1200)")
-      await asyncio.sleep(2.0)
+    for i in range(MAX_SCROLLS):
+        batch = await page.query_selector_all("a[href*='/itm/']")
+        for el in batch:
+            h = await el.get_attribute("href")
+            if h and h not in seen_in_loop:
+                seen_in_loop.add(h)
+                card_links.append(el)
+        await page.evaluate("window.scrollBy(0, 1200)")
+        await asyncio.sleep(2.0)
 
     for card in card_links:
+
         href = await card.get_attribute("href")
         if not href:
             continue
