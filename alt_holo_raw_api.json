@@ -4,56 +4,195 @@
     "data": {}
   },
   {
-    "endpoint": "https://api.stytch.com/sdk/v1/projects/bootstrap/public-token-live-b46d695e-c943-4d41-809f-fe40b713fdc8",
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/Me",
     "data": {
       "data": {
-        "captcha_settings": {
-          "enabled": false,
-          "providerType": null
-        },
-        "cname_domain": "login.alt.xyz",
-        "create_organization_enabled": false,
-        "dfp_protected_auth_enabled": true,
-        "dfp_protected_auth_mode": "DECISIONING",
-        "disable_sdk_watermark": true,
-        "email_domains": [
-          "news.alt.xyz",
-          "auth.alt.xyz"
-        ],
-        "fre_protected_auth_enabled": false,
-        "opaque_errors": true,
-        "password_config": null,
-        "pkce_required_for_email_magic_links": false,
-        "pkce_required_for_oauth": false,
-        "pkce_required_for_password_resets": false,
-        "pkce_required_for_sso": false,
-        "project_name": "Alt",
-        "rbac_policy": {
-          "resources": [],
-          "roles": [
-            {
-              "description": "Granted to all Users upon creation; grants permissions already implicitly granted to logged in Users via the SDK. Cannot be deleted.",
-              "permissions": [],
-              "role_id": "stytch_user"
-            }
-          ],
-          "scopes": []
-        },
-        "request_id": "request-id-live-8a85a815-3e05-4f98-9e67-5f15feaa0dbc",
-        "siwe_required_for_crypto_wallets": false,
-        "slug_pattern": null,
-        "status_code": 200,
-        "vertical": "CONSUMER"
+        "me": null
       }
     }
   },
   {
-    "endpoint": "https://us.i.posthog.com/flags/?v=2&_=1796933346348&ver=1.393.5&compression=base64",
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/SavedSearches",
+    "data": {
+      "data": {
+        "account": null
+      }
+    }
+  },
+  {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AuctionCycles",
+    "data": {
+      "data": {
+        "auctionCycles": [
+          {
+            "description": "",
+            "expiresAt": "2026-12-11T01:00:00+00:00",
+            "extendedBiddingWindowSeconds": 0,
+            "id": 3746,
+            "name": "Nov 27 - Dec 10, 2026",
+            "state": "ENDING_TODAY",
+            "enteredHalfBidding": false,
+            "version": 1,
+            "__typename": "AuctionCyclePayload"
+          },
+          {
+            "description": "",
+            "expiresAt": "2026-12-18T01:00:00+00:00",
+            "extendedBiddingWindowSeconds": 0,
+            "id": 3747,
+            "name": "Dec 04 - Dec 17, 2026",
+            "state": "LIVE",
+            "enteredHalfBidding": false,
+            "version": 1,
+            "__typename": "AuctionCyclePayload"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "endpoint": "https://us.i.posthog.com/flags/?v=2&_=1796938163430&ver=1.393.5&compression=base64",
     "data": {
       "errorsWhileComputingFlags": false,
       "flags": {
-        "enableAltValueReport": {
-          "key": "enableAltValueReport",
+        "enableNfcTapVerification": {
+          "key": "enableNfcTapVerification",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1184981,
+            "version": 3,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableInternationalIntake": {
+          "key": "enableInternationalIntake",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "out_of_rollout_bound",
+            "condition_index": 0,
+            "description": "Out of rollout bound"
+          },
+          "metadata": {
+            "id": 1196069,
+            "version": 1,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableCommerceGallery": {
+          "key": "enableCommerceGallery",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1105864,
+            "version": 2,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableCommerceSearch": {
+          "key": "enableCommerceSearch",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1105874,
+            "version": 39,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableNewMobileAxn": {
+          "key": "enableNewMobileAxn",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 1,
+            "description": "Matched condition set 2"
+          },
+          "metadata": {
+            "id": 1147903,
+            "version": 4,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "pauseAllCashAdvanceDisbursement": {
+          "key": "pauseAllCashAdvanceDisbursement",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "out_of_rollout_bound",
+            "condition_index": 0,
+            "description": "Out of rollout bound"
+          },
+          "metadata": {
+            "id": 1099952,
+            "version": 1,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableNewShippingFlow": {
+          "key": "enableNewShippingFlow",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 1,
+            "description": "Matched condition set 2"
+          },
+          "metadata": {
+            "id": 1171045,
+            "version": 3,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableFlagSmokeTest": {
+          "key": "enableFlagSmokeTest",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1097768,
+            "version": 3,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "acceptIntlRerateDrift": {
+          "key": "acceptIntlRerateDrift",
           "enabled": true,
           "variant": null,
           "reason": {
@@ -62,7 +201,75 @@
             "description": "Matched condition set 1"
           },
           "metadata": {
-            "id": 1196423,
+            "id": 1127324,
+            "version": 1,
+            "description": null,
+            "payload": "[]",
+            "has_experiment": false
+          }
+        },
+        "enableLegacyBulkTools": {
+          "key": "enableLegacyBulkTools",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 2,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1106771,
+            "version": 6,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "maxWithdrawableAmount": {
+          "key": "maxWithdrawableAmount",
+          "enabled": true,
+          "variant": "default",
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 2,
+            "description": "Matched condition set 3"
+          },
+          "metadata": {
+            "id": 1076079,
+            "version": 3,
+            "description": null,
+            "payload": "100000",
+            "has_experiment": false
+          }
+        },
+        "enableAblyAuctionCountdownWeb": {
+          "key": "enableAblyAuctionCountdownWeb",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1088433,
+            "version": 6,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableAblyAuctionCountdownMobile": {
+          "key": "enableAblyAuctionCountdownMobile",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1088432,
             "version": 2,
             "description": null,
             "payload": null,
@@ -86,21 +293,21 @@
             "has_experiment": false
           }
         },
-        "enableFlagSmokeTest": {
-          "key": "enableFlagSmokeTest",
-          "enabled": false,
-          "variant": null,
+        "commerceSearchExperiment": {
+          "key": "commerceSearchExperiment",
+          "enabled": true,
+          "variant": "test",
           "reason": {
-            "code": "no_condition_match",
+            "code": "condition_match",
             "condition_index": 0,
-            "description": "No matching condition set"
+            "description": "Matched condition set 1"
           },
           "metadata": {
-            "id": 1097768,
-            "version": 3,
+            "id": 1127586,
+            "version": 14,
             "description": null,
             "payload": null,
-            "has_experiment": false
+            "has_experiment": true
           }
         },
         "hideAtShowCashAdvance": {
@@ -120,25 +327,8 @@
             "has_experiment": false
           }
         },
-        "enableNewMobileAxn": {
-          "key": "enableNewMobileAxn",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 1,
-            "description": "Matched condition set 2"
-          },
-          "metadata": {
-            "id": 1147903,
-            "version": 4,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableMultiCardSnapToSell": {
-          "key": "enableMultiCardSnapToSell",
+        "auctionReferralUrls": {
+          "key": "auctionReferralUrls",
           "enabled": true,
           "variant": null,
           "reason": {
@@ -147,15 +337,15 @@
             "description": "Matched condition set 1"
           },
           "metadata": {
-            "id": 1111276,
-            "version": 11,
+            "id": 1106700,
+            "version": 1,
             "description": null,
             "payload": null,
             "has_experiment": false
           }
         },
-        "enableCommerceSearch": {
-          "key": "enableCommerceSearch",
+        "enableVaasIntakeTool": {
+          "key": "enableVaasIntakeTool",
           "enabled": false,
           "variant": null,
           "reason": {
@@ -164,8 +354,8 @@
             "description": "No matching condition set"
           },
           "metadata": {
-            "id": 1105874,
-            "version": 39,
+            "id": 1105834,
+            "version": 10,
             "description": null,
             "payload": null,
             "has_experiment": false
@@ -188,8 +378,8 @@
             "has_experiment": false
           }
         },
-        "enableAblyAuctionCountdownWeb": {
-          "key": "enableAblyAuctionCountdownWeb",
+        "enableAltValueReport": {
+          "key": "enableAltValueReport",
           "enabled": true,
           "variant": null,
           "reason": {
@@ -198,25 +388,8 @@
             "description": "Matched condition set 1"
           },
           "metadata": {
-            "id": 1088433,
-            "version": 6,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "posthogFlagSmokeTest": {
-          "key": "posthogFlagSmokeTest",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1056842,
-            "version": 4,
+            "id": 1196423,
+            "version": 2,
             "description": null,
             "payload": null,
             "has_experiment": false
@@ -256,6 +429,23 @@
             "has_experiment": false
           }
         },
+        "posthogFlagSmokeTest": {
+          "key": "posthogFlagSmokeTest",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1056842,
+            "version": 4,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
         "enableCardShowTools": {
           "key": "enableCardShowTools",
           "enabled": false,
@@ -273,25 +463,8 @@
             "has_experiment": false
           }
         },
-        "maxWithdrawableAmount": {
-          "key": "maxWithdrawableAmount",
-          "enabled": true,
-          "variant": "default",
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 2,
-            "description": "Matched condition set 3"
-          },
-          "metadata": {
-            "id": 1076079,
-            "version": 3,
-            "description": null,
-            "payload": "100000",
-            "has_experiment": false
-          }
-        },
-        "enableAblyAuctionCountdownMobile": {
-          "key": "enableAblyAuctionCountdownMobile",
+        "enableMultiCardSnapToSell": {
+          "key": "enableMultiCardSnapToSell",
           "enabled": true,
           "variant": null,
           "reason": {
@@ -300,186 +473,16 @@
             "description": "Matched condition set 1"
           },
           "metadata": {
-            "id": 1088432,
-            "version": 2,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "acceptIntlRerateDrift": {
-          "key": "acceptIntlRerateDrift",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1127324,
-            "version": 1,
-            "description": null,
-            "payload": "[]",
-            "has_experiment": false
-          }
-        },
-        "commerceSearchExperiment": {
-          "key": "commerceSearchExperiment",
-          "enabled": true,
-          "variant": "test",
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1127586,
-            "version": 14,
-            "description": null,
-            "payload": null,
-            "has_experiment": true
-          }
-        },
-        "enableCommerceGallery": {
-          "key": "enableCommerceGallery",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1105864,
-            "version": 2,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableNfcTapVerification": {
-          "key": "enableNfcTapVerification",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1184981,
-            "version": 3,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "auctionReferralUrls": {
-          "key": "auctionReferralUrls",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1106700,
-            "version": 1,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableNewShippingFlow": {
-          "key": "enableNewShippingFlow",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 1,
-            "description": "Matched condition set 2"
-          },
-          "metadata": {
-            "id": 1171045,
-            "version": 3,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableInternationalIntake": {
-          "key": "enableInternationalIntake",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "out_of_rollout_bound",
-            "condition_index": 0,
-            "description": "Out of rollout bound"
-          },
-          "metadata": {
-            "id": 1196069,
-            "version": 1,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableVaasIntakeTool": {
-          "key": "enableVaasIntakeTool",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1105834,
-            "version": 10,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "pauseAllCashAdvanceDisbursement": {
-          "key": "pauseAllCashAdvanceDisbursement",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "out_of_rollout_bound",
-            "condition_index": 0,
-            "description": "Out of rollout bound"
-          },
-          "metadata": {
-            "id": 1099952,
-            "version": 1,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableLegacyBulkTools": {
-          "key": "enableLegacyBulkTools",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 2,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1106771,
-            "version": 6,
+            "id": 1111276,
+            "version": 11,
             "description": null,
             "payload": null,
             "has_experiment": false
           }
         }
       },
-      "requestId": "d5606e5f-ced0-4426-b639-3aec493c975c",
-      "evaluatedAt": 1796933346538
+      "requestId": "9192868c-09c4-4cfa-852b-f972a1c365e0",
+      "evaluatedAt": 1796938163459
     }
   },
   {
@@ -498,11 +501,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "QjdlSno0WnFVYTVjOFR6K2ZVdnc2dTZmeG55eFJUeForYysxbk02bjk0RT03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0=",
+                "apiKey": "Y3dkOUdFNTIxdFM3MFlWTG04NkkrN01DakhQU2NEQjIvTVB6YkdEZHBKaz03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzODc2MywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0=",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "production_universal_search",
-              "expiresAt": 1796933946,
+              "expiresAt": 1796938763,
               "__typename": "SearchServiceConfig"
             },
             "assetSearch": {
@@ -515,11 +518,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "UkFVclU1VFNUVXhTS3BxNk1pZmFINjdwT25IdUYrRDY5YnZTc1JHcGxFaz1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
+                "apiKey": "dXgwNThzd1VWbHBSRThNc3A4VHdqUTJQT2VseUR6RjR3MVN5cGdLM2hnZz1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzODc2MywgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "prod_asset",
-              "expiresAt": 1796933946,
+              "expiresAt": 1796938763,
               "__typename": "SearchServiceConfig"
             },
             "auctionSearch": {
@@ -532,11 +535,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "WXZZQ2phdGFFcEdPdVB3N1BKTW52c1BaeDRyblZ2dW1kZDlKZWlORjh5VT03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZSwgImZpbHRlcl9ieSI6ICJhdWN0aW9uSG91c2U6W0FsdF0mJmxpc3RpbmdUeXBlOltBVUNUSU9OXSJ9",
+                "apiKey": "d3d4RTNqSTV0cDFJNXpCN1RVOUxySVZFNCtZK2JtVTU1Y29tWWhQdWJGND03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzODc2MywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZSwgImZpbHRlcl9ieSI6ICJhdWN0aW9uSG91c2U6W0FsdF0mJmxpc3RpbmdUeXBlOltBVUNUSU9OXSJ9",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "production_universal_search",
-              "expiresAt": 1796933946,
+              "expiresAt": 1796938763,
               "__typename": "SearchServiceConfig"
             },
             "soldListingSearch": {
@@ -549,11 +552,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "Nlc4TmdHWjRuQ3FrK21GZENEWVpmMlNBMkZqbUpMY3VUZWJtRjdhWERGZz1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogInRpbWVTdGFtcEZvclNvcnRpbmc6PjE3ODkxNTczNDYifQ==",
+                "apiKey": "T2V2d1pKV0dYcWo2RnE2WXEzMkhwTzNqUXlETnpTVGpUb0Y4YmFVb0tvVT1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzODc2MywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogInRpbWVTdGFtcEZvclNvcnRpbmc6PjE3ODkxNjIxNjMifQ==",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "production_sold_listing_v2",
-              "expiresAt": 1796933946,
+              "expiresAt": 1796938763,
               "__typename": "SearchServiceConfig"
             },
             "pastAuctionSearch": {
@@ -566,11 +569,11 @@
                     "__typename": "SearchServiceClientNodeConfig"
                   }
                 ],
-                "apiKey": "MFZ1SFJaa3R1aUl5aU5Cek02VDNSSHhIZEIycUdQMWVVNkRGYy9PMmhyRT1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogImF1Y3Rpb25Ib3VzZTpbQWx0XSYmbGlzdGluZ1R5cGU6W0FVQ1RJT05dIn0=",
+                "apiKey": "VnIvOC9LYzZsV0Q1VzlDRlNDTGl2VVJmUENBNStyL2ZyZkUyUmFvMXhkaz1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzODc2MywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogImF1Y3Rpb25Ib3VzZTpbQWx0XSYmbGlzdGluZ1R5cGU6W0FVQ1RJT05dIn0=",
                 "__typename": "SearchServiceClientConfig"
               },
               "collectionName": "production_sold_listing_v2",
-              "expiresAt": 1796933946,
+              "expiresAt": 1796938763,
               "__typename": "SearchServiceConfig"
             },
             "__typename": "SearchServiceConfigs"
@@ -581,41 +584,37 @@
     }
   },
   {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AuctionCycles",
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AccountPendingPaymentInitialization",
     "data": {
       "data": {
-        "auctionCycles": [
-          {
-            "description": "",
-            "expiresAt": "2026-12-11T01:00:00+00:00",
-            "extendedBiddingWindowSeconds": 0,
-            "id": 3746,
-            "name": "Nov 27 - Dec 10, 2026",
-            "state": "ENDING_TODAY",
-            "enteredHalfBidding": false,
-            "version": 1,
-            "__typename": "AuctionCyclePayload"
-          },
-          {
-            "description": "",
-            "expiresAt": "2026-12-18T01:00:00+00:00",
-            "extendedBiddingWindowSeconds": 0,
-            "id": 3747,
-            "name": "Dec 04 - Dec 17, 2026",
-            "state": "LIVE",
-            "enteredHalfBidding": false,
-            "version": 1,
-            "__typename": "AuctionCyclePayload"
-          }
-        ]
+        "account": null
       }
     }
   },
   {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/Me",
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/WebConfig",
     "data": {
       "data": {
-        "me": null
+        "config": {
+          "values": {
+            "mobileRelease": {
+              "enableAutoOta": true,
+              "enableManualOta": true,
+              "latestUrgentOtaVersion": "3.197.37",
+              "minimumSupportedAppVersion": "3.197.37"
+            },
+            "mobileTelemetry": {
+              "bootNetworkSampleRate": 1
+            },
+            "payment": {
+              "disablePaymentFlows": false
+            },
+            "shipping": {
+              "enableSaturdayDelivery": true
+            }
+          },
+          "__typename": "Config"
+        }
       }
     }
   },
@@ -641,10 +640,62 @@
     }
   },
   {
-    "endpoint": "https://oirt.aggle.net/echo/66537ae1-bb59-46d0-b040-e11cd953fd27",
+    "endpoint": "https://api.stytch.com/sdk/v1/projects/bootstrap/public-token-live-b46d695e-c943-4d41-809f-fe40b713fdc8",
     "data": {
-      "echo": "66537ae1-bb59-46d0-b040-e11cd953fd27"
+      "data": {
+        "captcha_settings": {
+          "enabled": false,
+          "providerType": null
+        },
+        "cname_domain": "login.alt.xyz",
+        "create_organization_enabled": false,
+        "dfp_protected_auth_enabled": true,
+        "dfp_protected_auth_mode": "DECISIONING",
+        "disable_sdk_watermark": true,
+        "email_domains": [
+          "news.alt.xyz",
+          "auth.alt.xyz"
+        ],
+        "fre_protected_auth_enabled": false,
+        "opaque_errors": true,
+        "password_config": null,
+        "pkce_required_for_email_magic_links": false,
+        "pkce_required_for_oauth": false,
+        "pkce_required_for_password_resets": false,
+        "pkce_required_for_sso": false,
+        "project_name": "Alt",
+        "rbac_policy": {
+          "resources": [],
+          "roles": [
+            {
+              "description": "Granted to all Users upon creation; grants permissions already implicitly granted to logged in Users via the SDK. Cannot be deleted.",
+              "permissions": [],
+              "role_id": "stytch_user"
+            }
+          ],
+          "scopes": []
+        },
+        "request_id": "request-id-live-0caf0344-b7ff-4fce-b625-caaaec535519",
+        "siwe_required_for_crypto_wallets": false,
+        "slug_pattern": null,
+        "status_code": 200,
+        "vertical": "CONSUMER"
+      }
     }
+  },
+  {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/RecentlyUpdatedAuctionItem",
+    "data": {
+      "data": {
+        "recentlyUpdatedAuctionItem": []
+      }
+    }
+  },
+  {
+    "endpoint": "https://main.realtime.ably.net/time?rnd=21562386168341963",
+    "data": [
+      1796938163860
+    ]
   },
   {
     "endpoint": "https://api-iam.intercom.io/messenger/web/ping",
@@ -679,11 +730,11 @@
         "use_cache_for": []
       },
       "user": {
-        "id": "6b1b06e275db1532f3450552",
+        "id": "6b1b19b369f155d71de553c8",
         "role": "visitor_role",
         "locale": "en",
         "has_conversations": false,
-        "anonymous_id": "5505dccd-c0a2-46b5-a94e-cf8f1ed2f09c",
+        "anonymous_id": "40181f33-5830-4376-adfe-6e3476db9d75",
         "country_code": "us",
         "new_session": true,
         "help_center_require_search": false,
@@ -693,7 +744,7 @@
       },
       "client_matches": [
         {
-          "user_id": "6b1b06e275db1532f3450552",
+          "user_id": "6b1b19b369f155d71de553c8",
           "company_id": "-1",
           "predicates": [
             {
@@ -766,7 +817,7 @@
         },
         "rtm": {
           "endpoints": [
-            "https://nexus-websocket-a.intercom.io/pubsub/5-PvB1bEalg6ZiWazgfwxv9f2LkUPnDe29bow-cN833AaijOSpfrxpYhPc90_HSd-unqbsSiklLbC1_Pynd3rFnrPZZD00b0plnGhS"
+            "https://nexus-websocket-a.intercom.io/pubsub/5-28hIZtFent1qLtkNYppLHqNX2j8DYE0vGViu687JayGt4gLJwsmSNwGNqfK30B10CBAjg7MuH5wwFpnnUmHHQ6IBpXqo3pD-qzVT"
           ],
           "options": {
             "PING_TIMEOUT": 45000,
@@ -969,81 +1020,30 @@
     }
   },
   {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/SavedSearches",
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AblyToken",
     "data": {
       "data": {
-        "account": null
+        "ablyToken": {
+          "jwt": "eyJhbGciOiJIUzI1NiIsImtpZCI6IjRlOGdidy5mdHQ3S0EiLCJ0eXAiOiJKV1QifQ.eyJpYXQiOjE3OTY5MzgxNjMsImV4cCI6MTc5Njk0MTc2MywieC1hYmx5LWNhcGFiaWxpdHkiOiJ7XCJhdWN0aW9uQ3ljbGVzOjM3NDZcIjogW1wic3Vic2NyaWJlXCJdLCBcImF1Y3Rpb25DeWNsZXM6Mzc0N1wiOiBbXCJzdWJzY3JpYmVcIl0sIFwiYXBwQ29udHJvbDpmbGFnc1wiOiBbXCJzdWJzY3JpYmVcIl19IiwieC1hYmx5LWNsaWVudElkIjoiYW5vbjoxMTBmOGZjZi0wMWQzLTQ2ZTctYWViZS1kNmU3NzMxNWFhODAifQ.zQ_f5K1eWHME1KQBsVWQ3J9z0TKK__wTn30hvWh2OBY",
+          "expiresAt": "2026-12-10T22:29:23.922084+00:00",
+          "__typename": "AblyTokenPayload"
+        }
       }
     }
-  },
-  {
-    "endpoint": "https://main.realtime.ably.net/time?rnd=958195882780978",
-    "data": [
-      1796933346955
-    ]
   },
   {
     "endpoint": "https://api.stytch.com/v1/public/oauth/google/onetap/start?public_token=public-token-live-b46d695e-c943-4d41-809f-fe40b713fdc8",
     "data": {
       "google_client_id": "597491778317-6fi4mea9g639buc3in1mjovv3lbgqcmm.apps.googleusercontent.com",
       "oauth_callback_id": "oauth-callback-live-ea06a02a-ca9c-4ef5-a94e-e5234ad41046",
-      "request_id": "request-id-live-4e007080-c32a-42fc-8209-6c082a0cd735",
+      "request_id": "request-id-live-befde224-7e89-48da-8d5f-7bc40d3a4306",
       "status_code": 200
     }
   },
   {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AccountPendingPaymentInitialization",
+    "endpoint": "https://oirt.aggle.net/echo/75bfe51c-58e8-4d73-ae48-20289fc59b10",
     "data": {
-      "data": {
-        "account": null
-      }
-    }
-  },
-  {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/WebConfig",
-    "data": {
-      "data": {
-        "config": {
-          "values": {
-            "mobileRelease": {
-              "enableAutoOta": true,
-              "enableManualOta": true,
-              "latestUrgentOtaVersion": "3.197.37",
-              "minimumSupportedAppVersion": "3.197.37"
-            },
-            "mobileTelemetry": {
-              "bootNetworkSampleRate": 1
-            },
-            "payment": {
-              "disablePaymentFlows": false
-            },
-            "shipping": {
-              "enableSaturdayDelivery": true
-            }
-          },
-          "__typename": "Config"
-        }
-      }
-    }
-  },
-  {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/RecentlyUpdatedAuctionItem",
-    "data": {
-      "data": {
-        "recentlyUpdatedAuctionItem": []
-      }
-    }
-  },
-  {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AblyToken",
-    "data": {
-      "data": {
-        "ablyToken": {
-          "jwt": "eyJhbGciOiJIUzI1NiIsImtpZCI6IjRlOGdidy5mdHQ3S0EiLCJ0eXAiOiJKV1QifQ.eyJpYXQiOjE3OTY5MzMzNDcsImV4cCI6MTc5NjkzNjk0NywieC1hYmx5LWNhcGFiaWxpdHkiOiJ7XCJhdWN0aW9uQ3ljbGVzOjM3NDZcIjogW1wic3Vic2NyaWJlXCJdLCBcImF1Y3Rpb25DeWNsZXM6Mzc0N1wiOiBbXCJzdWJzY3JpYmVcIl0sIFwiYXBwQ29udHJvbDpmbGFnc1wiOiBbXCJzdWJzY3JpYmVcIl19IiwieC1hYmx5LWNsaWVudElkIjoiYW5vbjphN2Q3M2EyOC0yZmE0LTQ3YmEtYmU2OC0yZDdlNzEwZTU5MmEifQ.yWc2Vk6cHvigxfOPgYG1qSJz76DuSklyEoaix4DeR9c",
-          "expiresAt": "2026-12-10T21:09:07.496452+00:00",
-          "__typename": "AblyTokenPayload"
-        }
-      }
+      "echo": "75bfe51c-58e8-4d73-ae48-20289fc59b10"
     }
   },
   {
@@ -1055,7 +1055,7 @@
     }
   },
   {
-    "endpoint": "https://slhgwnurt6v1e84fp.a1.typesense.net/multi_search?collection=prod_asset&use_cache=true&x-typesense-api-key=UkFVclU1VFNUVXhTS3BxNk1pZmFINjdwT25IdUYrRDY5YnZTc1JHcGxFaz1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
+    "endpoint": "https://slhgwnurt6v1e84fp.a1.typesense.net/multi_search?collection=prod_asset&use_cache=true&x-typesense-api-key=dXgwNThzd1VWbHBSRThNc3A4VHdqUTJQT2VseUR6RjR3MVN5cGdLM2hnZz1LZVZheyJleHBpcmVzX2F0IjogMTc5NjkzODc2MywgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
     "data": {
       "results": [
         {
@@ -1716,7 +1716,7 @@
     }
   },
   {
-    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&per_page=0&q=holo&use_cache=true&x-typesense-api-key=QjdlSno0WnFVYTVjOFR6K2ZVdnc2dTZmeG55eFJUeForYysxbk02bjk0RT03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
+    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&per_page=0&q=holo&use_cache=true&x-typesense-api-key=Y3dkOUdFNTIxdFM3MFlWTG04NkkrN01DakhQU2NEQjIvTVB6YkdEZHBKaz03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzODc2MywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
     "data": {
       "results": [
         {
@@ -1724,7 +1724,7 @@
             {
               "counts": [
                 {
-                  "count": 11560,
+                  "count": 11529,
                   "highlighted": "eBay",
                   "value": "eBay"
                 },
@@ -1734,7 +1734,7 @@
                   "value": "Fanatics Collect"
                 },
                 {
-                  "count": 294,
+                  "count": 295,
                   "highlighted": "Alt",
                   "value": "Alt"
                 },
@@ -1756,9 +1756,9 @@
               }
             }
           ],
-          "found": 12608,
+          "found": 12578,
           "hits": [],
-          "out_of": 4128384,
+          "out_of": 4115009,
           "page": 1,
           "request_params": {
             "collection_name": "production_universal_search",
@@ -1767,19 +1767,213 @@
             "q": "holo"
           },
           "search_cutoff": false,
-          "search_time_ms": 655
+          "search_time_ms": 663
         }
       ]
     }
   },
   {
-    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&use_cache=true&x-typesense-api-key=QjdlSno0WnFVYTVjOFR6K2ZVdnc2dTZmeG55eFJUeForYysxbk02bjk0RT03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzMzk0NiwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
+    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&use_cache=true&x-typesense-api-key=Y3dkOUdFNTIxdFM3MFlWTG04NkkrN01DakhQU2NEQjIvTVB6YkdEZHBKaz03RnJCeyJleHBpcmVzX2F0IjogMTc5NjkzODc2MywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
     "data": {
       "results": [
         {
           "facet_counts": [],
-          "found": 12608,
+          "found": 12578,
           "hits": [
+            {
+              "document": {
+                "altValue": 1824.01,
+                "altValueCents": 182401,
+                "altValueConfidenceMetric": 90.0,
+                "altValueLowerBound": 1581.45,
+                "altValueUpperBound": 2103.78,
+                "assetId": "40ef6d69-5e57-4606-a34d-0fce4cb97a57",
+                "auctionCycleId": 3747,
+                "auctionHouse": "Alt",
+                "auctionName": "Dec 04 - Dec 17, 2026",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Pokemon Aquapolis",
+                "cardNumber": "H9",
+                "category": "POKEMON_CARDS",
+                "createdAt": 1796936601,
+                "enteredExtendedBidding": false,
+                "expiresAt": "2026-12-18 01:02:00+00:00",
+                "expiresAtEpoch": 1797555720,
+                "grade": "8",
+                "gradeKey": "PSA-8",
+                "gradingCompany": "PSA",
+                "hasAuctionEnded": false,
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "1eff7fb8-197f-403f-82f9-94ee8fe4b346",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://onlyalt-images.s3.us-east-2.amazonaws.com/image/public/5f6b8ab9-00b9-47d6-a4c2-980da477a37d_1795635000344_1795652207816_front.png"
+                  },
+                  {
+                    "position": "BACK",
+                    "url": "https://onlyalt-images.s3.us-east-2.amazonaws.com/image/public/5f6b8ab9-00b9-47d6-a4c2-980da477a37d_1795635000344_1795652207816_back.png"
+                  }
+                ],
+                "isFlashCard": true,
+                "isRookieYearCard": false,
+                "itemId": "fd05868a-caec-4bf9-82db-cad534f78c3b",
+                "itemName": "2003 Pokemon Aquapolis Holo Espeon #H9 PSA 8",
+                "latestExternalTransaction": {
+                  "platform": "eBay",
+                  "price": 1569.01
+                },
+                "listingCount": 1,
+                "listingId": "1eff7fb8-197f-403f-82f9-94ee8fe4b346",
+                "listingType": "AUCTION",
+                "listingViewCount": 0,
+                "name": "2003 Pokemon Aquapolis Holo Espeon #H9",
+                "objectID": "1eff7fb8-197f-403f-82f9-94ee8fe4b346",
+                "orderForListingTypeAndState": 1,
+                "pop": 339,
+                "price": 237.0,
+                "priceAltValueDifference": -1587.01,
+                "priceCents": 23700,
+                "priceWithBpAltValuePercent": 16,
+                "seller": "Koko_for__",
+                "sellerAvatarUrl": "https://onlyalt-images.s3.amazonaws.com/image/users/2d2efbd8-31b8-4e26-b635-e2223be4f6d6/uploaded_1792015386_2d2efbd8-31b8-4e26-b635-e2223be4f6d6_profile_img.jpg",
+                "showResult": true,
+                "startsAt": "2026-12-04 14:00:00+00:00",
+                "startsAtEpoch": 1796392800,
+                "subject": "Espeon",
+                "timeStampForSorting": 1796936601,
+                "updatedAt": 1796936601,
+                "updatedUsername": true,
+                "valueScore": 1824.0145062743823,
+                "variety": "Holo",
+                "watchCount": 48,
+                "year": 2003,
+                "yearStr": "2003"
+              },
+              "highlight": {
+                "variety": {
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "<mark>Holo</mark>"
+                }
+              },
+              "highlights": [
+                {
+                  "field": "variety",
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "<mark>Holo</mark>"
+                }
+              ],
+              "text_match": 578730123373578329,
+              "text_match_info": {
+                "best_field_score": "1108091342849",
+                "best_field_weight": 11,
+                "fields_matched": 1,
+                "num_tokens_dropped": 0,
+                "score": "578730123373578329",
+                "tokens_matched": 1,
+                "typo_prefix_score": 0
+              }
+            },
+            {
+              "document": {
+                "altValue": 11258.65,
+                "altValueCents": 1125865,
+                "altValueConfidenceMetric": 80.0,
+                "altValueLowerBound": 9407.15,
+                "altValueUpperBound": 13474.55,
+                "assetId": "8230c24c-4084-4048-ae25-febbfcffab64",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Pokemon Ex Dragon Frontiers",
+                "cardNumber": "101",
+                "category": "POKEMON_CARDS",
+                "createdAt": 1796932022,
+                "expiresAt": "2026-12-17 18:05:52+00:00",
+                "expiresAtEpoch": 1797530752,
+                "grade": "8",
+                "gradeKey": "PSA-8",
+                "gradingCompany": "PSA",
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "live_6defaaac-36ab-44b0-bec3-f45e60930f2d",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/227656130446_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "listingId": "6defaaac-36ab-44b0-bec3-f45e60930f2d",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "227656130446",
+                "name": "2006 Pokemon Ex Dragon Frontiers Holo Mew Gold Star #101",
+                "objectID": "live_6defaaac-36ab-44b0-bec3-f45e60930f2d",
+                "orderForListingTypeAndState": 3,
+                "pop": 533,
+                "price": 4000.0,
+                "priceAltValueDifference": -7258.65,
+                "priceCents": 400000,
+                "rawName": "The Pok\u00e9mon Company Mew Gold Star Holo EX Dragon Frontiers 101/101 PSA 8",
+                "showResult": true,
+                "subject": "Mew Gold Star",
+                "timeStampForSorting": 1796932022,
+                "updatedAt": 1796932022,
+                "url": "https://www.ebay.com/itm/227656130446",
+                "valueScore": 0.0,
+                "variety": "Holo",
+                "watchCount": 0,
+                "year": 2006,
+                "yearStr": "2006"
+              },
+              "highlight": {
+                "rawName": {
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "The Pok\u00e9mon Company Mew Gold Star <mark>Holo</mark> EX Dragon Frontiers 101/101 PSA 8"
+                },
+                "variety": {
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "<mark>Holo</mark>"
+                }
+              },
+              "highlights": [
+                {
+                  "field": "variety",
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "<mark>Holo</mark>"
+                },
+                {
+                  "field": "rawName",
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "The Pok\u00e9mon Company Mew Gold Star <mark>Holo</mark> EX Dragon Frontiers 101/101 PSA 8"
+                }
+              ],
+              "text_match": 578730123373578330,
+              "text_match_info": {
+                "best_field_score": "1108091342849",
+                "best_field_weight": 11,
+                "fields_matched": 2,
+                "num_tokens_dropped": 0,
+                "score": "578730123373578330",
+                "tokens_matched": 1,
+                "typo_prefix_score": 0
+              }
+            },
             {
               "document": {
                 "altValue": 1866.34,
@@ -1836,7 +2030,7 @@
                 "subject": "Celebi Ex",
                 "timeStampForSorting": 1796931979,
                 "updatedAt": 1796931979,
-                "valueScore": 9.573707287720959,
+                "valueScore": 9.407040621054293,
                 "variety": "Holo",
                 "watchCount": 15,
                 "year": 2005,
@@ -1866,6 +2060,525 @@
                 "fields_matched": 1,
                 "num_tokens_dropped": 0,
                 "score": "578730123373578329",
+                "tokens_matched": 1,
+                "typo_prefix_score": 0
+              }
+            },
+            {
+              "document": {
+                "altValue": 416.04,
+                "altValueCents": 41604,
+                "altValueConfidenceMetric": 80.0,
+                "altValueLowerBound": 357.0,
+                "altValueUpperBound": 484.85,
+                "assetId": "51555cc5-c8bb-4c31-9b1c-42662e7346b5",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Pokemon Legendary Collection",
+                "cardNumber": "27",
+                "category": "POKEMON_CARDS",
+                "createdAt": 1796931978,
+                "expiresAt": "2026-12-15 17:49:07+00:00",
+                "expiresAtEpoch": 1797356947,
+                "grade": "8",
+                "gradeKey": "PSA-8",
+                "gradingCompany": "PSA",
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "live_541c9ccf-615e-4728-b346-deb75e6e3f6c",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/227656111254_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "listingId": "541c9ccf-615e-4728-b346-deb75e6e3f6c",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "227656111254",
+                "name": "2002 Pokemon Legendary Collection Reverse Foil Kabutops #27",
+                "objectID": "live_541c9ccf-615e-4728-b346-deb75e6e3f6c",
+                "orderForListingTypeAndState": 3,
+                "pop": 265,
+                "price": 171.47,
+                "priceAltValueDifference": -244.57,
+                "priceCents": 17147,
+                "rawName": "2002 Pokemon Legendary Collection Kabutops #27 Reverse Holo PSA 8",
+                "showResult": true,
+                "subject": "Kabutops",
+                "timeStampForSorting": 1796931978,
+                "updatedAt": 1796931978,
+                "url": "https://www.ebay.com/itm/227656111254",
+                "valueScore": 0.0,
+                "variety": "Reverse Foil",
+                "watchCount": 0,
+                "year": 2002,
+                "yearStr": "2002"
+              },
+              "highlight": {
+                "rawName": {
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "2002 Pokemon Legendary Collection Kabutops #27 Reverse <mark>Holo</mark> PSA 8"
+                }
+              },
+              "highlights": [
+                {
+                  "field": "rawName",
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "2002 Pokemon Legendary Collection Kabutops #27 Reverse <mark>Holo</mark> PSA 8"
+                }
+              ],
+              "text_match": 578730123365189673,
+              "text_match_info": {
+                "best_field_score": "1108091338753",
+                "best_field_weight": 5,
+                "fields_matched": 1,
+                "num_tokens_dropped": 0,
+                "score": "578730123365189673",
+                "tokens_matched": 1,
+                "typo_prefix_score": 0
+              }
+            },
+            {
+              "document": {
+                "altValue": 52.83,
+                "altValueCents": 5283,
+                "altValueConfidenceMetric": 50.0,
+                "altValueLowerBound": 40.88,
+                "altValueUpperBound": 68.26,
+                "assetId": "90b9e48e-cfcc-46de-8e5b-e9fd50ed5d54",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Pokemon Neo 2 Crossing the Ruins Japanese",
+                "cardNumber": "237",
+                "category": "POKEMON_CARDS",
+                "createdAt": 1796931918,
+                "expiresAt": "2026-12-17 17:24:37+00:00",
+                "expiresAtEpoch": 1797528277,
+                "grade": "8",
+                "gradeKey": "PSA-8",
+                "gradingCompany": "PSA",
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "live_fb356f6b-1e53-43d7-977b-6fcf463b5ec9",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/920240634228_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "listingId": "fb356f6b-1e53-43d7-977b-6fcf463b5ec9",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "920240634228",
+                "name": "2000 Pokemon Neo 2 Crossing the Ruins Japanese Holo Hitmontop #237",
+                "objectID": "live_fb356f6b-1e53-43d7-977b-6fcf463b5ec9",
+                "orderForListingTypeAndState": 3,
+                "pop": 269,
+                "price": 30.0,
+                "priceAltValueDifference": -22.83,
+                "priceCents": 3000,
+                "rawName": "The Pok\u00e9mon Company 2000 Hitmontop #237 Crossing the Ruins Holo JP PSA 8",
+                "showResult": true,
+                "subject": "Hitmontop",
+                "timeStampForSorting": 1796931918,
+                "updatedAt": 1796931918,
+                "url": "https://www.ebay.com/itm/920240634228",
+                "valueScore": 0.0,
+                "variety": "Holo",
+                "watchCount": 0,
+                "year": 2000,
+                "yearStr": "2000"
+              },
+              "highlight": {
+                "rawName": {
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "The Pok\u00e9mon Company 2000 Hitmontop #237 Crossing the Ruins <mark>Holo</mark> JP PSA 8"
+                },
+                "variety": {
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "<mark>Holo</mark>"
+                }
+              },
+              "highlights": [
+                {
+                  "field": "variety",
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "<mark>Holo</mark>"
+                },
+                {
+                  "field": "rawName",
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "The Pok\u00e9mon Company 2000 Hitmontop #237 Crossing the Ruins <mark>Holo</mark> JP PSA 8"
+                }
+              ],
+              "text_match": 578730123373578330,
+              "text_match_info": {
+                "best_field_score": "1108091342849",
+                "best_field_weight": 11,
+                "fields_matched": 2,
+                "num_tokens_dropped": 0,
+                "score": "578730123373578330",
+                "tokens_matched": 1,
+                "typo_prefix_score": 0
+              }
+            },
+            {
+              "document": {
+                "altValue": 143.46,
+                "altValueCents": 14346,
+                "altValueConfidenceMetric": 50.0,
+                "altValueLowerBound": 110.46,
+                "altValueUpperBound": 186.34,
+                "assetId": "e3c98fe9-afd5-412e-92d9-067a222de49a",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Pokemon Expedition Japanese",
+                "cardNumber": "111",
+                "category": "POKEMON_CARDS",
+                "createdAt": 1796931877,
+                "expiresAt": "2026-12-20 18:52:00+00:00",
+                "expiresAtEpoch": 1797792720,
+                "grade": "8",
+                "gradeKey": "PSA-8",
+                "gradingCompany": "PSA",
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "live_05a93e05-8c32-424b-92b1-e80c6cbc110f",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/137993329638_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "listingId": "05a93e05-8c32-424b-92b1-e80c6cbc110f",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "137993329638",
+                "name": "2001 Pokemon Expedition Japanese 1st Edition Holo Kingler #111",
+                "objectID": "live_05a93e05-8c32-424b-92b1-e80c6cbc110f",
+                "orderForListingTypeAndState": 3,
+                "pop": 58,
+                "price": 1.09,
+                "priceAltValueDifference": -142.37,
+                "priceCents": 109,
+                "rawName": "KINGLER-HOLO EXPEDITION-1ST EDITION POKEMON JAPANESE EXPEDITION 2001 111 PSA 8",
+                "showResult": true,
+                "subject": "Kingler",
+                "timeStampForSorting": 1796931877,
+                "updatedAt": 1796931877,
+                "url": "https://www.ebay.com/itm/137993329638",
+                "valueScore": 0.0,
+                "variety": "1st Edition Holo",
+                "watchCount": 0,
+                "year": 2001,
+                "yearStr": "2001"
+              },
+              "highlight": {
+                "rawName": {
+                  "matched_tokens": [
+                    "HOLO"
+                  ],
+                  "snippet": "KINGLER-<mark>HOLO</mark> EXPEDITION-1ST EDITION POKEMON JAPANESE EXPEDITION 2001 111 PSA 8"
+                },
+                "variety": {
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "1st Edition <mark>Holo</mark>"
+                }
+              },
+              "highlights": [
+                {
+                  "field": "variety",
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "1st Edition <mark>Holo</mark>"
+                },
+                {
+                  "field": "rawName",
+                  "matched_tokens": [
+                    "HOLO"
+                  ],
+                  "snippet": "KINGLER-<mark>HOLO</mark> EXPEDITION-1ST EDITION POKEMON JAPANESE EXPEDITION 2001 111 PSA 8"
+                }
+              ],
+              "text_match": 578730123365189722,
+              "text_match_info": {
+                "best_field_score": "1108091338753",
+                "best_field_weight": 11,
+                "fields_matched": 2,
+                "num_tokens_dropped": 0,
+                "score": "578730123365189722",
+                "tokens_matched": 1,
+                "typo_prefix_score": 0
+              }
+            },
+            {
+              "document": {
+                "altValue": 108.63,
+                "altValueCents": 10863,
+                "altValueConfidenceMetric": 30.0,
+                "altValueLowerBound": 77.56,
+                "altValueUpperBound": 152.15,
+                "assetId": "4796dd3a-e845-4a09-bb5f-020b65f052e6",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Base Expansion Pack",
+                "cardNumber": "124",
+                "category": "POKEMON_CARDS",
+                "createdAt": 1796931877,
+                "expiresAt": "2026-12-20 18:51:00+00:00",
+                "expiresAtEpoch": 1797792660,
+                "grade": "8",
+                "gradeKey": "PSA-8",
+                "gradingCompany": "PSA",
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "live_383eaf25-006c-44d5-8e08-f9de6b2666e3",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/137993329634_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "listingId": "383eaf25-006c-44d5-8e08-f9de6b2666e3",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "137993329634",
+                "name": "2001 Base Expansion Pack Japanese Holo 1st Edition Fearow #124",
+                "objectID": "live_383eaf25-006c-44d5-8e08-f9de6b2666e3",
+                "orderForListingTypeAndState": 3,
+                "pop": 83,
+                "price": 1.09,
+                "priceAltValueDifference": -107.54,
+                "priceCents": 109,
+                "rawName": "FEAROW-HOLO EXPEDITION-1ST EDITION POKEMON JAPANESE EXPEDITION 2001 124 PSA 8",
+                "showResult": true,
+                "subject": "Fearow",
+                "timeStampForSorting": 1796931877,
+                "updatedAt": 1796931877,
+                "url": "https://www.ebay.com/itm/137993329634",
+                "valueScore": 0.0,
+                "variety": "Japanese Holo 1st Edition",
+                "watchCount": 0,
+                "year": 2001,
+                "yearStr": "2001"
+              },
+              "highlight": {
+                "rawName": {
+                  "matched_tokens": [
+                    "HOLO"
+                  ],
+                  "snippet": "FEAROW-<mark>HOLO</mark> EXPEDITION-1ST EDITION POKEMON JAPANESE EXPEDITION 2001 124 PSA 8"
+                },
+                "variety": {
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "Japanese <mark>Holo</mark> 1st Edition"
+                }
+              },
+              "highlights": [
+                {
+                  "field": "variety",
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "Japanese <mark>Holo</mark> 1st Edition"
+                },
+                {
+                  "field": "rawName",
+                  "matched_tokens": [
+                    "HOLO"
+                  ],
+                  "snippet": "FEAROW-<mark>HOLO</mark> EXPEDITION-1ST EDITION POKEMON JAPANESE EXPEDITION 2001 124 PSA 8"
+                }
+              ],
+              "text_match": 578730123365189722,
+              "text_match_info": {
+                "best_field_score": "1108091338753",
+                "best_field_weight": 11,
+                "fields_matched": 2,
+                "num_tokens_dropped": 0,
+                "score": "578730123365189722",
+                "tokens_matched": 1,
+                "typo_prefix_score": 0
+              }
+            },
+            {
+              "document": {
+                "altValueConfidenceMetric": 0.0,
+                "altValueLowerBound": null,
+                "altValueUpperBound": null,
+                "assetId": "bb6090da-2bbb-4d49-a0f8-aee462d67b69",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Pokemon Skyridge",
+                "cardNumber": "22",
+                "category": "POKEMON_CARDS",
+                "createdAt": 1796931877,
+                "expiresAt": "2026-12-20 17:50:00+00:00",
+                "expiresAtEpoch": 1797789000,
+                "grade": "8",
+                "gradeKey": "PSA-8",
+                "gradingCompany": "PSA",
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "live_43a2ebae-5eb9-4963-bb9a-b6de0d410ec0",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/137991335085_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "listingId": "43a2ebae-5eb9-4963-bb9a-b6de0d410ec0",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "137991335085",
+                "name": "2003 Pokemon Skyridge German Nidoqueen-Reverse Foil #22",
+                "objectID": "live_43a2ebae-5eb9-4963-bb9a-b6de0d410ec0",
+                "orderForListingTypeAndState": 3,
+                "pop": 19,
+                "price": 1.09,
+                "priceAltValueDifference": 0.0,
+                "priceCents": 109,
+                "rawName": "NIDOQUEEN POKEMON SKYRIDGE REVERSE HOLO #22 2003 PSA 8",
+                "showResult": true,
+                "subject": "Nidoqueen-Reverse Foil",
+                "timeStampForSorting": 1796931877,
+                "updatedAt": 1796931877,
+                "url": "https://www.ebay.com/itm/137991335085",
+                "variety": "German",
+                "watchCount": 0,
+                "year": 2003,
+                "yearStr": "2003"
+              },
+              "highlight": {
+                "rawName": {
+                  "matched_tokens": [
+                    "HOLO"
+                  ],
+                  "snippet": "NIDOQUEEN POKEMON SKYRIDGE REVERSE <mark>HOLO</mark> #22 2003 PSA 8"
+                }
+              },
+              "highlights": [
+                {
+                  "field": "rawName",
+                  "matched_tokens": [
+                    "HOLO"
+                  ],
+                  "snippet": "NIDOQUEEN POKEMON SKYRIDGE REVERSE <mark>HOLO</mark> #22 2003 PSA 8"
+                }
+              ],
+              "text_match": 578730123365189673,
+              "text_match_info": {
+                "best_field_score": "1108091338753",
+                "best_field_weight": 5,
+                "fields_matched": 1,
+                "num_tokens_dropped": 0,
+                "score": "578730123365189673",
+                "tokens_matched": 1,
+                "typo_prefix_score": 0
+              }
+            },
+            {
+              "document": {
+                "altValueConfidenceMetric": 0.0,
+                "altValueLowerBound": null,
+                "altValueUpperBound": null,
+                "assetId": "1e9a272e-45f3-4ed3-9521-23396ccf0a4f",
+                "auctionCycleId": -1,
+                "auctionHouse": "eBay",
+                "autograph": null,
+                "bidCount": 0,
+                "brand": "Pokemon Skyridge",
+                "cardNumber": "30",
+                "category": "POKEMON_CARDS",
+                "createdAt": 1796931877,
+                "expiresAt": "2026-12-20 18:04:00+00:00",
+                "expiresAtEpoch": 1797789840,
+                "grade": "8",
+                "gradeKey": "PSA-8",
+                "gradingCompany": "PSA",
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "live_77a47881-b66e-4d3e-b90b-0d7f3cc63c5b",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://alt-images.b-cdn.net/external/ebay/live/137991335346_0.jpg?height=auto&width=auto&quality=50"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "listingId": "77a47881-b66e-4d3e-b90b-0d7f3cc63c5b",
+                "listingType": "EXTERNAL_AUCTION",
+                "lotId": "137991335346",
+                "name": "2003 Pokemon Skyridge German Starmie Reverse Foil #30",
+                "objectID": "live_77a47881-b66e-4d3e-b90b-0d7f3cc63c5b",
+                "orderForListingTypeAndState": 3,
+                "pop": 1,
+                "price": 1.09,
+                "priceAltValueDifference": 0.0,
+                "priceCents": 109,
+                "rawName": "STARMIE POKEMON SKYRIDGE REVERSE HOLO #30 2003 PSA 8",
+                "showResult": true,
+                "subject": "Starmie Reverse Foil",
+                "timeStampForSorting": 1796931877,
+                "updatedAt": 1796931877,
+                "url": "https://www.ebay.com/itm/137991335346",
+                "variety": "German",
+                "watchCount": 0,
+                "year": 2003,
+                "yearStr": "2003"
+              },
+              "highlight": {
+                "rawName": {
+                  "matched_tokens": [
+                    "HOLO"
+                  ],
+                  "snippet": "STARMIE POKEMON SKYRIDGE REVERSE <mark>HOLO</mark> #30 2003 PSA 8"
+                }
+              },
+              "highlights": [
+                {
+                  "field": "rawName",
+                  "matched_tokens": [
+                    "HOLO"
+                  ],
+                  "snippet": "STARMIE POKEMON SKYRIDGE REVERSE <mark>HOLO</mark> #30 2003 PSA 8"
+                }
+              ],
+              "text_match": 578730123365189673,
+              "text_match_info": {
+                "best_field_score": "1108091338753",
+                "best_field_weight": 5,
+                "fields_matched": 1,
+                "num_tokens_dropped": 0,
+                "score": "578730123365189673",
                 "tokens_matched": 1,
                 "typo_prefix_score": 0
               }
@@ -5684,725 +6397,9 @@
                 "tokens_matched": 1,
                 "typo_prefix_score": 0
               }
-            },
-            {
-              "document": {
-                "altValue": 379.96,
-                "altValueCents": 37996,
-                "altValueConfidenceMetric": 30.0,
-                "altValueLowerBound": 269.98,
-                "altValueUpperBound": 534.75,
-                "assetId": "081a3bc5-bbb7-44fc-9c63-c76a75666514",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "brand": "Pokemon Advanced Promo Japanese",
-                "cardNumber": "011ADVP",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796928833,
-                "expiresAt": null,
-                "expiresAtEpoch": 999999999999,
-                "grade": "8",
-                "gradeKey": "PSA-8",
-                "gradingCompany": "PSA",
-                "greatPrice": false,
-                "greatValue": null,
-                "hasBestPrices": false,
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_aaed8a49-a07f-46e6-b8ce-3c236e66f089",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/307314235487_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "aaed8a49-a07f-46e6-b8ce-3c236e66f089",
-                "listingType": "EXTERNAL_FIXED_PRICE",
-                "lotId": "307314235487",
-                "name": "2003 Pokemon Advanced Promo Japanese Corocoro Comic Kyogre Ex #011ADVP",
-                "objectID": "live_aaed8a49-a07f-46e6-b8ce-3c236e66f089",
-                "orderForListingTypeAndState": 3,
-                "pop": 31,
-                "price": 1499.0,
-                "priceAltValueDifference": 1119.04,
-                "priceCents": 149900,
-                "rawName": "2003 POKEMON JAPANESE ADV-P PROMO COROCORO COMIC #011 KYOGRE EX-HOLO PSA 8",
-                "showResult": true,
-                "subject": "Kyogre Ex",
-                "timeStampForSorting": 1796928833,
-                "updatedAt": 1796928749,
-                "url": "https://www.ebay.com/itm/307314235487",
-                "valueScore": -1.891963387803439,
-                "variety": "Corocoro Comic",
-                "watchCount": 0,
-                "year": 2003,
-                "yearStr": "2003"
-              },
-              "highlight": {
-                "rawName": {
-                  "matched_tokens": [
-                    "HOLO"
-                  ],
-                  "snippet": "2003 POKEMON JAPANESE ADV-P PROMO COROCORO COMIC #011 KYOGRE EX-<mark>HOLO</mark> PSA 8"
-                }
-              },
-              "highlights": [
-                {
-                  "field": "rawName",
-                  "matched_tokens": [
-                    "HOLO"
-                  ],
-                  "snippet": "2003 POKEMON JAPANESE ADV-P PROMO COROCORO COMIC #011 KYOGRE EX-<mark>HOLO</mark> PSA 8"
-                }
-              ],
-              "text_match": 578730123365189673,
-              "text_match_info": {
-                "best_field_score": "1108091338753",
-                "best_field_weight": 5,
-                "fields_matched": 1,
-                "num_tokens_dropped": 0,
-                "score": "578730123365189673",
-                "tokens_matched": 1,
-                "typo_prefix_score": 0
-              }
-            },
-            {
-              "document": {
-                "altValue": 128.98,
-                "altValueCents": 12898,
-                "altValueConfidenceMetric": 30.0,
-                "altValueLowerBound": 90.94,
-                "altValueUpperBound": 182.93,
-                "assetId": "9a61dfbc-ce54-41b7-a5db-a423e5ae8aae",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "brand": "Pokemon Ex Legend Maker",
-                "cardNumber": "34",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796928829,
-                "expiresAt": null,
-                "expiresAtEpoch": 999999999999,
-                "grade": "8",
-                "gradeKey": "PSA-8",
-                "gradingCompany": "PSA",
-                "greatPrice": false,
-                "greatValue": null,
-                "hasBestPrices": false,
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_dde47d15-494c-4d7d-ba7d-c2e563b15729",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/267842723690_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "dde47d15-494c-4d7d-ba7d-c2e563b15729",
-                "listingType": "EXTERNAL_FIXED_PRICE",
-                "lotId": "267842723690",
-                "name": "2006 Pokemon Ex Legend Maker Reverse Holo Graveler #34",
-                "objectID": "live_dde47d15-494c-4d7d-ba7d-c2e563b15729",
-                "orderForListingTypeAndState": 3,
-                "pop": 42,
-                "price": 1044.44,
-                "priceAltValueDifference": 915.46,
-                "priceCents": 104444,
-                "rawName": "POKEMON CARD GRAVELER REVERSE HOLO FOIL 34 EX LEGEND MAKER #34 GRADED PSA 8",
-                "showResult": true,
-                "subject": "Graveler",
-                "timeStampForSorting": 1796928829,
-                "updatedAt": 1796928748,
-                "url": "https://www.ebay.com/itm/267842723690",
-                "valueScore": -2.2220459523193665,
-                "variety": "Reverse Holo",
-                "watchCount": 0,
-                "year": 2006,
-                "yearStr": "2006"
-              },
-              "highlight": {
-                "rawName": {
-                  "matched_tokens": [
-                    "HOLO"
-                  ],
-                  "snippet": "POKEMON CARD GRAVELER REVERSE <mark>HOLO</mark> FOIL 34 EX LEGEND MAKER #34 GRADED PSA 8"
-                },
-                "variety": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "Reverse <mark>Holo</mark>"
-                }
-              },
-              "highlights": [
-                {
-                  "field": "variety",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "Reverse <mark>Holo</mark>"
-                },
-                {
-                  "field": "rawName",
-                  "matched_tokens": [
-                    "HOLO"
-                  ],
-                  "snippet": "POKEMON CARD GRAVELER REVERSE <mark>HOLO</mark> FOIL 34 EX LEGEND MAKER #34 GRADED PSA 8"
-                }
-              ],
-              "text_match": 578730123365189722,
-              "text_match_info": {
-                "best_field_score": "1108091338753",
-                "best_field_weight": 11,
-                "fields_matched": 2,
-                "num_tokens_dropped": 0,
-                "score": "578730123365189722",
-                "tokens_matched": 1,
-                "typo_prefix_score": 0
-              }
-            },
-            {
-              "document": {
-                "altValue": 4446.58,
-                "altValueCents": 444658,
-                "altValueConfidenceMetric": 90.0,
-                "altValueLowerBound": 3878.52,
-                "altValueUpperBound": 5097.84,
-                "assetId": "ddcfe9d4-b19e-49af-8045-21c7e15e3da2",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "brand": "Pokemon Neo Genesis",
-                "cardNumber": "9",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796928829,
-                "expiresAt": null,
-                "expiresAtEpoch": 999999999999,
-                "grade": "8",
-                "gradeKey": "PSA-8",
-                "gradingCompany": "PSA",
-                "greatPrice": false,
-                "greatValue": null,
-                "hasBestPrices": false,
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_99144282-f479-4ef3-9569-7fe522ba9d09",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/267864764891_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "99144282-f479-4ef3-9569-7fe522ba9d09",
-                "listingType": "EXTERNAL_FIXED_PRICE",
-                "lotId": "267864764891",
-                "name": "2000 Pokemon Neo Genesis 1st Edition Holo Lugia #9",
-                "objectID": "live_99144282-f479-4ef3-9569-7fe522ba9d09",
-                "orderForListingTypeAndState": 3,
-                "pop": 1876,
-                "price": 9000.0,
-                "priceAltValueDifference": 4553.42,
-                "priceCents": 900000,
-                "rawName": "Pokemon Lugia Holo Neo Genesis 1st Edition 9/111 PSA 8",
-                "showResult": true,
-                "subject": "Lugia",
-                "timeStampForSorting": 1796928829,
-                "updatedAt": 1796928748,
-                "url": "https://www.ebay.com/itm/267864764891",
-                "valueScore": -2.9699199981969384,
-                "variety": "1st Edition Holo",
-                "watchCount": 0,
-                "year": 2000,
-                "yearStr": "2000"
-              },
-              "highlight": {
-                "rawName": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "Pokemon Lugia <mark>Holo</mark> Neo Genesis 1st Edition 9/111 PSA 8"
-                },
-                "variety": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "1st Edition <mark>Holo</mark>"
-                }
-              },
-              "highlights": [
-                {
-                  "field": "variety",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "1st Edition <mark>Holo</mark>"
-                },
-                {
-                  "field": "rawName",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "Pokemon Lugia <mark>Holo</mark> Neo Genesis 1st Edition 9/111 PSA 8"
-                }
-              ],
-              "text_match": 578730123365189722,
-              "text_match_info": {
-                "best_field_score": "1108091338753",
-                "best_field_weight": 11,
-                "fields_matched": 2,
-                "num_tokens_dropped": 0,
-                "score": "578730123365189722",
-                "tokens_matched": 1,
-                "typo_prefix_score": 0
-              }
-            },
-            {
-              "document": {
-                "altValue": 570.69,
-                "altValueCents": 57069,
-                "altValueConfidenceMetric": 80.0,
-                "altValueLowerBound": 487.06,
-                "altValueUpperBound": 668.68,
-                "assetId": "ece3b2d8-9b10-4c2a-9dda-6e13ba15f608",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "brand": "Pokemon Gym Challenge",
-                "cardNumber": "13",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796928829,
-                "expiresAt": null,
-                "expiresAtEpoch": 999999999999,
-                "grade": "8",
-                "gradeKey": "PSA-8",
-                "gradingCompany": "PSA",
-                "greatPrice": false,
-                "greatValue": null,
-                "hasBestPrices": false,
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_2b56c412-0a11-4c11-b346-8b4416d2be41",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/287762103611_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "2b56c412-0a11-4c11-b346-8b4416d2be41",
-                "listingType": "EXTERNAL_FIXED_PRICE",
-                "lotId": "287762103611",
-                "name": "2000 Pokemon Gym Challenge 1st Edition Holo Misty's Gyarados #13",
-                "objectID": "live_2b56c412-0a11-4c11-b346-8b4416d2be41",
-                "orderForListingTypeAndState": 3,
-                "pop": 659,
-                "price": 839.48,
-                "priceAltValueDifference": 268.79,
-                "priceCents": 83948,
-                "rawName": "PSA 8 Misty's Gyarados 1st Edition - 13/132 - Gym Challenge - Pokemon",
-                "showResult": true,
-                "subject": "Misty's Gyarados",
-                "timeStampForSorting": 1796928829,
-                "updatedAt": 1796928749,
-                "url": "https://www.ebay.com/itm/287762103611",
-                "valueScore": -1.3895356558760306,
-                "variety": "1st Edition Holo",
-                "watchCount": 0,
-                "year": 2000,
-                "yearStr": "2000"
-              },
-              "highlight": {
-                "variety": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "1st Edition <mark>Holo</mark>"
-                }
-              },
-              "highlights": [
-                {
-                  "field": "variety",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "1st Edition <mark>Holo</mark>"
-                }
-              ],
-              "text_match": 578730123365189721,
-              "text_match_info": {
-                "best_field_score": "1108091338753",
-                "best_field_weight": 11,
-                "fields_matched": 1,
-                "num_tokens_dropped": 0,
-                "score": "578730123365189721",
-                "tokens_matched": 1,
-                "typo_prefix_score": 0
-              }
-            },
-            {
-              "document": {
-                "altValue": 113.09,
-                "altValueCents": 11309,
-                "altValueConfidenceMetric": 70.0,
-                "altValueLowerBound": 93.85,
-                "altValueUpperBound": 136.28,
-                "assetId": "3c5bf686-bb97-451e-997f-e78ccd462a83",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "brand": "Pokemon Black Star Promo",
-                "cardNumber": "11",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796928829,
-                "expiresAt": null,
-                "expiresAtEpoch": 999999999999,
-                "grade": "8",
-                "gradeKey": "PSA-8",
-                "gradingCompany": "PSA",
-                "greatPrice": false,
-                "greatValue": null,
-                "hasBestPrices": false,
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_94b62bf7-08d2-4cff-8ff9-ba6ecb0ed8a1",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/287773355232_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "94b62bf7-08d2-4cff-8ff9-ba6ecb0ed8a1",
-                "listingType": "EXTERNAL_FIXED_PRICE",
-                "lotId": "287773355232",
-                "name": "2000 Pokemon Black Star Promo Pokemon League Eevee #11",
-                "objectID": "live_94b62bf7-08d2-4cff-8ff9-ba6ecb0ed8a1",
-                "orderForListingTypeAndState": 3,
-                "pop": 4142,
-                "price": 275.0,
-                "priceAltValueDifference": 161.91,
-                "priceCents": 27500,
-                "rawName": "PSA 8 2000 POKEMON EEVEE #11 PROMO HOLO WOTC 11/53 LEAGUE BLACK STAR \ud83d\udd25\ud83d\udc8e",
-                "showResult": true,
-                "subject": "Eevee",
-                "timeStampForSorting": 1796928829,
-                "updatedAt": 1796928749,
-                "url": "https://www.ebay.com/itm/287773355232",
-                "valueScore": -2.6205301497584355,
-                "variety": "Pokemon League",
-                "watchCount": 0,
-                "year": 2000,
-                "yearStr": "2000"
-              },
-              "highlight": {
-                "rawName": {
-                  "matched_tokens": [
-                    "HOLO"
-                  ],
-                  "snippet": "PSA 8 2000 POKEMON EEVEE #11 PROMO <mark>HOLO</mark> WOTC 11/53 LEAGUE BLACK STAR \ud83d\udd25\ud83d\udc8e"
-                }
-              },
-              "highlights": [
-                {
-                  "field": "rawName",
-                  "matched_tokens": [
-                    "HOLO"
-                  ],
-                  "snippet": "PSA 8 2000 POKEMON EEVEE #11 PROMO <mark>HOLO</mark> WOTC 11/53 LEAGUE BLACK STAR \ud83d\udd25\ud83d\udc8e"
-                }
-              ],
-              "text_match": 578730123365189673,
-              "text_match_info": {
-                "best_field_score": "1108091338753",
-                "best_field_weight": 5,
-                "fields_matched": 1,
-                "num_tokens_dropped": 0,
-                "score": "578730123365189673",
-                "tokens_matched": 1,
-                "typo_prefix_score": 0
-              }
-            },
-            {
-              "document": {
-                "altValue": 174.4,
-                "altValueCents": 17440,
-                "altValueConfidenceMetric": 30.0,
-                "altValueLowerBound": 119.39,
-                "altValueUpperBound": 254.76,
-                "assetId": "95b5f12e-1df8-458a-9662-13f92c9e74c8",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "brand": "Pokemon Expedition",
-                "cardNumber": "93",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796928829,
-                "expiresAt": null,
-                "expiresAtEpoch": 999999999999,
-                "grade": "8",
-                "gradeKey": "PSA-8",
-                "gradingCompany": "PSA",
-                "greatPrice": false,
-                "greatValue": null,
-                "hasBestPrices": false,
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_52eb923f-b51a-46df-94ec-564db668e1b7",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/287710398220_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "52eb923f-b51a-46df-94ec-564db668e1b7",
-                "listingType": "EXTERNAL_FIXED_PRICE",
-                "lotId": "287710398220",
-                "name": "2002 Pokemon Expedition Reverse Foil Abra #93",
-                "objectID": "live_52eb923f-b51a-46df-94ec-564db668e1b7",
-                "orderForListingTypeAndState": 3,
-                "pop": 67,
-                "price": 650.0,
-                "priceAltValueDifference": 475.6,
-                "priceCents": 65000,
-                "rawName": "2002 Pok\u00e9mon Expedition - Abra Reverse Holo PSA 8 - 93/165",
-                "showResult": true,
-                "subject": "Abra",
-                "timeStampForSorting": 1796928829,
-                "updatedAt": 1796928749,
-                "url": "https://www.ebay.com/itm/287710398220",
-                "valueScore": -1.6668868084614492,
-                "variety": "Reverse Foil",
-                "watchCount": 0,
-                "year": 2002,
-                "yearStr": "2002"
-              },
-              "highlight": {
-                "rawName": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "2002 Pok\u00e9mon Expedition - Abra Reverse <mark>Holo</mark> PSA 8 - 93/165"
-                }
-              },
-              "highlights": [
-                {
-                  "field": "rawName",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "2002 Pok\u00e9mon Expedition - Abra Reverse <mark>Holo</mark> PSA 8 - 93/165"
-                }
-              ],
-              "text_match": 578730123365189673,
-              "text_match_info": {
-                "best_field_score": "1108091338753",
-                "best_field_weight": 5,
-                "fields_matched": 1,
-                "num_tokens_dropped": 0,
-                "score": "578730123365189673",
-                "tokens_matched": 1,
-                "typo_prefix_score": 0
-              }
-            },
-            {
-              "document": {
-                "altValue": 164.64,
-                "altValueCents": 16464,
-                "altValueConfidenceMetric": 80.0,
-                "altValueLowerBound": 140.59,
-                "altValueUpperBound": 192.79,
-                "assetId": "722ea326-00a0-47e8-a2b2-714797c65307",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "brand": "Pokemon Neo Destiny",
-                "cardNumber": "10",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796928825,
-                "expiresAt": null,
-                "expiresAtEpoch": 999999999999,
-                "grade": "8",
-                "gradeKey": "PSA-8",
-                "gradingCompany": "PSA",
-                "greatPrice": true,
-                "greatValue": null,
-                "hasBestPrices": false,
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_cee7fa32-049a-47c1-b67c-3867eb7b627e",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/257890616982_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "cee7fa32-049a-47c1-b67c-3867eb7b627e",
-                "listingType": "EXTERNAL_FIXED_PRICE",
-                "lotId": "257890616982",
-                "name": "2002 Pokemon Neo Destiny Holo Dark Typhlosion #10",
-                "objectID": "live_cee7fa32-049a-47c1-b67c-3867eb7b627e",
-                "orderForListingTypeAndState": 3,
-                "pop": 846,
-                "price": 179.0,
-                "priceAltValueDifference": 14.36,
-                "priceCents": 17900,
-                "rawName": "Dark Typhlosion 10/105 Neo Destiny Holo Rare Unlimited PSA 8",
-                "showResult": true,
-                "subject": "Dark Typhlosion",
-                "timeStampForSorting": 1796928825,
-                "updatedAt": 1796928748,
-                "url": "https://www.ebay.com/itm/257890616982",
-                "valueScore": 0.12510629532662645,
-                "variety": "Holo",
-                "watchCount": 0,
-                "year": 2002,
-                "yearStr": "2002"
-              },
-              "highlight": {
-                "rawName": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "Dark Typhlosion 10/105 Neo Destiny <mark>Holo</mark> Rare Unlimited PSA 8"
-                },
-                "variety": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "<mark>Holo</mark>"
-                }
-              },
-              "highlights": [
-                {
-                  "field": "variety",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "<mark>Holo</mark>"
-                },
-                {
-                  "field": "rawName",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "Dark Typhlosion 10/105 Neo Destiny <mark>Holo</mark> Rare Unlimited PSA 8"
-                }
-              ],
-              "text_match": 578730123373578330,
-              "text_match_info": {
-                "best_field_score": "1108091342849",
-                "best_field_weight": 11,
-                "fields_matched": 2,
-                "num_tokens_dropped": 0,
-                "score": "578730123373578330",
-                "tokens_matched": 1,
-                "typo_prefix_score": 0
-              }
-            },
-            {
-              "document": {
-                "altValue": 286.15,
-                "altValueCents": 28615,
-                "altValueConfidenceMetric": 70.0,
-                "altValueLowerBound": 236.93,
-                "altValueUpperBound": 345.59,
-                "assetId": "e13e7c3a-4fca-4d8c-bd5a-7874adafc56d",
-                "auctionCycleId": -1,
-                "auctionHouse": "eBay",
-                "autograph": null,
-                "brand": "Pokemon Ex Dragon Frontiers",
-                "cardNumber": "92",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1796928825,
-                "expiresAt": null,
-                "expiresAtEpoch": 999999999999,
-                "grade": "8",
-                "gradeKey": "PSA-8",
-                "gradingCompany": "PSA",
-                "greatPrice": false,
-                "greatValue": null,
-                "hasBestPrices": false,
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_5565420f-0422-4729-8812-60d72ed155d9",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/ebay/live/257885264331_0.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "5565420f-0422-4729-8812-60d72ed155d9",
-                "listingType": "EXTERNAL_FIXED_PRICE",
-                "lotId": "257885264331",
-                "name": "2006 Pokemon Ex Dragon Frontiers Holo Flygon Ex #92",
-                "objectID": "live_5565420f-0422-4729-8812-60d72ed155d9",
-                "orderForListingTypeAndState": 3,
-                "pop": 202,
-                "price": 384.78,
-                "priceAltValueDifference": 98.63,
-                "priceCents": 38478,
-                "rawName": "2006 Pokemon Dragon Frontiers Flygon EX Holo 92/101 PSA 8",
-                "showResult": true,
-                "subject": "Flygon Ex",
-                "timeStampForSorting": 1796928825,
-                "updatedAt": 1796928748,
-                "url": "https://www.ebay.com/itm/257885264331",
-                "valueScore": -0.828267967458587,
-                "variety": "Holo",
-                "watchCount": 0,
-                "year": 2006,
-                "yearStr": "2006"
-              },
-              "highlight": {
-                "rawName": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "2006 Pokemon Dragon Frontiers Flygon EX <mark>Holo</mark> 92/101 PSA 8"
-                },
-                "variety": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "<mark>Holo</mark>"
-                }
-              },
-              "highlights": [
-                {
-                  "field": "variety",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "<mark>Holo</mark>"
-                },
-                {
-                  "field": "rawName",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "2006 Pokemon Dragon Frontiers Flygon EX <mark>Holo</mark> 92/101 PSA 8"
-                }
-              ],
-              "text_match": 578730123373578330,
-              "text_match_info": {
-                "best_field_score": "1108091342849",
-                "best_field_weight": 11,
-                "fields_matched": 2,
-                "num_tokens_dropped": 0,
-                "score": "578730123373578330",
-                "tokens_matched": 1,
-                "typo_prefix_score": 0
-              }
             }
           ],
-          "out_of": 4128384,
+          "out_of": 4115009,
           "page": 1,
           "request_params": {
             "collection_name": "production_universal_search",
@@ -6411,7 +6408,7 @@
             "q": "holo"
           },
           "search_cutoff": false,
-          "search_time_ms": 656
+          "search_time_ms": 665
         }
       ]
     }
@@ -6422,9 +6419,65 @@
       "data": {
         "universalWatcherCounts": [
           {
+            "watchCount": 48,
+            "sourceId": "1eff7fb8-197f-403f-82f9-94ee8fe4b346",
+            "listingType": "AUCTION",
+            "watching": false,
+            "__typename": "UniversalWatcherCountPayload"
+          },
+          {
+            "watchCount": 0,
+            "sourceId": "6defaaac-36ab-44b0-bec3-f45e60930f2d",
+            "listingType": "EXTERNAL_AUCTION",
+            "watching": false,
+            "__typename": "UniversalWatcherCountPayload"
+          },
+          {
             "watchCount": 15,
             "sourceId": "20fbfa01-e899-49df-ab6a-7bda9b068149",
             "listingType": "FIXED_PRICE",
+            "watching": false,
+            "__typename": "UniversalWatcherCountPayload"
+          },
+          {
+            "watchCount": 0,
+            "sourceId": "541c9ccf-615e-4728-b346-deb75e6e3f6c",
+            "listingType": "EXTERNAL_AUCTION",
+            "watching": false,
+            "__typename": "UniversalWatcherCountPayload"
+          },
+          {
+            "watchCount": 0,
+            "sourceId": "fb356f6b-1e53-43d7-977b-6fcf463b5ec9",
+            "listingType": "EXTERNAL_AUCTION",
+            "watching": false,
+            "__typename": "UniversalWatcherCountPayload"
+          },
+          {
+            "watchCount": 0,
+            "sourceId": "05a93e05-8c32-424b-92b1-e80c6cbc110f",
+            "listingType": "EXTERNAL_AUCTION",
+            "watching": false,
+            "__typename": "UniversalWatcherCountPayload"
+          },
+          {
+            "watchCount": 0,
+            "sourceId": "383eaf25-006c-44d5-8e08-f9de6b2666e3",
+            "listingType": "EXTERNAL_AUCTION",
+            "watching": false,
+            "__typename": "UniversalWatcherCountPayload"
+          },
+          {
+            "watchCount": 0,
+            "sourceId": "43a2ebae-5eb9-4963-bb9a-b6de0d410ec0",
+            "listingType": "EXTERNAL_AUCTION",
+            "watching": false,
+            "__typename": "UniversalWatcherCountPayload"
+          },
+          {
+            "watchCount": 0,
+            "sourceId": "77a47881-b66e-4d3e-b90b-0d7f3cc63c5b",
+            "listingType": "EXTERNAL_AUCTION",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
           },
@@ -6714,62 +6767,6 @@
             "listingType": "EXTERNAL_FIXED_PRICE",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
-          },
-          {
-            "watchCount": 0,
-            "sourceId": "aaed8a49-a07f-46e6-b8ce-3c236e66f089",
-            "listingType": "EXTERNAL_FIXED_PRICE",
-            "watching": false,
-            "__typename": "UniversalWatcherCountPayload"
-          },
-          {
-            "watchCount": 0,
-            "sourceId": "dde47d15-494c-4d7d-ba7d-c2e563b15729",
-            "listingType": "EXTERNAL_FIXED_PRICE",
-            "watching": false,
-            "__typename": "UniversalWatcherCountPayload"
-          },
-          {
-            "watchCount": 0,
-            "sourceId": "99144282-f479-4ef3-9569-7fe522ba9d09",
-            "listingType": "EXTERNAL_FIXED_PRICE",
-            "watching": false,
-            "__typename": "UniversalWatcherCountPayload"
-          },
-          {
-            "watchCount": 0,
-            "sourceId": "2b56c412-0a11-4c11-b346-8b4416d2be41",
-            "listingType": "EXTERNAL_FIXED_PRICE",
-            "watching": false,
-            "__typename": "UniversalWatcherCountPayload"
-          },
-          {
-            "watchCount": 0,
-            "sourceId": "94b62bf7-08d2-4cff-8ff9-ba6ecb0ed8a1",
-            "listingType": "EXTERNAL_FIXED_PRICE",
-            "watching": false,
-            "__typename": "UniversalWatcherCountPayload"
-          },
-          {
-            "watchCount": 0,
-            "sourceId": "52eb923f-b51a-46df-94ec-564db668e1b7",
-            "listingType": "EXTERNAL_FIXED_PRICE",
-            "watching": false,
-            "__typename": "UniversalWatcherCountPayload"
-          },
-          {
-            "watchCount": 0,
-            "sourceId": "cee7fa32-049a-47c1-b67c-3867eb7b627e",
-            "listingType": "EXTERNAL_FIXED_PRICE",
-            "watching": false,
-            "__typename": "UniversalWatcherCountPayload"
-          },
-          {
-            "watchCount": 0,
-            "sourceId": "5565420f-0422-4729-8812-60d72ed155d9",
-            "listingType": "EXTERNAL_FIXED_PRICE",
-            "watching": false,
-            "__typename": "UniversalWatcherCountPayload"
           }
         ]
       }
@@ -6926,12 +6923,12 @@
   {
     "endpoint": "https://api2.branch.io/v1/open",
     "data": {
-      "browser_fingerprint_id": "1659665636067575772",
+      "browser_fingerprint_id": "1659685840754953867",
       "data": "{\"+clicked_branch_link\":false,\"+is_first_session\":false}",
       "has_app": false,
-      "identity_id": "1659665636474916258",
-      "link": "https://alt.app.link?%24identity_id=1659665636474916258",
-      "session_id": "1659665636475035958"
+      "identity_id": "1659685841158807968",
+      "link": "https://alt.app.link?%24identity_id=1659685841158807968",
+      "session_id": "1659685841163209861"
     }
   },
   {
