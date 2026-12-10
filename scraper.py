@@ -1,8 +1,9 @@
 import asyncio
 import json
 import os
+import re
 from datetime import datetime, timezone
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlparse
 import pandas as pd
 import requests
 from playwright.async_api import async_playwright
@@ -12,28 +13,33 @@ from playwright.async_api import async_playwright
 # ==========================================
 BASE_URL = "https://alt.xyz"
 
+YEARS_2006_AND_EARLIER = [
+    "1996", "1997", "1998", "1999", "2000",
+    "2001", "2002", "2003", "2004", "2005", "2006"
+]
+
 SEARCHES = [
     {
-        "name": "Holo 1999-2005",
+        "name": "Holo 2006 & Earlier",
         "filters": {
             "category": "POKEMON_CARDS",
-            "gradeKey": ["PSA-8", "BGS-9"],
+            "gradeKey": ["PSA-8"],
             "query": "holo",
             "sortBy": "newest_first",
-            "year": ["1999", "2000", "2001", "2002", "2003", "2004", "2005"],
+            "year": YEARS_2006_AND_EARLIER,
         },
         "csv_output": "alt_holo_results.csv",
         "raw_json_output": "alt_holo_raw_api.json",
         "seen_file": "seen_holo_listings.json",
     },
     {
-        "name": "Double Swirl",
+        "name": "Double Swirl 2006 & Earlier",
         "filters": {
             "category": "POKEMON_CARDS",
-            "gradeKey": ["PSA-8", "BGS-9"],
+            "gradeKey": ["PSA-8"],
             "query": "double swirl",
             "sortBy": "newest_first",
-            "year": ["1999", "2000", "2001", "2003", "2005", "2007", "2008"],
+            "year": YEARS_2006_AND_EARLIER,
         },
         "csv_output": "alt_double_swirl_results.csv",
         "raw_json_output": "alt_double_swirl_raw_api.json",
@@ -48,6 +54,27 @@ MAX_SCROLLS = 10
 def build_url(base_url: str, params: dict) -> str:
     query_string = urlencode(params, doseq=True)
     return f"{base_url}?{query_string}"
+
+
+def normalize_alt_url(raw_url: str) -> str | None:
+    """Keep only clean canonical alt.xyz/itm/<id> links (skips eBay dupes & ?action= links)."""
+    parsed = urlparse(raw_url)
+    if "alt.xyz" not in parsed.netloc:
+        return None
+    clean_path = parsed.path.rstrip("/")
+    if clean_path.endswith("/external"):
+        clean_path = clean_path[: -len("/external")]
+    if "/itm/" not in clean_path:
+        return None
+    return f"https://alt.xyz{clean_path}"
+
+
+def is_2006_or_earlier(card_text: str) -> bool:
+    """Returns False if the card text contains a 4-digit year greater than 2006."""
+    years = [int(y) for y in re.findall(r"\b(19\d{2}|20\d{2})\b", card_text)]
+    if not years:
+        return True
+    return all(y <= 2006 for y in years)
 
 
 def load_seen_urls(seen_file: str) -> set:
@@ -67,10 +94,6 @@ def save_seen_urls(seen_file: str, seen_urls: set):
 
 def send_ntfy_alert(card: dict, search_name: str):
     """Sends a rich push notification with a clickable link and thumbnail to ntfy.sh."""
-    if not NTFY_TOPIC or NTFY_TOPIC == "your-secret-alt-topic-name":
-        print("Skipping ntfy alert: NTFY_TOPIC is not configured.")
-        return
-
     lines = card.get("lines", [])
     card_title = lines[0] if lines else "New Alt.xyz Pokemon Listing"
     title = f"[{search_name}] {card_title}"
@@ -82,12 +105,12 @@ def send_ntfy_alert(card: dict, search_name: str):
         "Tags": "flower_playing_cards,moneybag",
     }
 
-    if card.get("image_url"):
+    if card.get("image_url") and card["image_url"].startswith("https://"):
         headers["Attach"] = card["image_url"]
 
     try:
         resp = requests.post(
-           "https://ntfy.sh/Dre-alt-alerts-88215",
+            "https://ntfy.sh",
             data=body.encode("utf-8"),
             headers=headers,
             timeout=15,
@@ -167,18 +190,30 @@ async def run_search(context, search_cfg: dict):
             break
         previous_height = new_height
 
-    card_links = await page.query_selector_all(
-        "a[href*='/itm/'], a[href*='/listing/'], a[href*='/asset/'], a[href*='/item/']"
-    )
+    card_links = await page.query_selector_all("a[href*='/itm/']")
     scraped_at = datetime.now(timezone.utc).isoformat()
 
     for card in card_links:
         href = await card.get_attribute("href")
         if not href:
             continue
-        full_url = f"https://alt.xyz{href}" if href.startswith("/") else href
+        raw_full_url = f"https://alt.xyz{href}" if href.startswith("/") else href
+        clean_url = normalize_alt_url(raw_full_url)
+        if not clean_url:
+            continue
+
         raw_text = await card.inner_text()
         lines = [line.strip() for line in raw_text.split("\n") if line.strip()]
+        if not lines:
+            continue
+
+        # Strict Pokémon-only check (skips sports cards and other TCGs)
+        if "pokemon" not in raw_text.lower() and "pokémon" not in raw_text.lower():
+            continue
+
+        # Strict 2006 & earlier year check
+        if not is_2006_or_earlier(raw_text):
+            continue
 
         img_el = await card.query_selector("img")
         img_src = await img_el.get_attribute("src") if img_el else None
@@ -186,7 +221,7 @@ async def run_search(context, search_cfg: dict):
         row = {
             "scraped_at_utc": scraped_at,
             "search_name": search_name,
-            "url": full_url,
+            "url": clean_url,
             "image_url": img_src,
             "full_card_text": " | ".join(lines),
             "lines": lines,
@@ -211,7 +246,7 @@ async def run_search(context, search_cfg: dict):
     unique_cards = {c["url"]: c for c in dom_cards}.values()
     new_cards = [c for c in unique_cards if c["url"] not in seen_urls]
 
-    print(f"[{search_name}] Found {len(unique_cards)} total cards; {len(new_cards)} are brand new.")
+    print(f"[{search_name}] Found {len(unique_cards)} Pokémon cards (<=2006, PSA 8); {len(new_cards)} are brand new.")
 
     for card in new_cards[:15]:
         send_ntfy_alert(card, search_name)
