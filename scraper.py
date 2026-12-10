@@ -74,7 +74,7 @@ def is_1999_to_2006(card_text: str) -> bool:
     years = [int(y) for y in re.findall(r"\b(19\d{2}|20\d{2})\b", card_text)]
     if not years:
         return True
-    return all(1999 <= y <= 2006 for y in years)
+    return any(1999 <= y <= 2006 for y in years)
 
 
 def load_seen_urls(seen_file: str) -> set:
@@ -110,7 +110,7 @@ def send_ntfy_alert(card: dict, search_name: str):
 
     try:
         resp = requests.post(
-            "https://ntfy.sh/",
+            "https://ntfy.sh/Dre-alt-alerts-88215",
             data=body.encode("utf-8"),
             headers=headers,
             timeout=15,
@@ -181,17 +181,19 @@ async def run_search(context, search_cfg: dict):
     await page.goto(target_url, wait_until="networkidle", timeout=60000)
     await asyncio.sleep(3)
 
-    previous_height = 0
-    for i in range(MAX_SCROLLS):
-        await page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-        await asyncio.sleep(2.5)
-        new_height = await page.evaluate("document.body.scrollHeight")
-        if new_height == previous_height:
-            break
-        previous_height = new_height
+  scraped_at = datetime.now(timezone.utc).isoformat()
+  seen_in_loop = set()
+  card_links = []
 
-    card_links = await page.query_selector_all("a[href*='/itm/']")
-    scraped_at = datetime.now(timezone.utc).isoformat()
+  for i in range(MAX_SCROLLS):
+      batch = await page.query_selector_all("a[href*='/itm/']")
+      for el in batch:
+          h = await el.get_attribute("href")
+          if h and h not in seen_in_loop:
+              seen_in_loop.add(h)
+              card_links.append(el)
+      await page.evaluate("window.scrollBy(0, 1200)")
+      await asyncio.sleep(2.0)
 
     for card in card_links:
         href = await card.get_attribute("href")
