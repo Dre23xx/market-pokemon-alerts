@@ -57,13 +57,11 @@ def build_url(base_url: str, params: dict) -> str:
 
 
 def normalize_alt_url(raw_url: str) -> str | None:
-    """Keep only clean canonical alt.xyz/itm/<id> links (skips eBay dupes & ?action= links)."""
+    """Keep canonical alt.xyz/itm/<id> and /itm/<id>/external links, stripping query params."""
     parsed = urlparse(raw_url)
     if "alt.xyz" not in parsed.netloc:
         return None
     clean_path = parsed.path.rstrip("/")
-    if clean_path.endswith("/external"):
-        clean_path = clean_path[: -len("/external")]
     if "/itm/" not in clean_path:
         return None
     return f"https://alt.xyz{clean_path}"
@@ -99,9 +97,12 @@ def send_ntfy_alert(card: dict, search_name: str):
     title = f"[{search_name}] {card_title}"
     body = "\n".join(lines[1:]) if len(lines) > 1 else card.get("full_card_text", "New card matched your filters.")
 
+       safe_title = title[:250].encode("latin-1", "ignore").decode("latin-1")
+
     headers = {
-        "Title": title[:250],
+        "Title": safe_title,
         "Click": card["url"],
+        "Actions": f"view, Open Listing, {card['url']}",
         "Tags": "flower_playing_cards,moneybag",
     }
 
