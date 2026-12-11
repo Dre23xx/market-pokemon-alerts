@@ -97,7 +97,7 @@ def send_ntfy_alert(card: dict, search_name: str):
     title = f"[{search_name}] {card_title}"
     body = "\n".join(lines[1:]) if len(lines) > 1 else card.get("full_card_text", "New card matched your filters.")
 
-       safe_title = title[:250].encode("latin-1", "ignore").decode("latin-1")
+    safe_title = title[:250].encode("latin-1", "ignore").decode("latin-1")
 
     headers = {
         "Title": safe_title,
