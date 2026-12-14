@@ -1,0 +1,43 @@
+name: Alt.xyz CGC 9 (2001-2006)
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-cgc9:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install pandas requests playwright
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Run CGC 9 scraper
+        env:
+          NTFY_TOPIC_CGC9: ${{ secrets.NTFY_TOPIC_CGC9 }}
+        run: python scrape_cgc9.py
+
+      - name: Commit updated seen files and CSVs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git add seen_cgc9_*.json alt_cgc9_*.csv alt_cgc9_*.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Update CGC 9 (2001-2006) listings"
+            for i in 1 2 3; do
+              git pull --rebase && git push && break
+              sleep 5
+            done
+          fi
