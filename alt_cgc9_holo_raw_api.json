@@ -4,78 +4,124 @@
     "data": {}
   },
   {
-    "endpoint": "https://us.i.posthog.com/flags/?v=2&_=1797641723838&ver=1.393.5&compression=base64",
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/SavedSearches",
+    "data": {
+      "data": {
+        "account": null
+      }
+    }
+  },
+  {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/Me",
+    "data": {
+      "data": {
+        "me": null
+      }
+    }
+  },
+  {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/SearchServiceConfig",
+    "data": {
+      "data": {
+        "serviceConfig": {
+          "search": {
+            "universalSearch": {
+              "clientConfig": {
+                "nodes": [
+                  {
+                    "host": "wxekubhryv1o2869p.a1.typesense.net",
+                    "port": 443,
+                    "protocol": "https",
+                    "__typename": "SearchServiceClientNodeConfig"
+                  }
+                ],
+                "apiKey": "d2pmMmpEMWRIa2hDZG56TFRSL3F4Z0FIUnY5bDE4NXpWbUluenJJTG1wTT03RnJCeyJleHBpcmVzX2F0IjogMTc5NzY0NTgyMSwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0=",
+                "__typename": "SearchServiceClientConfig"
+              },
+              "collectionName": "production_universal_search",
+              "expiresAt": 1797645821,
+              "__typename": "SearchServiceConfig"
+            },
+            "assetSearch": {
+              "clientConfig": {
+                "nodes": [
+                  {
+                    "host": "slhgwnurt6v1e84fp.a1.typesense.net",
+                    "port": 443,
+                    "protocol": "https",
+                    "__typename": "SearchServiceClientNodeConfig"
+                  }
+                ],
+                "apiKey": "cnVQWk0rUnR3N0RtU1pBOHB0Z0kwb0VqUlJCSkhraTZSVExyNElrSjVDST1LZVZheyJleHBpcmVzX2F0IjogMTc5NzY0NTgyMSwgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
+                "__typename": "SearchServiceClientConfig"
+              },
+              "collectionName": "prod_asset",
+              "expiresAt": 1797645821,
+              "__typename": "SearchServiceConfig"
+            },
+            "auctionSearch": {
+              "clientConfig": {
+                "nodes": [
+                  {
+                    "host": "wxekubhryv1o2869p.a1.typesense.net",
+                    "port": 443,
+                    "protocol": "https",
+                    "__typename": "SearchServiceClientNodeConfig"
+                  }
+                ],
+                "apiKey": "cXVhbUlvbHY1Z2c3aW8rM0xpNndSUG0vRnRHU01jNWZpYjAycWVmNjFmUT03RnJCeyJleHBpcmVzX2F0IjogMTc5NzY0NTgyMSwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZSwgImZpbHRlcl9ieSI6ICJhdWN0aW9uSG91c2U6W0FsdF0mJmxpc3RpbmdUeXBlOltBVUNUSU9OXSJ9",
+                "__typename": "SearchServiceClientConfig"
+              },
+              "collectionName": "production_universal_search",
+              "expiresAt": 1797645821,
+              "__typename": "SearchServiceConfig"
+            },
+            "soldListingSearch": {
+              "clientConfig": {
+                "nodes": [
+                  {
+                    "host": "slhgwnurt6v1e84fp.a1.typesense.net",
+                    "port": 443,
+                    "protocol": "https",
+                    "__typename": "SearchServiceClientNodeConfig"
+                  }
+                ],
+                "apiKey": "dHZHcE1uT1lYUVI4Q0ZmSXpJcHY0cVlDdnZaYVFDeEMrRURXMEpMb3RhZz1LZVZheyJleHBpcmVzX2F0IjogMTc5NzY0NTgyMSwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogInRpbWVTdGFtcEZvclNvcnRpbmc6PjE3ODk4NjkyMjEifQ==",
+                "__typename": "SearchServiceClientConfig"
+              },
+              "collectionName": "production_sold_listing_v2",
+              "expiresAt": 1797645821,
+              "__typename": "SearchServiceConfig"
+            },
+            "pastAuctionSearch": {
+              "clientConfig": {
+                "nodes": [
+                  {
+                    "host": "slhgwnurt6v1e84fp.a1.typesense.net",
+                    "port": 443,
+                    "protocol": "https",
+                    "__typename": "SearchServiceClientNodeConfig"
+                  }
+                ],
+                "apiKey": "L2NzOTl5MThZWnZpQjVjTFBreDFJdTBYT3ZCWE9SZUtleTJFTTFqSFFXVT1LZVZheyJleHBpcmVzX2F0IjogMTc5NzY0NTgyMSwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogImF1Y3Rpb25Ib3VzZTpbQWx0XSYmbGlzdGluZ1R5cGU6W0FVQ1RJT05dIn0=",
+                "__typename": "SearchServiceClientConfig"
+              },
+              "collectionName": "production_sold_listing_v2",
+              "expiresAt": 1797645821,
+              "__typename": "SearchServiceConfig"
+            },
+            "__typename": "SearchServiceConfigs"
+          },
+          "__typename": "ServiceConfig"
+        }
+      }
+    }
+  },
+  {
+    "endpoint": "https://us.i.posthog.com/flags/?v=2&_=1797645221751&ver=1.393.5&compression=base64",
     "data": {
       "errorsWhileComputingFlags": false,
       "flags": {
-        "enableAblyAuctionCountdownMobile": {
-          "key": "enableAblyAuctionCountdownMobile",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1088432,
-            "version": 2,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableFlagSmokeTest": {
-          "key": "enableFlagSmokeTest",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1097768,
-            "version": 3,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "hideAltValueExperiment": {
-          "key": "hideAltValueExperiment",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1107379,
-            "version": 2,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableNewCameraLayout": {
-          "key": "enableNewCameraLayout",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1228106,
-            "version": 2,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
         "enableCommerceSearch": {
           "key": "enableCommerceSearch",
           "enabled": false,
@@ -93,54 +139,37 @@
             "has_experiment": false
           }
         },
-        "enableNewMobileAxn": {
-          "key": "enableNewMobileAxn",
-          "enabled": true,
+        "enableCardFlip": {
+          "key": "enableCardFlip",
+          "enabled": false,
           "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 2,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1243835,
+            "version": 16,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "maxWithdrawableAmount": {
+          "key": "maxWithdrawableAmount",
+          "enabled": true,
+          "variant": "default",
           "reason": {
             "code": "condition_match",
-            "condition_index": 1,
-            "description": "Matched condition set 2"
+            "condition_index": 2,
+            "description": "Matched condition set 3"
           },
           "metadata": {
-            "id": 1147903,
-            "version": 4,
+            "id": 1076079,
+            "version": 5,
             "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableNfcTapVerification": {
-          "key": "enableNfcTapVerification",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1184981,
-            "version": 3,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableCommerceGallery": {
-          "key": "enableCommerceGallery",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1105864,
-            "version": 2,
-            "description": null,
-            "payload": null,
+            "payload": "100000",
             "has_experiment": false
           }
         },
@@ -178,25 +207,8 @@
             "has_experiment": false
           }
         },
-        "enableInternationalIntake": {
-          "key": "enableInternationalIntake",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1196069,
-            "version": 10,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableVaasIntakeTool": {
-          "key": "enableVaasIntakeTool",
+        "enableCommerceSearchWeb": {
+          "key": "enableCommerceSearchWeb",
           "enabled": false,
           "variant": null,
           "reason": {
@@ -205,8 +217,25 @@
             "description": "No matching condition set"
           },
           "metadata": {
-            "id": 1105834,
-            "version": 12,
+            "id": 1209630,
+            "version": 15,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableCommerceGallery": {
+          "key": "enableCommerceGallery",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1105864,
+            "version": 2,
             "description": null,
             "payload": null,
             "has_experiment": false
@@ -246,8 +275,8 @@
             "has_experiment": true
           }
         },
-        "enableAblyAuctionCountdownWeb": {
-          "key": "enableAblyAuctionCountdownWeb",
+        "enableAltValueReport": {
+          "key": "enableAltValueReport",
           "enabled": true,
           "variant": null,
           "reason": {
@@ -256,25 +285,8 @@
             "description": "Matched condition set 1"
           },
           "metadata": {
-            "id": 1088433,
-            "version": 6,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "posthogFlagSmokeTest": {
-          "key": "posthogFlagSmokeTest",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1056842,
-            "version": 4,
+            "id": 1196423,
+            "version": 2,
             "description": null,
             "payload": null,
             "has_experiment": false
@@ -297,42 +309,8 @@
             "has_experiment": false
           }
         },
-        "maxWithdrawableAmount": {
-          "key": "maxWithdrawableAmount",
-          "enabled": true,
-          "variant": "default",
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 2,
-            "description": "Matched condition set 3"
-          },
-          "metadata": {
-            "id": 1076079,
-            "version": 5,
-            "description": null,
-            "payload": "100000",
-            "has_experiment": false
-          }
-        },
-        "validateAmountBeforeAddingACH": {
-          "key": "validateAmountBeforeAddingACH",
-          "enabled": true,
-          "variant": "enforce",
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1239079,
-            "version": 5,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableAltValueReport": {
-          "key": "enableAltValueReport",
+        "hideAltValueExperiment": {
+          "key": "hideAltValueExperiment",
           "enabled": true,
           "variant": null,
           "reason": {
@@ -341,59 +319,8 @@
             "description": "Matched condition set 1"
           },
           "metadata": {
-            "id": 1196423,
+            "id": 1107379,
             "version": 2,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableMultiCardSnapToSell": {
-          "key": "enableMultiCardSnapToSell",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1111276,
-            "version": 11,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableCommerceSearchWeb": {
-          "key": "enableCommerceSearchWeb",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1209630,
-            "version": 15,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
-        "enableCardShowTools": {
-          "key": "enableCardShowTools",
-          "enabled": false,
-          "variant": null,
-          "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
-          },
-          "metadata": {
-            "id": 1105661,
-            "version": 5,
             "description": null,
             "payload": null,
             "has_experiment": false
@@ -416,25 +343,76 @@
             "has_experiment": false
           }
         },
-        "enableCardFlip": {
-          "key": "enableCardFlip",
-          "enabled": false,
+        "auctionReferralUrls": {
+          "key": "auctionReferralUrls",
+          "enabled": true,
           "variant": null,
           "reason": {
-            "code": "no_condition_match",
-            "condition_index": 2,
-            "description": "No matching condition set"
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
           },
           "metadata": {
-            "id": 1243835,
-            "version": 16,
+            "id": 1106700,
+            "version": 1,
             "description": null,
             "payload": null,
             "has_experiment": false
           }
         },
-        "enableNewShippingFlow": {
-          "key": "enableNewShippingFlow",
+        "enableCardShowTools": {
+          "key": "enableCardShowTools",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1105661,
+            "version": 5,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableMultiCardSnapToSell": {
+          "key": "enableMultiCardSnapToSell",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1111276,
+            "version": 11,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableInternationalIntake": {
+          "key": "enableInternationalIntake",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1196069,
+            "version": 10,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableNewMobileAxn": {
+          "key": "enableNewMobileAxn",
           "enabled": true,
           "variant": null,
           "reason": {
@@ -443,8 +421,161 @@
             "description": "Matched condition set 2"
           },
           "metadata": {
-            "id": 1171045,
+            "id": 1147903,
+            "version": 4,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableInternationalIntakeMobile": {
+          "key": "enableInternationalIntakeMobile",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1220665,
+            "version": 4,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableNewCameraLayout": {
+          "key": "enableNewCameraLayout",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1228106,
+            "version": 2,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableVaasIntakeTool": {
+          "key": "enableVaasIntakeTool",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1105834,
+            "version": 12,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableNfcTapVerification": {
+          "key": "enableNfcTapVerification",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1184981,
             "version": 3,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableFlagSmokeTest": {
+          "key": "enableFlagSmokeTest",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1097768,
+            "version": 3,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableAblyAuctionCountdownWeb": {
+          "key": "enableAblyAuctionCountdownWeb",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1088433,
+            "version": 6,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "validateAmountBeforeAddingACH": {
+          "key": "validateAmountBeforeAddingACH",
+          "enabled": true,
+          "variant": "enforce",
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1239079,
+            "version": 5,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "enableAblyAuctionCountdownMobile": {
+          "key": "enableAblyAuctionCountdownMobile",
+          "enabled": true,
+          "variant": null,
+          "reason": {
+            "code": "condition_match",
+            "condition_index": 0,
+            "description": "Matched condition set 1"
+          },
+          "metadata": {
+            "id": 1088432,
+            "version": 2,
+            "description": null,
+            "payload": null,
+            "has_experiment": false
+          }
+        },
+        "posthogFlagSmokeTest": {
+          "key": "posthogFlagSmokeTest",
+          "enabled": false,
+          "variant": null,
+          "reason": {
+            "code": "no_condition_match",
+            "condition_index": 0,
+            "description": "No matching condition set"
+          },
+          "metadata": {
+            "id": 1056842,
+            "version": 4,
             "description": null,
             "payload": null,
             "has_experiment": false
@@ -467,23 +598,6 @@
             "has_experiment": false
           }
         },
-        "auctionReferralUrls": {
-          "key": "auctionReferralUrls",
-          "enabled": true,
-          "variant": null,
-          "reason": {
-            "code": "condition_match",
-            "condition_index": 0,
-            "description": "Matched condition set 1"
-          },
-          "metadata": {
-            "id": 1106700,
-            "version": 1,
-            "description": null,
-            "payload": null,
-            "has_experiment": false
-          }
-        },
         "hideAtShowCashAdvance": {
           "key": "hideAtShowCashAdvance",
           "enabled": false,
@@ -501,34 +615,26 @@
             "has_experiment": false
           }
         },
-        "enableInternationalIntakeMobile": {
-          "key": "enableInternationalIntakeMobile",
-          "enabled": false,
+        "enableNewShippingFlow": {
+          "key": "enableNewShippingFlow",
+          "enabled": true,
           "variant": null,
           "reason": {
-            "code": "no_condition_match",
-            "condition_index": 0,
-            "description": "No matching condition set"
+            "code": "condition_match",
+            "condition_index": 1,
+            "description": "Matched condition set 2"
           },
           "metadata": {
-            "id": 1220665,
-            "version": 4,
+            "id": 1171045,
+            "version": 3,
             "description": null,
             "payload": null,
             "has_experiment": false
           }
         }
       },
-      "requestId": "389bf3a3-b26b-4d0c-819b-b0aa67dac6c0",
-      "evaluatedAt": 1797641723874
-    }
-  },
-  {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/Me",
-    "data": {
-      "data": {
-        "me": null
-      }
+      "requestId": "c309bac8-81ed-42b1-b7cc-5e754ab26f69",
+      "evaluatedAt": 1797645221803
     }
   },
   {
@@ -563,109 +669,24 @@
     }
   },
   {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/SearchServiceConfig",
+    "endpoint": "https://api-iam.intercom.io/messenger/web/launcher_settings",
     "data": {
-      "data": {
-        "serviceConfig": {
-          "search": {
-            "universalSearch": {
-              "clientConfig": {
-                "nodes": [
-                  {
-                    "host": "wxekubhryv1o2869p.a1.typesense.net",
-                    "port": 443,
-                    "protocol": "https",
-                    "__typename": "SearchServiceClientNodeConfig"
-                  }
-                ],
-                "apiKey": "d1k0Ui91NlRSdjRvcGZQV0xuNTkwYnBsR0I4cFRhZ1YrY1E4Y0xkNU9Jcz03RnJCeyJleHBpcmVzX2F0IjogMTc5NzY0MjMyMywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0=",
-                "__typename": "SearchServiceClientConfig"
-              },
-              "collectionName": "production_universal_search",
-              "expiresAt": 1797642323,
-              "__typename": "SearchServiceConfig"
-            },
-            "assetSearch": {
-              "clientConfig": {
-                "nodes": [
-                  {
-                    "host": "slhgwnurt6v1e84fp.a1.typesense.net",
-                    "port": 443,
-                    "protocol": "https",
-                    "__typename": "SearchServiceClientNodeConfig"
-                  }
-                ],
-                "apiKey": "YXZZUjlNekRwNzVrdGtueDZDYXRwMm9ob25uWHdCODJqU29lMW4wSFNkOD1LZVZheyJleHBpcmVzX2F0IjogMTc5NzY0MjMyMywgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
-                "__typename": "SearchServiceClientConfig"
-              },
-              "collectionName": "prod_asset",
-              "expiresAt": 1797642323,
-              "__typename": "SearchServiceConfig"
-            },
-            "auctionSearch": {
-              "clientConfig": {
-                "nodes": [
-                  {
-                    "host": "wxekubhryv1o2869p.a1.typesense.net",
-                    "port": 443,
-                    "protocol": "https",
-                    "__typename": "SearchServiceClientNodeConfig"
-                  }
-                ],
-                "apiKey": "UzUydXNmbEIvckNvMlgySTR2TE43M0tmc3djREVMNFZlMStuTGRObVlYST03RnJCeyJleHBpcmVzX2F0IjogMTc5NzY0MjMyMywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZSwgImZpbHRlcl9ieSI6ICJhdWN0aW9uSG91c2U6W0FsdF0mJmxpc3RpbmdUeXBlOltBVUNUSU9OXSJ9",
-                "__typename": "SearchServiceClientConfig"
-              },
-              "collectionName": "production_universal_search",
-              "expiresAt": 1797642323,
-              "__typename": "SearchServiceConfig"
-            },
-            "soldListingSearch": {
-              "clientConfig": {
-                "nodes": [
-                  {
-                    "host": "slhgwnurt6v1e84fp.a1.typesense.net",
-                    "port": 443,
-                    "protocol": "https",
-                    "__typename": "SearchServiceClientNodeConfig"
-                  }
-                ],
-                "apiKey": "K1FsZUZnWkdjNkFxbkZQdy9kd3ZrbjhWUkxaV1JrNGIxWEhpb09RRlU5ST1LZVZheyJleHBpcmVzX2F0IjogMTc5NzY0MjMyMywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogInRpbWVTdGFtcEZvclNvcnRpbmc6PjE3ODk4NjU3MjMifQ==",
-                "__typename": "SearchServiceClientConfig"
-              },
-              "collectionName": "production_sold_listing_v2",
-              "expiresAt": 1797642323,
-              "__typename": "SearchServiceConfig"
-            },
-            "pastAuctionSearch": {
-              "clientConfig": {
-                "nodes": [
-                  {
-                    "host": "slhgwnurt6v1e84fp.a1.typesense.net",
-                    "port": 443,
-                    "protocol": "https",
-                    "__typename": "SearchServiceClientNodeConfig"
-                  }
-                ],
-                "apiKey": "L0ZUcWh3YTY4SytndXI3dFR0YmU4ZSswWjlMcEV2cTBUVStLQXFIdHVWWT1LZVZheyJleHBpcmVzX2F0IjogMTc5NzY0MjMyMywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl9zb2xkX2xpc3RpbmdfdjIiLCAiZmlsdGVyX2J5IjogImF1Y3Rpb25Ib3VzZTpbQWx0XSYmbGlzdGluZ1R5cGU6W0FVQ1RJT05dIn0=",
-                "__typename": "SearchServiceClientConfig"
-              },
-              "collectionName": "production_sold_listing_v2",
-              "expiresAt": 1797642323,
-              "__typename": "SearchServiceConfig"
-            },
-            "__typename": "SearchServiceConfigs"
-          },
-          "__typename": "ServiceConfig"
-        }
-      }
-    }
-  },
-  {
-    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/SavedSearches",
-    "data": {
-      "data": {
-        "account": null
-      }
+      "alignment": "right",
+      "color": "#7c50fd",
+      "color_dark": "#ffffff",
+      "has_required_features": true,
+      "horizontal_padding": 25,
+      "instant_boot_enabled": false,
+      "launcher_logo_url": null,
+      "launcher_logo_dark_url": null,
+      "messenger_layout": "widget",
+      "messenger_mode_switcher_enabled": false,
+      "secondary_color": "#7c50fd",
+      "secondary_color_dark": "#ffffff",
+      "show_launcher": false,
+      "theme_mode": "light",
+      "updated_at": 1797599452,
+      "vertical_padding": 25
     }
   },
   {
@@ -712,84 +733,10 @@
     }
   },
   {
-    "endpoint": "https://main.realtime.ably.net/time?rnd=49353576586670744",
+    "endpoint": "https://main.realtime.ably.net/time?rnd=21920233512500487",
     "data": [
-      1797641724139
+      1797645222062
     ]
-  },
-  {
-    "endpoint": "https://api-iam.intercom.io/messenger/web/launcher_settings",
-    "data": {
-      "alignment": "right",
-      "color": "#7c50fd",
-      "color_dark": "#ffffff",
-      "has_required_features": true,
-      "horizontal_padding": 25,
-      "instant_boot_enabled": false,
-      "launcher_logo_url": null,
-      "launcher_logo_dark_url": null,
-      "messenger_layout": "widget",
-      "messenger_mode_switcher_enabled": false,
-      "secondary_color": "#7c50fd",
-      "secondary_color_dark": "#ffffff",
-      "show_launcher": false,
-      "theme_mode": "light",
-      "updated_at": 1797599452,
-      "vertical_padding": 25
-    }
-  },
-  {
-    "endpoint": "https://api.stytch.com/sdk/v1/projects/bootstrap/public-token-live-b46d695e-c943-4d41-809f-fe40b713fdc8",
-    "data": {
-      "data": {
-        "captcha_settings": {
-          "enabled": false,
-          "providerType": null
-        },
-        "cname_domain": "login.alt.xyz",
-        "create_organization_enabled": false,
-        "dfp_protected_auth_enabled": true,
-        "dfp_protected_auth_mode": "DECISIONING",
-        "disable_sdk_watermark": true,
-        "email_domains": [
-          "news.alt.xyz",
-          "auth.alt.xyz"
-        ],
-        "fre_protected_auth_enabled": false,
-        "opaque_errors": true,
-        "password_config": null,
-        "pkce_required_for_email_magic_links": false,
-        "pkce_required_for_oauth": false,
-        "pkce_required_for_password_resets": false,
-        "pkce_required_for_sso": false,
-        "project_name": "Alt",
-        "rbac_policy": {
-          "resources": [],
-          "roles": [
-            {
-              "description": "Granted to all Users upon creation; grants permissions already implicitly granted to logged in Users via the SDK. Cannot be deleted.",
-              "permissions": [],
-              "role_id": "stytch_user"
-            }
-          ],
-          "scopes": []
-        },
-        "request_id": "request-id-live-117e0a19-57f7-406f-8528-9abedd0e4241",
-        "siwe_required_for_crypto_wallets": false,
-        "slug_pattern": null,
-        "status_code": 200,
-        "vertical": "CONSUMER"
-      }
-    }
-  },
-  {
-    "endpoint": "https://api.stytch.com/v1/public/oauth/google/onetap/start?public_token=public-token-live-b46d695e-c943-4d41-809f-fe40b713fdc8",
-    "data": {
-      "google_client_id": "597491778317-6fi4mea9g639buc3in1mjovv3lbgqcmm.apps.googleusercontent.com",
-      "oauth_callback_id": "oauth-callback-live-ea06a02a-ca9c-4ef5-a94e-e5234ad41046",
-      "request_id": "request-id-live-03681de8-a3e1-45e7-94fb-9775d029429d",
-      "status_code": 200
-    }
   },
   {
     "endpoint": "https://api-iam.intercom.io/messenger/web/ping",
@@ -824,11 +771,11 @@
         "use_cache_for": []
       },
       "user": {
-        "id": "6b25d5fc8f69147ad2b7dc6c",
+        "id": "6b25e3a5c515c14b131104b5",
         "role": "visitor_role",
         "locale": "en",
         "has_conversations": false,
-        "anonymous_id": "a2ab488d-7eee-422e-8747-d8396ae364f0",
+        "anonymous_id": "0ff6af6a-3da1-4cea-89d0-f538dc6ab1e5",
         "country_code": "us",
         "new_session": true,
         "help_center_require_search": false,
@@ -838,7 +785,7 @@
       },
       "client_matches": [
         {
-          "user_id": "6b25d5fc8f69147ad2b7dc6c",
+          "user_id": "6b25e3a5c515c14b131104b5",
           "company_id": "-1",
           "predicates": [
             {
@@ -911,7 +858,7 @@
         },
         "rtm": {
           "endpoints": [
-            "https://nexus-websocket-a.intercom.io/pubsub/5-7pZ55WQZPNaxrWMpUDer16t2kU1cIpr6J-WSo_znOrMG6EOTL7djOLOVr-AmoYgCzIYh7VY9Y2mqaMAAr3nbOInl7BuOH_MviNzH"
+            "https://nexus-websocket-a.intercom.io/pubsub/5-BJv6riv_Haxf1wOR8JJJp8hqp-qUS0JoxfRlmNrnT5GPoyVMeoLZZdq6Bz_RY2mtSc6o-j-Uw3Tniucrq4uMOcH75CFPybN-uxch"
           ],
           "options": {
             "PING_TIMEOUT": 45000,
@@ -1120,6 +1067,59 @@
     }
   },
   {
+    "endpoint": "https://api.stytch.com/sdk/v1/projects/bootstrap/public-token-live-b46d695e-c943-4d41-809f-fe40b713fdc8",
+    "data": {
+      "data": {
+        "captcha_settings": {
+          "enabled": false,
+          "providerType": null
+        },
+        "cname_domain": "login.alt.xyz",
+        "create_organization_enabled": false,
+        "dfp_protected_auth_enabled": true,
+        "dfp_protected_auth_mode": "DECISIONING",
+        "disable_sdk_watermark": true,
+        "email_domains": [
+          "news.alt.xyz",
+          "auth.alt.xyz"
+        ],
+        "fre_protected_auth_enabled": false,
+        "opaque_errors": true,
+        "password_config": null,
+        "pkce_required_for_email_magic_links": false,
+        "pkce_required_for_oauth": false,
+        "pkce_required_for_password_resets": false,
+        "pkce_required_for_sso": false,
+        "project_name": "Alt",
+        "rbac_policy": {
+          "resources": [],
+          "roles": [
+            {
+              "description": "Granted to all Users upon creation; grants permissions already implicitly granted to logged in Users via the SDK. Cannot be deleted.",
+              "permissions": [],
+              "role_id": "stytch_user"
+            }
+          ],
+          "scopes": []
+        },
+        "request_id": "request-id-live-c5fec995-c9fa-4ab2-ab5e-e9e7de5efdb0",
+        "siwe_required_for_crypto_wallets": false,
+        "slug_pattern": null,
+        "status_code": 200,
+        "vertical": "CONSUMER"
+      }
+    }
+  },
+  {
+    "endpoint": "https://api.stytch.com/v1/public/oauth/google/onetap/start?public_token=public-token-live-b46d695e-c943-4d41-809f-fe40b713fdc8",
+    "data": {
+      "google_client_id": "597491778317-6fi4mea9g639buc3in1mjovv3lbgqcmm.apps.googleusercontent.com",
+      "oauth_callback_id": "oauth-callback-live-ea06a02a-ca9c-4ef5-a94e-e5234ad41046",
+      "request_id": "request-id-live-abbfee32-69f5-46ec-a00d-9230fce3dc7f",
+      "status_code": 200
+    }
+  },
+  {
     "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/ListingsWithActiveWirePayment",
     "data": {
       "data": {
@@ -1128,13 +1128,13 @@
     }
   },
   {
-    "endpoint": "https://oirt.aggle.net/echo/7dad20bd-1432-4f11-aeb4-13946a175bdb",
+    "endpoint": "https://oirt.aggle.net/echo/5eb82c77-7b1d-4898-81f1-b18680dc69e1",
     "data": {
-      "echo": "7dad20bd-1432-4f11-aeb4-13946a175bdb"
+      "echo": "5eb82c77-7b1d-4898-81f1-b18680dc69e1"
     }
   },
   {
-    "endpoint": "https://slhgwnurt6v1e84fp.a1.typesense.net/multi_search?collection=prod_asset&use_cache=true&x-typesense-api-key=YXZZUjlNekRwNzVrdGtueDZDYXRwMm9ob25uWHdCODJqU29lMW4wSFNkOD1LZVZheyJleHBpcmVzX2F0IjogMTc5NzY0MjMyMywgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
+    "endpoint": "https://slhgwnurt6v1e84fp.a1.typesense.net/multi_search?collection=prod_asset&use_cache=true&x-typesense-api-key=cnVQWk0rUnR3N0RtU1pBOHB0Z0kwb0VqUlJCSkhraTZSVExyNElrSjVDST1LZVZheyJleHBpcmVzX2F0IjogMTc5NzY0NTgyMSwgImNvbGxlY3Rpb24iOiAicHJvZF9hc3NldCJ9",
     "data": {
       "results": [
         {
@@ -1780,7 +1780,7 @@
               }
             }
           ],
-          "out_of": 29865348,
+          "out_of": 29859862,
           "page": 1,
           "request_params": {
             "collection_name": "prod_asset",
@@ -1789,7 +1789,7 @@
             "q": "holo"
           },
           "search_cutoff": false,
-          "search_time_ms": 181
+          "search_time_ms": 176
         }
       ]
     }
@@ -1799,15 +1799,15 @@
     "data": {
       "data": {
         "ablyToken": {
-          "jwt": "eyJhbGciOiJIUzI1NiIsImtpZCI6IjRlOGdidy5mdHQ3S0EiLCJ0eXAiOiJKV1QifQ.eyJpYXQiOjE3OTc2NDE3MjQsImV4cCI6MTc5NzY0NTMyNCwieC1hYmx5LWNhcGFiaWxpdHkiOiJ7XCJhdWN0aW9uQ3ljbGVzOjM3NDhcIjogW1wic3Vic2NyaWJlXCJdLCBcImF1Y3Rpb25DeWNsZXM6Mzc0OVwiOiBbXCJzdWJzY3JpYmVcIl0sIFwiYXBwQ29udHJvbDpmbGFnc1wiOiBbXCJzdWJzY3JpYmVcIl19IiwieC1hYmx5LWNsaWVudElkIjoiYW5vbjo5ZGM1MWRkMy1iYWQ5LTQ2MzItODFiMS05NzJhNjQ2Mjg5MTUifQ.ZW88PuYvsiaVMdXyLwTP5XF9k-MXKbGmMjTWYCPyIjI",
-          "expiresAt": "2026-12-19T01:55:24.621579+00:00",
+          "jwt": "eyJhbGciOiJIUzI1NiIsImtpZCI6IjRlOGdidy5mdHQ3S0EiLCJ0eXAiOiJKV1QifQ.eyJpYXQiOjE3OTc2NDUyMjIsImV4cCI6MTc5NzY0ODgyMiwieC1hYmx5LWNhcGFiaWxpdHkiOiJ7XCJhdWN0aW9uQ3ljbGVzOjM3NDhcIjogW1wic3Vic2NyaWJlXCJdLCBcImF1Y3Rpb25DeWNsZXM6Mzc0OVwiOiBbXCJzdWJzY3JpYmVcIl0sIFwiYXBwQ29udHJvbDpmbGFnc1wiOiBbXCJzdWJzY3JpYmVcIl19IiwieC1hYmx5LWNsaWVudElkIjoiYW5vbjo4YTIyNDAyZC0zN2YyLTQ2OGQtODZiZS0zNzM1MjhmYzM0ZDAifQ.VO8-MeVtZGS1jHhzq8P-42dnQ5aJ9YyGhTrPNZXzb5o",
+          "expiresAt": "2026-12-19T02:53:42.513553+00:00",
           "__typename": "AblyTokenPayload"
         }
       }
     }
   },
   {
-    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&per_page=0&q=holo&use_cache=true&x-typesense-api-key=d1k0Ui91NlRSdjRvcGZQV0xuNTkwYnBsR0I4cFRhZ1YrY1E4Y0xkNU9Jcz03RnJCeyJleHBpcmVzX2F0IjogMTc5NzY0MjMyMywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
+    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&per_page=0&q=holo&use_cache=true&x-typesense-api-key=d2pmMmpEMWRIa2hDZG56TFRSL3F4Z0FIUnY5bDE4NXpWbUluenJJTG1wTT03RnJCeyJleHBpcmVzX2F0IjogMTc5NzY0NTgyMSwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
     "data": {
       "results": [
         {
@@ -1815,7 +1815,7 @@
             {
               "counts": [
                 {
-                  "count": 3047,
+                  "count": 3046,
                   "highlighted": "eBay",
                   "value": "eBay"
                 },
@@ -1842,9 +1842,9 @@
               }
             }
           ],
-          "found": 5002,
+          "found": 5001,
           "hits": [],
-          "out_of": 4379056,
+          "out_of": 4380404,
           "page": 1,
           "request_params": {
             "collection_name": "production_universal_search",
@@ -1853,19 +1853,197 @@
             "q": "holo"
           },
           "search_cutoff": false,
-          "search_time_ms": 572
+          "search_time_ms": 706
         }
       ]
     }
   },
   {
-    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&use_cache=true&x-typesense-api-key=d1k0Ui91NlRSdjRvcGZQV0xuNTkwYnBsR0I4cFRhZ1YrY1E4Y0xkNU9Jcz03RnJCeyJleHBpcmVzX2F0IjogMTc5NzY0MjMyMywgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
+    "endpoint": "https://wxekubhryv1o2869p.a1.typesense.net/multi_search?collection=production_universal_search&use_cache=true&x-typesense-api-key=d2pmMmpEMWRIa2hDZG56TFRSL3F4Z0FIUnY5bDE4NXpWbUluenJJTG1wTT03RnJCeyJleHBpcmVzX2F0IjogMTc5NzY0NTgyMSwgImNvbGxlY3Rpb24iOiAicHJvZHVjdGlvbl91bml2ZXJzYWxfc2VhcmNoIiwgInNlYXJjaF9jdXRvZmZfbXMiOiA0MDAwLCAibGltaXRfaGl0cyI6IDUwMDAsICJ1c2VfY2FjaGUiOiB0cnVlLCAiZXhoYXVzdGl2ZV9zZWFyY2giOiBmYWxzZX0%3D",
     "data": {
       "results": [
         {
           "facet_counts": [],
-          "found": 5002,
+          "found": 5001,
           "hits": [
+            {
+              "document": {
+                "altValue": 228.65,
+                "altValueCents": 22865,
+                "altValueConfidenceMetric": 50.0,
+                "altValueLowerBound": 178.29,
+                "altValueUpperBound": 293.23,
+                "assetId": "80ada379-a55a-413b-b42e-892e06b3089b",
+                "auctionCycleId": -1,
+                "auctionHouse": "Alt",
+                "brand": "Pokemon Ex Dragon Frontiers",
+                "cardNumber": "2",
+                "category": "POKEMON_CARDS",
+                "createdAt": 1796951563,
+                "disallowOffers": false,
+                "expiresAtEpoch": 999999999999,
+                "grade": "9",
+                "gradeKey": "CGC-9",
+                "gradingCompany": "CGC",
+                "greatPrice": false,
+                "hasBestPrices": false,
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "9c04dc4c-e9ce-4705-be23-9f809424560f",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://onlyalt-images.s3.us-east-2.amazonaws.com/image/public/da373a85-0403-4479-ac65-7335f8aa764b_1796916841601_1796934765574_front.png"
+                  },
+                  {
+                    "position": "BACK",
+                    "url": "https://onlyalt-images.s3.us-east-2.amazonaws.com/image/public/da373a85-0403-4479-ac65-7335f8aa764b_1796916841601_1796934765574_back.png"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "itemId": "63cb39e0-23a1-4388-b734-7d149025e674",
+                "itemName": "2006 Pokemon Ex Dragon Frontiers Holo Feraligatr #2 CGC 9",
+                "latestExternalTransaction": {
+                  "platform": "eBay",
+                  "price": 162.5
+                },
+                "listingCount": 1,
+                "listingId": "9c04dc4c-e9ce-4705-be23-9f809424560f",
+                "listingType": "FIXED_PRICE",
+                "name": "2006 Pokemon Ex Dragon Frontiers Holo Feraligatr #2",
+                "objectID": "9c04dc4c-e9ce-4705-be23-9f809424560f",
+                "orderForListingTypeAndState": 2,
+                "pop": 63,
+                "price": 450.0,
+                "priceAltValueDifference": 221.35,
+                "priceCents": 45000,
+                "showResult": true,
+                "subject": "Feraligatr",
+                "timeStampForSorting": 1797643358,
+                "updatedAt": 1797643358,
+                "valueScore": 8.516225230062407,
+                "variety": "Holo",
+                "watchCount": 0,
+                "year": 2006,
+                "yearStr": "2006"
+              },
+              "highlight": {
+                "variety": {
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "<mark>Holo</mark>"
+                }
+              },
+              "highlights": [
+                {
+                  "field": "variety",
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "<mark>Holo</mark>"
+                }
+              ],
+              "text_match": 578730123373578329,
+              "text_match_info": {
+                "best_field_score": "1108091342849",
+                "best_field_weight": 11,
+                "fields_matched": 1,
+                "num_tokens_dropped": 0,
+                "score": "578730123373578329",
+                "tokens_matched": 1,
+                "typo_prefix_score": 0
+              }
+            },
+            {
+              "document": {
+                "altValue": 698.64,
+                "altValueCents": 69864,
+                "altValueConfidenceMetric": 40.0,
+                "altValueLowerBound": 517.87,
+                "altValueUpperBound": 942.53,
+                "assetId": "8480915f-1374-4457-8856-31ca88466f5f",
+                "auctionCycleId": -1,
+                "auctionHouse": "Alt",
+                "brand": "Pokemon Random Constructed Starter Decks Japanese",
+                "cardNumber": "12",
+                "category": "POKEMON_CARDS",
+                "createdAt": 1793405549,
+                "disallowOffers": false,
+                "expiresAtEpoch": 999999999999,
+                "grade": "9",
+                "gradeKey": "CGC-9",
+                "gradingCompany": "CGC",
+                "greatPrice": false,
+                "hasBestPrices": false,
+                "hasPrintRun": false,
+                "hasSerial": false,
+                "id": "7ca63743-d5c7-4a32-9838-3e03662c5539",
+                "images": [
+                  {
+                    "position": "FRONT",
+                    "url": "https://onlyalt-images.s3.us-east-2.amazonaws.com/image/public/f2b009d6-19d0-407b-a6af-327b3e703f1a_1792179930205_1792217021516_front.png"
+                  },
+                  {
+                    "position": "BACK",
+                    "url": "https://onlyalt-images.s3.us-east-2.amazonaws.com/image/public/f2b009d6-19d0-407b-a6af-327b3e703f1a_1792179930205_1792217021516_back.png"
+                  }
+                ],
+                "isRookieYearCard": false,
+                "itemId": "aadd66cf-6516-4d18-b3de-64da3331599e",
+                "itemName": "2004 Pokemon Random Constructed Starter Decks Japanese Starter Deck Holo Charizard Ex #12 CGC 9",
+                "latestExternalTransaction": {
+                  "platform": "Alt",
+                  "price": 442.8
+                },
+                "listingCount": 1,
+                "listingId": "7ca63743-d5c7-4a32-9838-3e03662c5539",
+                "listingType": "FIXED_PRICE",
+                "name": "2004 Pokemon Random Constructed Starter Decks Japanese Starter Deck Holo Charizard Ex #12",
+                "objectID": "7ca63743-d5c7-4a32-9838-3e03662c5539",
+                "orderForListingTypeAndState": 2,
+                "pop": 9,
+                "price": 1100.0,
+                "priceAltValueDifference": 401.36,
+                "priceCents": 110000,
+                "showResult": true,
+                "subject": "Charizard Ex",
+                "timeStampForSorting": 1797643294,
+                "updatedAt": 1797643294,
+                "valueScore": 9.670263600886658,
+                "variety": "Starter Deck Holo",
+                "watchCount": 0,
+                "year": 2004,
+                "yearStr": "2004"
+              },
+              "highlight": {
+                "variety": {
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "Starter Deck <mark>Holo</mark>"
+                }
+              },
+              "highlights": [
+                {
+                  "field": "variety",
+                  "matched_tokens": [
+                    "Holo"
+                  ],
+                  "snippet": "Starter Deck <mark>Holo</mark>"
+                }
+              ],
+              "text_match": 578730123365189721,
+              "text_match_info": {
+                "best_field_score": "1108091338753",
+                "best_field_weight": 11,
+                "fields_matched": 1,
+                "num_tokens_dropped": 0,
+                "score": "578730123365189721",
+                "tokens_matched": 1,
+                "typo_prefix_score": 0
+              }
+            },
             {
               "document": {
                 "altValueConfidenceMetric": 0.0,
@@ -1963,11 +2141,11 @@
             },
             {
               "document": {
-                "altValue": 44.35,
-                "altValueCents": 4435,
+                "altValue": 40.37,
+                "altValueCents": 4037,
                 "altValueConfidenceMetric": 30.0,
-                "altValueLowerBound": 30.34,
-                "altValueUpperBound": 64.82,
+                "altValueLowerBound": 27.41,
+                "altValueUpperBound": 59.46,
                 "assetId": "71b0a4a8-4fee-4a2a-ba24-298b87b163a3",
                 "auctionCycleId": 3749,
                 "auctionHouse": "Alt",
@@ -2014,9 +2192,9 @@
                 "orderForListingTypeAndState": 1,
                 "pop": 64,
                 "price": 7.0,
-                "priceAltValueDifference": -37.35,
+                "priceAltValueDifference": -33.37,
                 "priceCents": 700,
-                "priceWithBpAltValuePercent": 19,
+                "priceWithBpAltValuePercent": 21,
                 "seller": "enrique3086",
                 "showResult": true,
                 "startsAt": "2026-12-18 14:00:00+00:00",
@@ -2025,7 +2203,7 @@
                 "timeStampForSorting": 1797637721,
                 "updatedAt": 1797637721,
                 "updatedUsername": true,
-                "valueScore": 44.3481387427863,
+                "valueScore": 40.367019045825685,
                 "variety": "",
                 "watchCount": 14,
                 "year": 2006,
@@ -2477,7 +2655,7 @@
                 "showResult": true,
                 "subject": "Kingdra",
                 "timeStampForSorting": 1797614951,
-                "updatedAt": 1797637318,
+                "updatedAt": 1797642855,
                 "url": "https://www.fanaticscollect.com/weekly/45e1d7fc-fa16-11f1-8f5e-0a58a9feac02",
                 "valueScore": 0.0,
                 "variety": "Holo",
@@ -2528,11 +2706,11 @@
             },
             {
               "document": {
-                "altValue": 201.79,
-                "altValueCents": 20179,
+                "altValue": 204.27,
+                "altValueCents": 20427,
                 "altValueConfidenceMetric": 30.0,
-                "altValueLowerBound": 140.97,
-                "altValueUpperBound": 288.84,
+                "altValueLowerBound": 144.19,
+                "altValueUpperBound": 289.37,
                 "assetId": "8e1a0f4f-d776-485b-94e4-d5e4f4972057",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -2568,13 +2746,13 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 25,
                 "price": 5.0,
-                "priceAltValueDifference": -196.79,
+                "priceAltValueDifference": -199.27,
                 "priceCents": 500,
                 "rawName": "2006 Pokemon EX POP Series 3 Cosmos Holo Jolteon #3 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Jolteon",
                 "timeStampForSorting": 1797614951,
-                "updatedAt": 1797637318,
+                "updatedAt": 1797642855,
                 "url": "https://www.fanaticscollect.com/weekly/a0c21446-fa81-11f1-8e2c-0a58a9feac02",
                 "valueScore": 0.0,
                 "variety": "Cosmos Holo",
@@ -2671,7 +2849,7 @@
                 "showResult": true,
                 "subject": "Rayquaza",
                 "timeStampForSorting": 1797614951,
-                "updatedAt": 1797637318,
+                "updatedAt": 1797642855,
                 "url": "https://www.fanaticscollect.com/weekly/0d70bbe8-fa9f-11f1-b61e-0a58a9feac02",
                 "valueScore": 0.0,
                 "variety": "English Holo Jetstream Theme Deck",
@@ -2764,7 +2942,7 @@
                 "showResult": true,
                 "subject": "Kecleon",
                 "timeStampForSorting": 1797614951,
-                "updatedAt": 1797637318,
+                "updatedAt": 1797642855,
                 "url": "https://www.fanaticscollect.com/weekly/a09912ee-fa81-11f1-9a90-0affdc4cc281",
                 "variety": "Reverse Foil",
                 "watchCount": 0,
@@ -2801,11 +2979,7 @@
             },
             {
               "document": {
-                "altValue": 2021.11,
-                "altValueCents": 202111,
-                "altValueConfidenceMetric": 50.0,
-                "altValueLowerBound": 1564.58,
-                "altValueUpperBound": 2610.86,
+                "altValueConfidenceMetric": 0.0,
                 "assetId": "7b88bd81-34fe-4799-bc23-56aea94e04c2",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -2841,15 +3015,14 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 12,
                 "price": 7.199999999999999,
-                "priceAltValueDifference": -2013.91,
+                "priceAltValueDifference": 0.0,
                 "priceCents": 719,
                 "rawName": "2003 Pokemon Aquapolis Reverse Holo Psyduck #104 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Psyduck",
                 "timeStampForSorting": 1797610259,
-                "updatedAt": 1797637314,
+                "updatedAt": 1797642851,
                 "url": "https://www.fanaticscollect.com/weekly/766a588c-f9a7-11f1-9769-0affe17e6535",
-                "valueScore": 2.0,
                 "variety": "Reverse Holo",
                 "watchCount": 0,
                 "year": 2003,
@@ -2944,7 +3117,7 @@
                 "showResult": true,
                 "subject": "Poochyena",
                 "timeStampForSorting": 1797610259,
-                "updatedAt": 1797637314,
+                "updatedAt": 1797642851,
                 "url": "https://www.fanaticscollect.com/weekly/dae49dd8-f973-11f1-9ff6-0a58a9feac02",
                 "valueScore": 1.0,
                 "variety": "Reverse Holo",
@@ -3041,7 +3214,7 @@
                 "showResult": true,
                 "subject": "Hitmonlee",
                 "timeStampForSorting": 1797610254,
-                "updatedAt": 1797637312,
+                "updatedAt": 1797642847,
                 "url": "https://www.fanaticscollect.com/weekly/fab9de84-edcf-11f1-a4cf-0a58a9feac02",
                 "valueScore": 1.0,
                 "variety": "Reverse Foil",
@@ -3125,7 +3298,7 @@
                 "showResult": true,
                 "subject": "Bill's Maintenance",
                 "timeStampForSorting": 1797610248,
-                "updatedAt": 1797637311,
+                "updatedAt": 1797642846,
                 "url": "https://www.fanaticscollect.com/weekly/137c7d0c-f8eb-11f1-9703-0affc249a095",
                 "valueScore": 1.0,
                 "variety": "Reverse Holo",
@@ -3222,7 +3395,7 @@
                 "showResult": true,
                 "subject": "Bill's Maintenance",
                 "timeStampForSorting": 1797610248,
-                "updatedAt": 1797637311,
+                "updatedAt": 1797642846,
                 "url": "https://www.fanaticscollect.com/weekly/4a13ec90-f974-11f1-b2a2-0a58a9feac02",
                 "valueScore": 1.0,
                 "variety": "Reverse Holo",
@@ -3319,7 +3492,7 @@
                 "showResult": true,
                 "subject": "Seel",
                 "timeStampForSorting": 1797610248,
-                "updatedAt": 1797637310,
+                "updatedAt": 1797642844,
                 "url": "https://www.fanaticscollect.com/weekly/9714f060-f9a7-11f1-adee-0a58a9feac02",
                 "valueScore": 0.0,
                 "variety": "Reverse Holo",
@@ -3370,11 +3543,7 @@
             },
             {
               "document": {
-                "altValue": 114.6,
-                "altValueCents": 11460,
-                "altValueConfidenceMetric": 40.0,
-                "altValueLowerBound": 86.2,
-                "altValueUpperBound": 152.35,
+                "altValueConfidenceMetric": 0.0,
                 "assetId": "ae23318a-8db3-4f40-bf3b-2a2898e0801b",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -3410,15 +3579,14 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 42,
                 "price": 5.0,
-                "priceAltValueDifference": -109.6,
+                "priceAltValueDifference": 0.0,
                 "priceCents": 500,
                 "rawName": "2001 Pokemon Japanese Expedition 1st Edition Holo Dugtrio #120 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Dugtrio",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9d560742-f985-11f1-a58b-0a58a9feac02",
-                "valueScore": 0.0,
                 "variety": "Holo",
                 "watchCount": 0,
                 "year": 2001,
@@ -3505,7 +3673,7 @@
                 "name": "2002 Pokemon Mcdonald's Japanese Holo Slowpoke #014",
                 "objectID": "live_6f6ff706-9229-41c7-9309-2379d31af8ed",
                 "orderForListingTypeAndState": 3,
-                "pop": 23,
+                "pop": 24,
                 "price": 5.0,
                 "priceAltValueDifference": -430.39,
                 "priceCents": 500,
@@ -3513,7 +3681,7 @@
                 "showResult": true,
                 "subject": "Slowpoke",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637307,
+                "updatedAt": 1797642840,
                 "url": "https://www.fanaticscollect.com/weekly/e1df6412-f985-11f1-8be4-0a58a9feac02",
                 "valueScore": 0.0,
                 "variety": "Holo",
@@ -3564,11 +3732,11 @@
             },
             {
               "document": {
-                "altValue": 77.48,
-                "altValueCents": 7748,
+                "altValue": 75.52,
+                "altValueCents": 7552,
                 "altValueConfidenceMetric": 50.0,
-                "altValueLowerBound": 59.88,
-                "altValueUpperBound": 100.24,
+                "altValueLowerBound": 57.51,
+                "altValueUpperBound": 99.15,
                 "assetId": "7d8a3392-598d-4310-8840-c47f261ad39f",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -3604,13 +3772,13 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 201,
                 "price": 5.0,
-                "priceAltValueDifference": -72.48,
+                "priceAltValueDifference": -70.52,
                 "priceCents": 500,
                 "rawName": "2001 Pokemon Japanese Darkness And To Light Holo Dark Scizor #212 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Dark Scizor",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637308,
+                "updatedAt": 1797642842,
                 "url": "https://www.fanaticscollect.com/weekly/42c09c9e-f998-11f1-9c30-0affdbe999a7",
                 "valueScore": 0.0,
                 "variety": "Holo",
@@ -3703,7 +3871,7 @@
                 "showResult": true,
                 "subject": "Golem",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637307,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9e67ec2c-f985-11f1-b7d3-0a58a9feac02",
                 "variety": "Holo",
                 "watchCount": 0,
@@ -3740,11 +3908,7 @@
             },
             {
               "document": {
-                "altValue": 389.67,
-                "altValueCents": 38967,
-                "altValueConfidenceMetric": 30.0,
-                "altValueLowerBound": 280.79,
-                "altValueUpperBound": 540.78,
+                "altValueConfidenceMetric": 0.0,
                 "assetId": "02e06e44-4d9d-4aba-a7a9-2bf71195ccc1",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -3780,15 +3944,14 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 4,
                 "price": 5.0,
-                "priceAltValueDifference": -384.67,
+                "priceAltValueDifference": 0.0,
                 "priceCents": 500,
                 "rawName": "2005 Pokemon Japanese EX Mirage Forest 1st Edition Holo Gengar #40 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Gengar",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9d1e0e50-f985-11f1-b547-0a58a9feac02",
-                "valueScore": 0.0,
                 "variety": "1st Edition Holo",
                 "watchCount": 0,
                 "year": 2005,
@@ -3837,11 +4000,7 @@
             },
             {
               "document": {
-                "altValue": 199.28,
-                "altValueCents": 19928,
-                "altValueConfidenceMetric": 40.0,
-                "altValueLowerBound": 148.87,
-                "altValueUpperBound": 266.77,
+                "altValueConfidenceMetric": 0.0,
                 "assetId": "7c93d029-c05a-4d27-9caf-210c0419e1e4",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -3877,15 +4036,14 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 32,
                 "price": 5.0,
-                "priceAltValueDifference": -194.28,
+                "priceAltValueDifference": 0.0,
                 "priceCents": 500,
                 "rawName": "2001 Pokemon Japanese VS 1st Edition Holo Morty's Murkrow #25 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Morty's Murkrow",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9c137c34-f985-11f1-b8df-0a58a9feac02",
-                "valueScore": 0.0,
                 "variety": "1st Edition Holo",
                 "watchCount": 0,
                 "year": 2001,
@@ -3934,11 +4092,7 @@
             },
             {
               "document": {
-                "altValue": 847.0,
-                "altValueCents": 84700,
-                "altValueConfidenceMetric": 50.0,
-                "altValueLowerBound": 644.56,
-                "altValueUpperBound": 1113.01,
+                "altValueConfidenceMetric": 0.0,
                 "assetId": "7122d641-5476-4454-a076-63e8c4a8ea60",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -3974,15 +4128,14 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 39,
                 "price": 5.0,
-                "priceAltValueDifference": -842.0,
+                "priceAltValueDifference": 0.0,
                 "priceCents": 500,
                 "rawName": "2001 Pokemon Japanese Base Expansion 1st Edition Holo Charizard #103 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Charizard",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9c767abe-f985-11f1-859d-0a58a9feac02",
-                "valueScore": 0.0,
                 "variety": "1st Edition Holo",
                 "watchCount": 0,
                 "year": 2001,
@@ -4073,7 +4226,7 @@
                 "showResult": true,
                 "subject": "Kingdra",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9c95b5c8-f985-11f1-bb13-0affe17e6535",
                 "variety": "Holo 1st Edition",
                 "watchCount": 0,
@@ -4165,7 +4318,7 @@
                 "showResult": true,
                 "subject": "Raichu",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9c9fede0-f985-11f1-97fb-0affe17e6535",
                 "variety": "1st Edition Holo",
                 "watchCount": 0,
@@ -4261,7 +4414,7 @@
                 "showResult": true,
                 "subject": "Grumpig",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9dde6c22-f985-11f1-b3cb-0affe17e6535",
                 "valueScore": 0.0,
                 "variety": "1st Edition Holo",
@@ -4354,7 +4507,7 @@
                 "showResult": true,
                 "subject": "Moltres",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9e01b204-f985-11f1-ba29-0affe17e6535",
                 "variety": "1st Edition Holo",
                 "watchCount": 0,
@@ -4404,11 +4557,7 @@
             },
             {
               "document": {
-                "altValue": 162.16,
-                "altValueCents": 16216,
-                "altValueConfidenceMetric": 40.0,
-                "altValueLowerBound": 118.25,
-                "altValueUpperBound": 222.37,
+                "altValueConfidenceMetric": 0.0,
                 "assetId": "17984886-18a6-4a41-8251-e9e60c93f7ed",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -4444,15 +4593,14 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 25,
                 "price": 5.0,
-                "priceAltValueDifference": -157.16,
+                "priceAltValueDifference": 0.0,
                 "priceCents": 500,
                 "rawName": "2002 Pokemon Japanese Wind From The Sea 1st Edition Holo Ampharos #49 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Ampharos",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637307,
+                "updatedAt": 1797642840,
                 "url": "https://www.fanaticscollect.com/weekly/e1dd7f26-f985-11f1-9a5d-0a58a9feac02",
-                "valueScore": 0.0,
                 "variety": "1st Edition Holo",
                 "watchCount": 0,
                 "year": 2002,
@@ -4547,7 +4695,7 @@
                 "showResult": true,
                 "subject": "Scizor",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637307,
+                "updatedAt": 1797642840,
                 "url": "https://www.fanaticscollect.com/weekly/e1dec872-f985-11f1-9221-0a58a9feac02",
                 "valueScore": 0.0,
                 "variety": "Japanese Holo",
@@ -4640,7 +4788,7 @@
                 "showResult": true,
                 "subject": "Water Energy",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637307,
+                "updatedAt": 1797642840,
                 "url": "https://www.fanaticscollect.com/weekly/e20d62ae-f985-11f1-8bf1-0a58a9feac02",
                 "variety": "Japanese Holo",
                 "watchCount": 0,
@@ -4736,7 +4884,7 @@
                 "showResult": true,
                 "subject": "Psychic Energy",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637307,
+                "updatedAt": 1797642840,
                 "url": "https://www.fanaticscollect.com/weekly/e20e1a96-f985-11f1-82b6-0a58a9feac02",
                 "valueScore": 0.0,
                 "variety": "Japanese Holo",
@@ -4833,7 +4981,7 @@
                 "showResult": true,
                 "subject": "Magcargo",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637307,
+                "updatedAt": 1797642840,
                 "url": "https://www.fanaticscollect.com/weekly/e3176cbc-f985-11f1-9dae-06fff05a4553",
                 "valueScore": 0.0,
                 "variety": "1st Edition Holo",
@@ -4926,7 +5074,7 @@
                 "showResult": true,
                 "subject": "Crobat",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637307,
+                "updatedAt": 1797642840,
                 "url": "https://www.fanaticscollect.com/weekly/e31fe3d8-f985-11f1-947f-0a58a9feac02",
                 "variety": "Holo 1st Edition",
                 "watchCount": 0,
@@ -5018,7 +5166,7 @@
                 "showResult": true,
                 "subject": "Vileplume",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9cfa6144-f985-11f1-be64-0a58a9feac02",
                 "variety": "Japanese Holo",
                 "watchCount": 0,
@@ -5055,11 +5203,7 @@
             },
             {
               "document": {
-                "altValue": 18.0,
-                "altValueCents": 1800,
-                "altValueConfidenceMetric": 10.0,
-                "altValueLowerBound": 10.78,
-                "altValueUpperBound": 30.06,
+                "altValueConfidenceMetric": 0.0,
                 "assetId": "68c09868-683d-4a0f-a5c0-cbbd7dd09b6f",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -5095,15 +5239,14 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 27,
                 "price": 5.0,
-                "priceAltValueDifference": -13.0,
+                "priceAltValueDifference": 0.0,
                 "priceCents": 500,
                 "rawName": "2001 Pokemon Japanese Base Expansion Pack 1st Edition Pupitar #45 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Pupitar",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9d03d382-f985-11f1-80df-06fff05a4553",
-                "valueScore": 0.0,
                 "variety": "Japanese Holo",
                 "watchCount": 0,
                 "year": 2001,
@@ -5185,7 +5328,7 @@
                 "showResult": true,
                 "subject": "Light Venomoth",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9bb96442-f985-11f1-b03e-0a58a9feac02",
                 "valueScore": 0.0,
                 "variety": "Japanese Holo",
@@ -5223,11 +5366,7 @@
             },
             {
               "document": {
-                "altValue": 849.86,
-                "altValueCents": 84986,
-                "altValueConfidenceMetric": 40.0,
-                "altValueLowerBound": 624.85,
-                "altValueUpperBound": 1155.9,
+                "altValueConfidenceMetric": 0.0,
                 "assetId": "ecd9c26f-5b15-4a39-a847-8f652297cd65",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -5263,15 +5402,14 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 7,
                 "price": 5.0,
-                "priceAltValueDifference": -844.86,
+                "priceAltValueDifference": 0.0,
                 "priceCents": 500,
                 "rawName": "2001 Pokemon Japanese Promo Starter Triple Get Blastoise #13 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Blastoise",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9c91b7a2-f985-11f1-bdd3-06fff05a4553",
-                "valueScore": 0.0,
                 "variety": "Ecard Promo Holo",
                 "watchCount": 2,
                 "year": 2002,
@@ -5349,7 +5487,7 @@
                 "showResult": true,
                 "subject": "Mareep",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637307,
+                "updatedAt": 1797642840,
                 "url": "https://www.fanaticscollect.com/weekly/700c5100-f986-11f1-9d50-0a58a9feac02",
                 "variety": "Japanese Holo",
                 "watchCount": 0,
@@ -5386,11 +5524,7 @@
             },
             {
               "document": {
-                "altValue": 17.39,
-                "altValueCents": 1739,
-                "altValueConfidenceMetric": 20.0,
-                "altValueLowerBound": 10.63,
-                "altValueUpperBound": 28.47,
+                "altValueConfidenceMetric": 0.0,
                 "assetId": "c05e6b37-eb62-4a89-b122-d8c3b61eff0c",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -5426,15 +5560,14 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 33,
                 "price": 5.0,
-                "priceAltValueDifference": -12.39,
+                "priceAltValueDifference": 0.0,
                 "priceCents": 500,
                 "rawName": "2002 Pokemon Japanese The Town On No Map 1st Edition Donphan #54 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Donphan",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637307,
+                "updatedAt": 1797642840,
                 "url": "https://www.fanaticscollect.com/weekly/703fcd0a-f986-11f1-adfb-0a58a9feac02",
-                "valueScore": 0.0,
                 "variety": "Japanese 1st Edition Holo",
                 "watchCount": 0,
                 "year": 2002,
@@ -5470,7 +5603,11 @@
             },
             {
               "document": {
-                "altValueConfidenceMetric": 0.0,
+                "altValue": 21.91,
+                "altValueCents": 2191,
+                "altValueConfidenceMetric": 20.0,
+                "altValueLowerBound": 13.78,
+                "altValueUpperBound": 34.83,
                 "assetId": "57169dfc-9c98-4682-963f-988fd2ba5875",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -5506,14 +5643,15 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 21,
                 "price": 5.0,
-                "priceAltValueDifference": 0.0,
+                "priceAltValueDifference": -16.91,
                 "priceCents": 500,
                 "rawName": "2001 Pokemon Japanese Base Expansion Pack 1st Edition Graveler #43 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Graveler",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637307,
+                "updatedAt": 1797642840,
                 "url": "https://www.fanaticscollect.com/weekly/704287a2-f986-11f1-bb47-0a58a9feac02",
+                "valueScore": 0.0,
                 "variety": "Japanese Holo",
                 "watchCount": 0,
                 "year": 2001,
@@ -5595,7 +5733,7 @@
                 "showResult": true,
                 "subject": "Walrein Ex",
                 "timeStampForSorting": 1797610243,
-                "updatedAt": 1797637306,
+                "updatedAt": 1797642839,
                 "url": "https://www.fanaticscollect.com/weekly/9d320c84-f985-11f1-bdf5-0a58a9feac02",
                 "valueScore": 0.0,
                 "variety": "",
@@ -5675,7 +5813,7 @@
                 "showResult": true,
                 "subject": "Magnezone",
                 "timeStampForSorting": 1797610238,
-                "updatedAt": 1797637305,
+                "updatedAt": 1797642838,
                 "url": "https://www.fanaticscollect.com/weekly/f196ad12-f984-11f1-b678-0a58a9feac02",
                 "variety": "Japanese Holo",
                 "watchCount": 0,
@@ -5725,11 +5863,7 @@
             },
             {
               "document": {
-                "altValue": 129.63,
-                "altValueCents": 12963,
-                "altValueConfidenceMetric": 60.0,
-                "altValueLowerBound": 101.97,
-                "altValueUpperBound": 164.79,
+                "altValueConfidenceMetric": 0.0,
                 "assetId": "7b440b3d-1365-4060-bee7-8f349f195465",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -5765,15 +5899,14 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 83,
                 "price": 5.0,
-                "priceAltValueDifference": -124.63,
+                "priceAltValueDifference": 0.0,
                 "priceCents": 500,
                 "rawName": "2001 Pokemon Neo Discovery Holo Politoed #8 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Politoed",
                 "timeStampForSorting": 1797610228,
-                "updatedAt": 1797637298,
+                "updatedAt": 1797642827,
                 "url": "https://www.fanaticscollect.com/weekly/daab96d2-f973-11f1-8dd5-0afffc50331f",
-                "valueScore": 0.0,
                 "variety": "Holo",
                 "watchCount": 0,
                 "year": 2001,
@@ -5822,11 +5955,11 @@
             },
             {
               "document": {
-                "altValue": 66.88,
-                "altValueCents": 6688,
+                "altValue": 65.74,
+                "altValueCents": 6574,
                 "altValueConfidenceMetric": 40.0,
-                "altValueLowerBound": 48.91,
-                "altValueUpperBound": 91.46,
+                "altValueLowerBound": 47.98,
+                "altValueUpperBound": 90.07,
                 "assetId": "abf751bf-e9d4-4113-9527-4b7902288e4e",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -5862,13 +5995,13 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 59,
                 "price": 5.0,
-                "priceAltValueDifference": -61.88,
+                "priceAltValueDifference": -60.74,
                 "priceCents": 500,
                 "rawName": "2001 Pokemon Neo Discovery Holo Magnemite #7 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Magnemite",
                 "timeStampForSorting": 1797610228,
-                "updatedAt": 1797637298,
+                "updatedAt": 1797642827,
                 "url": "https://www.fanaticscollect.com/weekly/db0da7a0-f973-11f1-af66-0a58a9feac02",
                 "valueScore": 0.0,
                 "variety": "Holo",
@@ -5919,11 +6052,11 @@
             },
             {
               "document": {
-                "altValue": 267.64,
-                "altValueCents": 26764,
+                "altValue": 272.32,
+                "altValueCents": 27232,
                 "altValueConfidenceMetric": 70.0,
-                "altValueLowerBound": 219.32,
-                "altValueUpperBound": 326.59,
+                "altValueLowerBound": 220.78,
+                "altValueUpperBound": 335.89,
                 "assetId": "47b4a956-0b7d-4a2e-9072-723c716122a2",
                 "auctionCycleId": -1,
                 "auctionHouse": "Fanatics Collect",
@@ -5959,13 +6092,13 @@
                 "orderForListingTypeAndState": 3,
                 "pop": 245,
                 "price": 5.0,
-                "priceAltValueDifference": -262.64,
+                "priceAltValueDifference": -267.32,
                 "priceCents": 500,
                 "rawName": "2001 Pokemon Japanese Darkness And To Light Holo Dark Espeon #196 CGC 9 MINT",
                 "showResult": true,
                 "subject": "Dark Espeon",
                 "timeStampForSorting": 1797610228,
-                "updatedAt": 1797637298,
+                "updatedAt": 1797642828,
                 "url": "https://www.fanaticscollect.com/weekly/0bfb3990-f974-11f1-bef6-0afffc50331f",
                 "valueScore": 0.0,
                 "variety": "Holo",
@@ -6058,7 +6191,7 @@
                 "showResult": true,
                 "subject": "Energy Switch",
                 "timeStampForSorting": 1797610228,
-                "updatedAt": 1797637299,
+                "updatedAt": 1797642828,
                 "url": "https://www.fanaticscollect.com/weekly/499a7c5c-f974-11f1-b808-0a58a9feac02",
                 "variety": "Holo",
                 "watchCount": 0,
@@ -6154,7 +6287,7 @@
                 "showResult": true,
                 "subject": "Tauros",
                 "timeStampForSorting": 1797610228,
-                "updatedAt": 1797637299,
+                "updatedAt": 1797642828,
                 "url": "https://www.fanaticscollect.com/weekly/499e9b34-f974-11f1-b5ba-0afffc50331f",
                 "valueScore": 0.0,
                 "variety": "Holo",
@@ -6251,7 +6384,7 @@
                 "showResult": true,
                 "subject": "Exeggutor",
                 "timeStampForSorting": 1797610228,
-                "updatedAt": 1797637299,
+                "updatedAt": 1797642828,
                 "url": "https://www.fanaticscollect.com/weekly/49d98e92-f974-11f1-a09a-0a58a9feac02",
                 "valueScore": 0.0,
                 "variety": "Holo",
@@ -6299,198 +6432,9 @@
                 "tokens_matched": 1,
                 "typo_prefix_score": 0
               }
-            },
-            {
-              "document": {
-                "altValue": 77.4,
-                "altValueCents": 7740,
-                "altValueConfidenceMetric": 40.0,
-                "altValueLowerBound": 58.35,
-                "altValueUpperBound": 102.65,
-                "assetId": "13f49138-93e4-4242-8514-32b63c303c6f",
-                "auctionCycleId": -1,
-                "auctionHouse": "Fanatics Collect",
-                "bidCount": 0,
-                "brand": "Pokemon Ex Fire Red and Leaf Green",
-                "cardNumber": "1",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1797610228,
-                "expiresAt": "2026-12-28 03:30:00+00:00",
-                "expiresAtEpoch": 1798428600,
-                "grade": "9",
-                "gradeKey": "CGC-9",
-                "gradingCompany": "CGC",
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_35a96746-71e8-4768-adc8-12cf338edb32",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/pwcc_weekly/2026-12-27/7070534/0.jpg?height=auto&width=auto&quality=50"
-                  },
-                  {
-                    "position": "BACK",
-                    "url": "https://alt-images.b-cdn.net/external/pwcc_weekly/2026-12-27/7070534/1.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "35a96746-71e8-4768-adc8-12cf338edb32",
-                "listingType": "EXTERNAL_AUCTION",
-                "lotId": "2026-12-27_7070534",
-                "name": "2004 Pokemon Ex Fire Red and Leaf Green Holo Beedrill #1",
-                "objectID": "live_35a96746-71e8-4768-adc8-12cf338edb32",
-                "orderForListingTypeAndState": 3,
-                "pop": 60,
-                "price": 5.0,
-                "priceAltValueDifference": -72.4,
-                "priceCents": 500,
-                "rawName": "2004 Pokemon EX Fire Red & Leaf Green Holo Beedrill #1 CGC 9 MINT",
-                "showResult": true,
-                "subject": "Beedrill",
-                "timeStampForSorting": 1797610228,
-                "updatedAt": 1797637299,
-                "url": "https://www.fanaticscollect.com/weekly/49f10068-f974-11f1-b7f4-0a58a9feac02",
-                "valueScore": 0.0,
-                "variety": "Holo",
-                "watchCount": 0,
-                "year": 2004,
-                "yearStr": "2004"
-              },
-              "highlight": {
-                "rawName": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "2004 Pokemon EX Fire Red & Leaf Green <mark>Holo</mark> Beedrill #1 CGC 9 MINT"
-                },
-                "variety": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "<mark>Holo</mark>"
-                }
-              },
-              "highlights": [
-                {
-                  "field": "variety",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "<mark>Holo</mark>"
-                },
-                {
-                  "field": "rawName",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "2004 Pokemon EX Fire Red & Leaf Green <mark>Holo</mark> Beedrill #1 CGC 9 MINT"
-                }
-              ],
-              "text_match": 578730123373578330,
-              "text_match_info": {
-                "best_field_score": "1108091342849",
-                "best_field_weight": 11,
-                "fields_matched": 2,
-                "num_tokens_dropped": 0,
-                "score": "578730123373578330",
-                "tokens_matched": 1,
-                "typo_prefix_score": 0
-              }
-            },
-            {
-              "document": {
-                "altValueConfidenceMetric": 0.0,
-                "assetId": "82af71d4-c930-4a4f-90fd-c25e5d29f176",
-                "auctionCycleId": -1,
-                "auctionHouse": "Fanatics Collect",
-                "bidCount": 0,
-                "brand": "Pokemon Ex Ruby and Sapphire",
-                "cardNumber": "38",
-                "category": "POKEMON_CARDS",
-                "createdAt": 1797610228,
-                "expiresAt": "2026-12-28 03:30:00+00:00",
-                "expiresAtEpoch": 1798428600,
-                "grade": "9",
-                "gradeKey": "CGC-9",
-                "gradingCompany": "CGC",
-                "hasPrintRun": false,
-                "hasSerial": false,
-                "id": "live_9dc9d610-b335-4db6-8177-6b60a5173710",
-                "images": [
-                  {
-                    "position": "FRONT",
-                    "url": "https://alt-images.b-cdn.net/external/pwcc_weekly/2026-12-27/7070181/0.jpg?height=auto&width=auto&quality=50"
-                  },
-                  {
-                    "position": "BACK",
-                    "url": "https://alt-images.b-cdn.net/external/pwcc_weekly/2026-12-27/7070181/1.jpg?height=auto&width=auto&quality=50"
-                  }
-                ],
-                "isRookieYearCard": false,
-                "listingId": "9dc9d610-b335-4db6-8177-6b60a5173710",
-                "listingType": "EXTERNAL_AUCTION",
-                "lotId": "2026-12-27_7070181",
-                "name": "2003 Pokemon Ex Ruby and Sapphire Reverse Holo Linoone #38",
-                "objectID": "live_9dc9d610-b335-4db6-8177-6b60a5173710",
-                "orderForListingTypeAndState": 3,
-                "pop": 5,
-                "price": 5.0,
-                "priceAltValueDifference": 0.0,
-                "priceCents": 500,
-                "rawName": "2003 Pokemon EX Ruby & Sapphire Reverse Holo Linoone #38 CGC 9 MINT",
-                "showResult": true,
-                "subject": "Linoone",
-                "timeStampForSorting": 1797610228,
-                "updatedAt": 1797637298,
-                "url": "https://www.fanaticscollect.com/weekly/db041a32-f973-11f1-9d1a-0a58a9feac02",
-                "variety": "Reverse Holo",
-                "watchCount": 0,
-                "year": 2003,
-                "yearStr": "2003"
-              },
-              "highlight": {
-                "rawName": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "2003 Pokemon EX Ruby & Sapphire Reverse <mark>Holo</mark> Linoone #38 CGC 9 MINT"
-                },
-                "variety": {
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "Reverse <mark>Holo</mark>"
-                }
-              },
-              "highlights": [
-                {
-                  "field": "variety",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "Reverse <mark>Holo</mark>"
-                },
-                {
-                  "field": "rawName",
-                  "matched_tokens": [
-                    "Holo"
-                  ],
-                  "snippet": "2003 Pokemon EX Ruby & Sapphire Reverse <mark>Holo</mark> Linoone #38 CGC 9 MINT"
-                }
-              ],
-              "text_match": 578730123365189722,
-              "text_match_info": {
-                "best_field_score": "1108091338753",
-                "best_field_weight": 11,
-                "fields_matched": 2,
-                "num_tokens_dropped": 0,
-                "score": "578730123365189722",
-                "tokens_matched": 1,
-                "typo_prefix_score": 0
-              }
             }
           ],
-          "out_of": 4379056,
+          "out_of": 4380404,
           "page": 1,
           "request_params": {
             "collection_name": "production_universal_search",
@@ -6499,7 +6443,7 @@
             "q": "holo"
           },
           "search_cutoff": false,
-          "search_time_ms": 580
+          "search_time_ms": 713
         }
       ]
     }
@@ -6509,6 +6453,20 @@
     "data": {
       "data": {
         "universalWatcherCounts": [
+          {
+            "watchCount": 0,
+            "sourceId": "9c04dc4c-e9ce-4705-be23-9f809424560f",
+            "listingType": "FIXED_PRICE",
+            "watching": false,
+            "__typename": "UniversalWatcherCountPayload"
+          },
+          {
+            "watchCount": 0,
+            "sourceId": "7ca63743-d5c7-4a32-9838-3e03662c5539",
+            "listingType": "FIXED_PRICE",
+            "watching": false,
+            "__typename": "UniversalWatcherCountPayload"
+          },
           {
             "watchCount": 0,
             "sourceId": "be57573e-5323-4b93-93e7-0d57c1e4a7ed",
@@ -6844,34 +6802,173 @@
             "listingType": "EXTERNAL_AUCTION",
             "watching": false,
             "__typename": "UniversalWatcherCountPayload"
-          },
-          {
-            "watchCount": 0,
-            "sourceId": "35a96746-71e8-4768-adc8-12cf338edb32",
-            "listingType": "EXTERNAL_AUCTION",
-            "watching": false,
-            "__typename": "UniversalWatcherCountPayload"
-          },
-          {
-            "watchCount": 0,
-            "sourceId": "9dc9d610-b335-4db6-8177-6b60a5173710",
-            "listingType": "EXTERNAL_AUCTION",
-            "watching": false,
-            "__typename": "UniversalWatcherCountPayload"
           }
         ]
       }
     }
   },
   {
+    "endpoint": "https://alt-platform-server.production.internal.onlyalt.com/graphql/AccountPermissions",
+    "data": {
+      "data": {
+        "accountPermissions": {
+          "permissions": [
+            {
+              "operation": "BID",
+              "allowed": true,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "MARKETPLACE_BUY",
+              "allowed": true,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "SELL",
+              "allowed": true,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "REQUEST_VAULT_OUTTAKE",
+              "allowed": true,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "ALT_BALANCE_WITHDRAW",
+              "allowed": true,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_BID_PAYMENT_METHOD_REQUIREMENT",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_BID_BANK_ACCOUNT_REQUIREMENT",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_STANDARD_BID_COLLATERAL",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_HIGH_TIER_BID_COLLATERAL",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_PAST_DUE_BID_RESTRICTION",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "BID_ABOVE_STANDARD_CEILING",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_SAME_BILLING_ADDRESS_BID_CHECK",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_SAME_PAYMENT_METHOD_BID_CHECK",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_SUSPENDED_PAYMENT_METHOD_BID_CHECK",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "OUTTAKE_VIA_USPS_GROUND_ADVANTAGE",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_OUTTAKE_PAST_DUE_RESTRICTION",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_ACH_PAYMENT_LIMIT_FOR_USER",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_AUTOMATIC_PAYMENTS_FOR_USER",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_BANK_LOGIN_REQUIREMENT_FOR_LOW_BALANCE_ACCOUNTS",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_SAME_BANK_ACCOUNT_FIXED_PRICE_CHECK_FOR_USER",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "WAIVE_BANK_ACCOUNT_BALANCE_CHECK",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "VIEW_LIVE_AUCTION_BIDS",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "HOLD_CASH_ADVANCE_DISBURSEMENT",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "SKIP_AUTOMATIC_CASH_ADVANCE_QUOTES",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "VIEW_FULL_SOLD_HISTORY",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "BULK_BID",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "REFRESH_LISTING",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            },
+            {
+              "operation": "MANAGE_SEARCH_RULES",
+              "allowed": false,
+              "__typename": "AccountPermission"
+            }
+          ],
+          "error": null,
+          "__typename": "AccountPermissionsPayload"
+        }
+      }
+    }
+  },
+  {
     "endpoint": "https://api2.branch.io/v1/open",
     "data": {
-      "browser_fingerprint_id": "1662636786515163189",
+      "browser_fingerprint_id": "1662651457957948241",
       "data": "{\"+clicked_branch_link\":false,\"+is_first_session\":false}",
       "has_app": false,
-      "identity_id": "1662636787128042112",
-      "link": "https://alt.app.link?%24identity_id=1662636787128042112",
-      "session_id": "1662636787132543317"
+      "identity_id": "1662651458480586387",
+      "link": "https://alt.app.link?%24identity_id=1662651458480586387",
+      "session_id": "1662651458485000254"
     }
   },
   {
